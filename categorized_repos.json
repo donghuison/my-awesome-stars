@@ -5,7 +5,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": null,
       "topics": [],
-      "stars": 3218,
+      "stars": 3893,
       "url": "https://github.com/google-gemini/demolab",
       "archived": false,
       "fork": false
@@ -19,7 +19,7 @@
         "hacktoberfest",
         "homebrew"
       ],
-      "stars": 22328,
+      "stars": 22332,
       "url": "https://github.com/Homebrew/homebrew-cask",
       "archived": false,
       "fork": false
@@ -38,7 +38,7 @@
         "scientific-writing",
         "writing-assistant"
       ],
-      "stars": 6726,
+      "stars": 6865,
       "url": "https://github.com/AIScientists-Dev/academic-humanizer",
       "archived": false,
       "fork": false
@@ -57,7 +57,7 @@
         "pdf-viewer",
         "rust"
       ],
-      "stars": 22110,
+      "stars": 22267,
       "url": "https://github.com/storytold/pdfcraft",
       "archived": false,
       "fork": false
@@ -74,7 +74,7 @@
         "raw-processing",
         "rust"
       ],
-      "stars": 16572,
+      "stars": 16613,
       "url": "https://github.com/storytold/lightcraft",
       "archived": false,
       "fork": false
@@ -91,7 +91,7 @@
         "video-editor",
         "video-processing"
       ],
-      "stars": 19255,
+      "stars": 19321,
       "url": "https://github.com/storytold/filmcraft",
       "archived": false,
       "fork": false
@@ -109,7 +109,7 @@
         "photo-editing",
         "rust"
       ],
-      "stars": 82195,
+      "stars": 82430,
       "url": "https://github.com/storytold/photocraft",
       "archived": false,
       "fork": false
@@ -125,7 +125,7 @@
         "twitter",
         "x"
       ],
-      "stars": 14458,
+      "stars": 14457,
       "url": "https://github.com/zedeus/nitter",
       "archived": true,
       "fork": false
@@ -145,7 +145,7 @@
       "description": "Algorithm powering the For You feed on X",
       "language": "Rust",
       "topics": [],
-      "stars": 34464,
+      "stars": 34473,
       "url": "https://github.com/xai-org/x-algorithm",
       "archived": false,
       "fork": false
@@ -164,7 +164,7 @@
         "mermaid",
         "svg"
       ],
-      "stars": 75651,
+      "stars": 76841,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "archived": false,
       "fork": false
@@ -179,7 +179,7 @@
         "courses",
         "curriculum"
       ],
-      "stars": 211690,
+      "stars": 211727,
       "url": "https://github.com/ossu/computer-science",
       "archived": false,
       "fork": false
@@ -208,7 +208,7 @@
         "tui",
         "workspace-manager"
       ],
-      "stars": 53567,
+      "stars": 53783,
       "url": "https://github.com/herdrdev/herdr",
       "archived": false,
       "fork": false
@@ -218,7 +218,7 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "topics": [],
-      "stars": 63120,
+      "stars": 64045,
       "url": "https://github.com/Nutlope/hallmark",
       "archived": false,
       "fork": false
@@ -238,7 +238,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 335743,
+      "stars": 336845,
       "url": "https://github.com/mattpocock/skills",
       "archived": false,
       "fork": false
@@ -257,7 +257,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 330046,
+      "stars": 331340,
       "url": "https://github.com/obra/superpowers",
       "archived": false,
       "fork": false
@@ -287,7 +287,7 @@
         "library",
         "nosql"
       ],
-      "stars": 1011,
+      "stars": 1012,
       "url": "https://github.com/HDFGroup/hdf5",
       "archived": false,
       "fork": false
@@ -304,7 +304,7 @@
         "neovim-plugin",
         "nvim"
       ],
-      "stars": 27944,
+      "stars": 27939,
       "url": "https://github.com/LazyVim/LazyVim",
       "archived": false,
       "fork": false
@@ -314,7 +314,7 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 47801,
+      "stars": 47899,
       "url": "https://github.com/omacom/omarchy",
       "archived": false,
       "fork": false
@@ -345,7 +345,7 @@
         "opencode",
         "skills"
       ],
-      "stars": 55114,
+      "stars": 55501,
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "archived": false,
       "fork": false
@@ -388,7 +388,7 @@
         "markdown",
         "public-data"
       ],
-      "stars": 1557,
+      "stars": 1556,
       "url": "https://github.com/legalize-kr/legalize-kr",
       "archived": false,
       "fork": false
@@ -418,7 +418,7 @@
         "obsidian",
         "obsidian-md"
       ],
-      "stars": 23771,
+      "stars": 23810,
       "url": "https://github.com/obsidianmd/obsidian-releases",
       "archived": false,
       "fork": false
@@ -428,7 +428,7 @@
       "description": "tmux source code",
       "language": "C",
       "topics": [],
-      "stars": 50704,
+      "stars": 50723,
       "url": "https://github.com/tmux/tmux",
       "archived": false,
       "fork": false
@@ -447,7 +447,7 @@
         "tcsh",
         "zsh"
       ],
-      "stars": 15565,
+      "stars": 15567,
       "url": "https://github.com/direnv/direnv",
       "archived": false,
       "fork": false
@@ -477,7 +477,7 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": null,
       "topics": [],
-      "stars": 237235,
+      "stars": 237702,
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "archived": false,
       "fork": false
@@ -609,7 +609,7 @@
         "portfolio-website",
         "theme"
       ],
-      "stars": 16393,
+      "stars": 16402,
       "url": "https://github.com/alshedivat/al-folio",
       "archived": false,
       "fork": false
@@ -866,7 +866,7 @@
         "responsive-web-design",
         "rubygems"
       ],
-      "stars": 10345,
+      "stars": 10346,
       "url": "https://github.com/cotes2020/jekyll-theme-chirpy",
       "archived": false,
       "fork": false
@@ -1156,7 +1156,7 @@
         "sem",
         "spectral"
       ],
-      "stars": 492,
+      "stars": 493,
       "url": "https://github.com/Nek5000/Nek5000",
       "archived": false,
       "fork": false
@@ -1278,7 +1278,7 @@
         "scientific-computing",
         "snl-applications"
       ],
-      "stars": 452,
+      "stars": 453,
       "url": "https://github.com/E3SM-Project/E3SM",
       "archived": false,
       "fork": false
@@ -1297,7 +1297,7 @@
         "weather",
         "wrf"
       ],
-      "stars": 1815,
+      "stars": 1818,
       "url": "https://github.com/wrf-model/WRF",
       "archived": false,
       "fork": false
@@ -1398,7 +1398,7 @@
         "scientific-computing",
         "simulation"
       ],
-      "stars": 446,
+      "stars": 449,
       "url": "https://github.com/MFlowCode/MFC",
       "archived": false,
       "fork": false
@@ -1647,7 +1647,7 @@
       "description": "M3D-C1 is a code for simulating magnetized plasmas using an extended-MHD model.",
       "language": "Fortran",
       "topics": [],
-      "stars": 43,
+      "stars": 44,
       "url": "https://github.com/PrincetonUniversity/M3DC1",
       "archived": false,
       "fork": false
@@ -1720,7 +1720,7 @@
       "description": null,
       "language": "Fortran",
       "topics": [],
-      "stars": 25,
+      "stars": 26,
       "url": "https://github.com/SWMFsoftware/SWMF",
       "archived": false,
       "fork": false
@@ -1730,7 +1730,7 @@
       "description": null,
       "language": "Fortran",
       "topics": [],
-      "stars": 23,
+      "stars": 24,
       "url": "https://github.com/SWMFsoftware/BATSRUS",
       "archived": false,
       "fork": false
@@ -2039,7 +2039,7 @@
         "high-performance-computing",
         "turbulence"
       ],
-      "stars": 282,
+      "stars": 283,
       "url": "https://github.com/CaNS-World/CaNS",
       "archived": false,
       "fork": false
@@ -2274,7 +2274,7 @@
       "description": "Rayleigh: Pseudo-spectral MHD",
       "language": "Fortran",
       "topics": [],
-      "stars": 78,
+      "stars": 79,
       "url": "https://github.com/geodynamics/Rayleigh",
       "archived": false,
       "fork": false
@@ -2539,7 +2539,7 @@
         "high-performance-computing",
         "unstructured-meshes"
       ],
-      "stars": 300,
+      "stars": 301,
       "url": "https://github.com/flexi-framework/flexi",
       "archived": false,
       "fork": false
@@ -2689,7 +2689,7 @@
         "stellar-astrophysics",
         "stellar-evolution"
       ],
-      "stars": 266,
+      "stars": 267,
       "url": "https://github.com/MESAHub/mesa",
       "archived": false,
       "fork": false
@@ -2709,7 +2709,7 @@
       "description": null,
       "language": "Fortran",
       "topics": [],
-      "stars": 108,
+      "stars": 109,
       "url": "https://github.com/FVCOM-GitHub/FVCOM",
       "archived": false,
       "fork": false
@@ -3101,7 +3101,7 @@
       "description": "Performance-portable version of the Athena++ astrophysical AMR-MHD code using Kokkos.",
       "language": "C++",
       "topics": [],
-      "stars": 144,
+      "stars": 145,
       "url": "https://github.com/IAS-Astrophysics/athenak",
       "archived": false,
       "fork": false
@@ -3128,7 +3128,7 @@
         "hpsf",
         "scientific-computing"
       ],
-      "stars": 838,
+      "stars": 839,
       "url": "https://github.com/AMReX-Codes/amrex",
       "archived": false,
       "fork": false
@@ -3247,7 +3247,7 @@
         "parallel-computing",
         "programming-model"
       ],
-      "stars": 2762,
+      "stars": 2765,
       "url": "https://github.com/kokkos/kokkos",
       "archived": false,
       "fork": false
@@ -3612,7 +3612,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6261,
+      "stars": 6264,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -3827,7 +3827,7 @@
       "description": "The object-oriented HPC platform for CFD, plasma and multi-physics simulations whose development started in 2002 at the Von Karman Institute for Fluid Dynamics is finally open!",
       "language": "Prolog",
       "topics": [],
-      "stars": 270,
+      "stars": 271,
       "url": "https://github.com/andrealani/COOLFluiD",
       "archived": false,
       "fork": false
@@ -3882,7 +3882,7 @@
         "preregistration",
         "reproducible-research"
       ],
-      "stars": 379,
+      "stars": 380,
       "url": "https://github.com/K-Dense-AI/science-superpowers",
       "archived": false,
       "fork": false
@@ -3892,7 +3892,7 @@
       "description": "Performance-portable version of the Athena++ astrophysical AMR-MHD code using Kokkos.",
       "language": "C++",
       "topics": [],
-      "stars": 144,
+      "stars": 145,
       "url": "https://github.com/IAS-Astrophysics/athenak",
       "archived": false,
       "fork": false
@@ -3960,7 +3960,7 @@
         "scientific-computing",
         "simulation"
       ],
-      "stars": 446,
+      "stars": 449,
       "url": "https://github.com/MFlowCode/MFC",
       "archived": false,
       "fork": false
@@ -4153,7 +4153,7 @@
         "jax",
         "mhd-simulation"
       ],
-      "stars": 75,
+      "stars": 76,
       "url": "https://github.com/leo1200/astronomix",
       "archived": false,
       "fork": false
@@ -4656,7 +4656,7 @@
         "high-performance-computing",
         "turbulence"
       ],
-      "stars": 282,
+      "stars": 283,
       "url": "https://github.com/CaNS-World/CaNS",
       "archived": false,
       "fork": false
@@ -5564,7 +5564,7 @@
         "stellar-astrophysics",
         "stellar-evolution"
       ],
-      "stars": 266,
+      "stars": 267,
       "url": "https://github.com/MESAHub/mesa",
       "archived": false,
       "fork": false
@@ -5676,7 +5676,7 @@
       "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
       "language": "Python",
       "topics": [],
-      "stars": 39309,
+      "stars": 39329,
       "url": "https://github.com/stanfordnlp/dspy",
       "archived": false,
       "fork": false
@@ -5697,7 +5697,7 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 24980,
+      "stars": 25523,
       "url": "https://github.com/citrolabs/ego-lite",
       "archived": false,
       "fork": false
@@ -5727,7 +5727,7 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 53744,
+      "stars": 53740,
       "url": "https://github.com/JetBrains/kotlin",
       "archived": false,
       "fork": false
@@ -5748,7 +5748,7 @@
         "rust",
         "text-extraction"
       ],
-      "stars": 20160,
+      "stars": 20169,
       "url": "https://github.com/firecrawl/pdf-inspector",
       "archived": false,
       "fork": false
@@ -5792,7 +5792,7 @@
         "scientific-computing",
         "snl-applications"
       ],
-      "stars": 452,
+      "stars": 453,
       "url": "https://github.com/E3SM-Project/E3SM",
       "archived": false,
       "fork": false
@@ -5811,7 +5811,7 @@
         "weather",
         "wrf"
       ],
-      "stars": 1815,
+      "stars": 1818,
       "url": "https://github.com/wrf-model/WRF",
       "archived": false,
       "fork": false
@@ -5852,7 +5852,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 49346,
+      "stars": 49424,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -5873,7 +5873,7 @@
         "slide",
         "slides"
       ],
-      "stars": 81263,
+      "stars": 81655,
       "url": "https://github.com/hugohe3/ppt-master",
       "archived": false,
       "fork": false
@@ -5883,7 +5883,7 @@
       "description": "ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.",
       "language": "Python",
       "topics": [],
-      "stars": 74,
+      "stars": 75,
       "url": "https://github.com/llnl/paraview_mcp",
       "archived": false,
       "fork": false
@@ -5914,7 +5914,7 @@
         "twitter",
         "youtube"
       ],
-      "stars": 77656,
+      "stars": 78651,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "archived": false,
       "fork": false
@@ -5936,7 +5936,7 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 123184,
+      "stars": 123949,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "archived": false,
       "fork": false
@@ -5974,7 +5974,7 @@
         "readme",
         "statistics"
       ],
-      "stars": 2362,
+      "stars": 2363,
       "url": "https://github.com/Ashutosh00710/github-readme-activity-graph",
       "archived": false,
       "fork": false
@@ -5984,7 +5984,7 @@
       "description": "Performance-portable version of the Athena++ astrophysical AMR-MHD code using Kokkos.",
       "language": "C++",
       "topics": [],
-      "stars": 144,
+      "stars": 145,
       "url": "https://github.com/IAS-Astrophysics/athenak",
       "archived": false,
       "fork": false
@@ -6002,7 +6002,7 @@
         "software-architecture",
         "text-to-diagram"
       ],
-      "stars": 25996,
+      "stars": 26004,
       "url": "https://github.com/d2lang/d2",
       "archived": false,
       "fork": false
@@ -6025,7 +6025,7 @@
         "second-brain",
         "tauri"
       ],
-      "stars": 42956,
+      "stars": 42970,
       "url": "https://github.com/tinyhumansai/openhuman",
       "archived": false,
       "fork": false
@@ -6081,7 +6081,7 @@
         "tables",
         "tagged-pdf"
       ],
-      "stars": 30380,
+      "stars": 30381,
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
       "archived": false,
       "fork": false
@@ -6102,7 +6102,7 @@
         "terminal",
         "winfetch"
       ],
-      "stars": 25527,
+      "stars": 25515,
       "url": "https://github.com/fastfetch-cli/fastfetch",
       "archived": false,
       "fork": false
@@ -6112,7 +6112,7 @@
       "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "topics": [],
-      "stars": 64618,
+      "stars": 64672,
       "url": "https://github.com/ghostty-org/ghostty",
       "archived": false,
       "fork": false
@@ -6143,7 +6143,7 @@
         "skills",
         "tree-sitter"
       ],
-      "stars": 155080,
+      "stars": 155709,
       "url": "https://github.com/Graphify-Labs/graphify",
       "archived": false,
       "fork": false
@@ -6196,7 +6196,7 @@
         "jax",
         "mhd-simulation"
       ],
-      "stars": 75,
+      "stars": 76,
       "url": "https://github.com/leo1200/astronomix",
       "archived": false,
       "fork": false
@@ -6232,7 +6232,7 @@
         "tui",
         "typescript"
       ],
-      "stars": 71206,
+      "stars": 71241,
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
       "archived": false,
       "fork": false
@@ -6242,7 +6242,7 @@
       "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
       "language": "Python",
       "topics": [],
-      "stars": 20574,
+      "stars": 20578,
       "url": "https://github.com/openai/gpt-oss",
       "archived": false,
       "fork": false
@@ -6252,7 +6252,7 @@
       "description": "Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.",
       "language": "Python",
       "topics": [],
-      "stars": 16879,
+      "stars": 16876,
       "url": "https://github.com/QwenLM/Qwen3-Coder",
       "archived": false,
       "fork": false
@@ -6277,7 +6277,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 69648,
+      "stars": 69856,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
@@ -6370,7 +6370,7 @@
         "high-performance-computing",
         "turbulence"
       ],
-      "stars": 282,
+      "stars": 283,
       "url": "https://github.com/CaNS-World/CaNS",
       "archived": false,
       "fork": false
@@ -6672,7 +6672,7 @@
         "machine-learning",
         "ocean"
       ],
-      "stars": 1458,
+      "stars": 1457,
       "url": "https://github.com/CliMA/Oceananigans.jl",
       "archived": false,
       "fork": false
@@ -6709,7 +6709,7 @@
         "stellar-astrophysics",
         "stellar-evolution"
       ],
-      "stars": 266,
+      "stars": 267,
       "url": "https://github.com/MESAHub/mesa",
       "archived": false,
       "fork": false
@@ -6757,7 +6757,7 @@
       "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
       "language": "Python",
       "topics": [],
-      "stars": 39309,
+      "stars": 39329,
       "url": "https://github.com/stanfordnlp/dspy",
       "archived": false,
       "fork": false
@@ -6767,7 +6767,7 @@
       "description": "The agent skills I use every day. Works with Claude Code and Codex.",
       "language": "Python",
       "topics": [],
-      "stars": 4460,
+      "stars": 4476,
       "url": "https://github.com/t3dotgg/tstack",
       "archived": false,
       "fork": false
@@ -6789,7 +6789,7 @@
         "search",
         "webscraping"
       ],
-      "stars": 30997,
+      "stars": 31018,
       "url": "https://github.com/assafelovic/gpt-researcher",
       "archived": false,
       "fork": false
@@ -6806,7 +6806,7 @@
         "mobile-ai",
         "mobile-development"
       ],
-      "stars": 6469,
+      "stars": 6554,
       "url": "https://github.com/phone-harness/phone-harness",
       "archived": false,
       "fork": false
@@ -6829,7 +6829,7 @@
         "latex",
         "resume"
       ],
-      "stars": 73964,
+      "stars": 74110,
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "archived": false,
       "fork": false
@@ -6899,7 +6899,7 @@
         "programming",
         "vibe-coding"
       ],
-      "stars": 31827,
+      "stars": 31869,
       "url": "https://github.com/oraios/serena",
       "archived": false,
       "fork": false
@@ -6909,7 +6909,7 @@
       "description": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
       "language": "Python",
       "topics": [],
-      "stars": 800,
+      "stars": 807,
       "url": "https://github.com/SakanaAI/AI-Scientist-v3",
       "archived": false,
       "fork": false
@@ -6950,7 +6950,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1200,
+      "stars": 1202,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -6973,7 +6973,7 @@
         "prompt-engineering",
         "writing-tools"
       ],
-      "stars": 3987,
+      "stars": 3999,
       "url": "https://github.com/Nanako0129/sepia",
       "archived": false,
       "fork": false
@@ -6994,7 +6994,7 @@
         "design-rules",
         "ui-design"
       ],
-      "stars": 10441,
+      "stars": 10569,
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "archived": false,
       "fork": false
@@ -7016,7 +7016,7 @@
         "output-style",
         "skills"
       ],
-      "stars": 1621,
+      "stars": 1626,
       "url": "https://github.com/alexgreensh/attention-span",
       "archived": false,
       "fork": false
@@ -7036,7 +7036,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6261,
+      "stars": 6264,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -7077,7 +7077,7 @@
         "watermarking",
         "watermarks"
       ],
-      "stars": 29210,
+      "stars": 29367,
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
       "archived": false,
       "fork": false
@@ -7104,7 +7104,7 @@
       "description": null,
       "language": "Python",
       "topics": [],
-      "stars": 19691,
+      "stars": 19752,
       "url": "https://github.com/andrewyng/openworker",
       "archived": false,
       "fork": false
@@ -7122,7 +7122,7 @@
         "humanizer",
         "writing-tools"
       ],
-      "stars": 389,
+      "stars": 390,
       "url": "https://github.com/JensHeitmann/humanizer-stack",
       "archived": false,
       "fork": false
@@ -7132,7 +7132,7 @@
       "description": "Removes 20+ patterns of AI slop from any piece of writing.",
       "language": "Python",
       "topics": [],
-      "stars": 13889,
+      "stars": 13925,
       "url": "https://github.com/petergyang/no-ai-slop",
       "archived": false,
       "fork": false
@@ -7168,7 +7168,7 @@
       "description": "Solar/Stellar Mean Field Dynamo Code",
       "language": "Python",
       "topics": [],
-      "stars": 1,
+      "stars": 2,
       "url": "https://github.com/is-isee/S2MFD",
       "archived": false,
       "fork": false
@@ -7191,7 +7191,7 @@
         "static-analysis",
         "tree-sitter"
       ],
-      "stars": 32981,
+      "stars": 33006,
       "url": "https://github.com/tirth8205/code-review-graph",
       "archived": false,
       "fork": false
@@ -7205,7 +7205,7 @@
         "latex",
         "typst"
       ],
-      "stars": 572,
+      "stars": 575,
       "url": "https://github.com/bahayonghang/academic-writing-skills",
       "archived": false,
       "fork": false
@@ -7234,7 +7234,7 @@
         "generative-ai",
         "google-cloud"
       ],
-      "stars": 6462,
+      "stars": 6471,
       "url": "https://github.com/google/agents-cli",
       "archived": false,
       "fork": false
@@ -7255,7 +7255,7 @@
         "slide",
         "slides"
       ],
-      "stars": 81263,
+      "stars": 81655,
       "url": "https://github.com/hugohe3/ppt-master",
       "archived": false,
       "fork": false
@@ -7286,7 +7286,7 @@
         "thesis-generator",
         "thesis-writer"
       ],
-      "stars": 548,
+      "stars": 549,
       "url": "https://github.com/federicodeponte/opendraft",
       "archived": false,
       "fork": false
@@ -7304,7 +7304,7 @@
         "spec",
         "spec-driven"
       ],
-      "stars": 152975,
+      "stars": 153256,
       "url": "https://github.com/github/spec-kit",
       "archived": false,
       "fork": false
@@ -7328,7 +7328,7 @@
         "skills",
         "verification"
       ],
-      "stars": 159,
+      "stars": 160,
       "url": "https://github.com/AlexZio00/sovereign-skills",
       "archived": false,
       "fork": false
@@ -7338,7 +7338,7 @@
       "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
       "language": "Python",
       "topics": [],
-      "stars": 2556,
+      "stars": 2561,
       "url": "https://github.com/jennyzzt/dgm",
       "archived": false,
       "fork": false
@@ -7366,7 +7366,7 @@
         "youtube-downloader",
         "yt-dlp"
       ],
-      "stars": 211723,
+      "stars": 212059,
       "url": "https://github.com/yt-dlp/yt-dlp",
       "archived": false,
       "fork": false
@@ -7376,7 +7376,7 @@
       "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
       "language": "Python",
       "topics": [],
-      "stars": 113775,
+      "stars": 113887,
       "url": "https://github.com/openai/whisper",
       "archived": false,
       "fork": false
@@ -7417,7 +7417,7 @@
       "description": "ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.",
       "language": "Python",
       "topics": [],
-      "stars": 74,
+      "stars": 75,
       "url": "https://github.com/llnl/paraview_mcp",
       "archived": false,
       "fork": false
@@ -7490,7 +7490,7 @@
         "twitter",
         "youtube"
       ],
-      "stars": 77656,
+      "stars": 78651,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "archived": false,
       "fork": false
@@ -7521,7 +7521,7 @@
         "tokens",
         "typescript"
       ],
-      "stars": 81168,
+      "stars": 81240,
       "url": "https://github.com/headroomlabs-ai/headroom",
       "archived": false,
       "fork": false
@@ -7531,7 +7531,7 @@
       "description": "A Claude Code skill that removes signs of AI-generated writing from academic medical papers, making them sound more natural and professionally written.",
       "language": "Python",
       "topics": [],
-      "stars": 322,
+      "stars": 323,
       "url": "https://github.com/matsuikentaro1/humanizer_academic",
       "archived": false,
       "fork": false
@@ -7555,7 +7555,7 @@
         "prompt-engineering",
         "writing-tools"
       ],
-      "stars": 75082,
+      "stars": 75707,
       "url": "https://github.com/blader/humanizer",
       "archived": false,
       "fork": false
@@ -7574,7 +7574,7 @@
         "peer-review",
         "prompt-engineering"
       ],
-      "stars": 59056,
+      "stars": 59238,
       "url": "https://github.com/Imbad0202/academic-research-skills",
       "archived": false,
       "fork": false
@@ -7586,7 +7586,7 @@
       "topics": [
         "security"
       ],
-      "stars": 7820,
+      "stars": 7822,
       "url": "https://github.com/anthropics/defending-code-reference-harness",
       "archived": false,
       "fork": false
@@ -7596,7 +7596,7 @@
       "description": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
       "language": "Python",
       "topics": [],
-      "stars": 3557,
+      "stars": 3565,
       "url": "https://github.com/google-deepmind/science-skills",
       "archived": false,
       "fork": false
@@ -7610,7 +7610,7 @@
         "nature",
         "nature-skills"
       ],
-      "stars": 55535,
+      "stars": 55726,
       "url": "https://github.com/Yuan1z0825/nature-skills",
       "archived": false,
       "fork": false
@@ -7620,7 +7620,7 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "topics": [],
-      "stars": 29222,
+      "stars": 29251,
       "url": "https://github.com/openai/skills",
       "archived": false,
       "fork": false
@@ -7658,7 +7658,7 @@
         "prompt-engineering",
         "research-assistant"
       ],
-      "stars": 15257,
+      "stars": 15313,
       "url": "https://github.com/Imbad0202/academic-research-skills-codex",
       "archived": false,
       "fork": false
@@ -7709,7 +7709,7 @@
         "socmint",
         "username"
       ],
-      "stars": 41440,
+      "stars": 41490,
       "url": "https://github.com/soxoj/maigret",
       "archived": false,
       "fork": false
@@ -7761,7 +7761,7 @@
         "translationese",
         "writing"
       ],
-      "stars": 6847,
+      "stars": 6871,
       "url": "https://github.com/epoko77-ai/im-not-ai",
       "archived": false,
       "fork": false
@@ -7781,7 +7781,7 @@
       "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
       "language": "Python",
       "topics": [],
-      "stars": 7571,
+      "stars": 7574,
       "url": "https://github.com/SakanaAI/AI-Scientist-v2",
       "archived": false,
       "fork": false
@@ -7796,7 +7796,7 @@
         "python",
         "rag"
       ],
-      "stars": 146272,
+      "stars": 146481,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "archived": false,
       "fork": false
@@ -7841,7 +7841,7 @@
         "skills",
         "tree-sitter"
       ],
-      "stars": 155080,
+      "stars": 155709,
       "url": "https://github.com/Graphify-Labs/graphify",
       "archived": false,
       "fork": false
@@ -7888,7 +7888,7 @@
         "zotero",
         "zotero-plugin"
       ],
-      "stars": 6123,
+      "stars": 6150,
       "url": "https://github.com/54yyyu/zotero-mcp",
       "archived": false,
       "fork": false
@@ -7906,7 +7906,7 @@
         "openai",
         "pdf"
       ],
-      "stars": 199033,
+      "stars": 199254,
       "url": "https://github.com/microsoft/markitdown",
       "archived": false,
       "fork": false
@@ -7933,7 +7933,7 @@
         "jax",
         "mhd-simulation"
       ],
-      "stars": 75,
+      "stars": 76,
       "url": "https://github.com/leo1200/astronomix",
       "archived": false,
       "fork": false
@@ -7954,7 +7954,7 @@
         "social-prediction",
         "swarm-intelligence"
       ],
-      "stars": 87139,
+      "stars": 87261,
       "url": "https://github.com/666ghj/MiroFish",
       "archived": false,
       "fork": false
@@ -7971,7 +7971,7 @@
         "tools",
         "writer"
       ],
-      "stars": 2616,
+      "stars": 2618,
       "url": "https://github.com/K-Dense-AI/claude-scientific-writer",
       "archived": false,
       "fork": false
@@ -7999,7 +7999,7 @@
         "scientific-computing",
         "scientific-visualization"
       ],
-      "stars": 58973,
+      "stars": 59152,
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "archived": false,
       "fork": false
@@ -8039,7 +8039,7 @@
       "description": "\ud83e\udd17 smolagents: a barebones library for agents that think in code.",
       "language": "Python",
       "topics": [],
-      "stars": 30591,
+      "stars": 30612,
       "url": "https://github.com/huggingface/smolagents",
       "archived": false,
       "fork": false
@@ -8074,7 +8074,7 @@
       "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
       "language": "Python",
       "topics": [],
-      "stars": 20574,
+      "stars": 20578,
       "url": "https://github.com/openai/gpt-oss",
       "archived": false,
       "fork": false
@@ -8093,7 +8093,7 @@
         "tensor-methods",
         "tensorly"
       ],
-      "stars": 4005,
+      "stars": 4007,
       "url": "https://github.com/neuraloperator/neuraloperator",
       "archived": false,
       "fork": false
@@ -8114,7 +8114,7 @@
         "mcp",
         "registry"
       ],
-      "stars": 34353,
+      "stars": 34612,
       "url": "https://github.com/davila7/claude-code-templates",
       "archived": false,
       "fork": false
@@ -8124,7 +8124,7 @@
       "description": "Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.",
       "language": "Python",
       "topics": [],
-      "stars": 16879,
+      "stars": 16876,
       "url": "https://github.com/QwenLM/Qwen3-Coder",
       "archived": false,
       "fork": false
@@ -8159,7 +8159,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 69648,
+      "stars": 69856,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
@@ -8344,7 +8344,7 @@
         "pptx",
         "task-automation"
       ],
-      "stars": 4061,
+      "stars": 4064,
       "url": "https://github.com/Paper2Poster/Paper2Poster",
       "archived": false,
       "fork": false
@@ -8388,7 +8388,7 @@
         "pocket-flow",
         "pocketflow"
       ],
-      "stars": 12777,
+      "stars": 12776,
       "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
       "archived": false,
       "fork": false
@@ -8910,7 +8910,7 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 24980,
+      "stars": 25523,
       "url": "https://github.com/citrolabs/ego-lite",
       "archived": false,
       "fork": false
@@ -8933,7 +8933,7 @@
         "latex",
         "resume"
       ],
-      "stars": 73964,
+      "stars": 74110,
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "archived": false,
       "fork": false
@@ -8964,7 +8964,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1200,
+      "stars": 1202,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -8987,7 +8987,7 @@
         "prompt-engineering",
         "writing-tools"
       ],
-      "stars": 3987,
+      "stars": 3999,
       "url": "https://github.com/Nanako0129/sepia",
       "archived": false,
       "fork": false
@@ -9008,7 +9008,7 @@
         "design-rules",
         "ui-design"
       ],
-      "stars": 10441,
+      "stars": 10569,
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "archived": false,
       "fork": false
@@ -9018,7 +9018,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6261,
+      "stars": 6264,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -9044,7 +9044,7 @@
         "watermarking",
         "watermarks"
       ],
-      "stars": 29210,
+      "stars": 29367,
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
       "archived": false,
       "fork": false
@@ -9054,7 +9054,7 @@
       "description": "A skill file for removing AI tells from prose",
       "language": null,
       "topics": [],
-      "stars": 19316,
+      "stars": 19353,
       "url": "https://github.com/hardikpandya/stop-slop",
       "archived": false,
       "fork": false
@@ -9074,7 +9074,7 @@
         "markdown",
         "review"
       ],
-      "stars": 1482,
+      "stars": 1483,
       "url": "https://github.com/petergyang/human-review",
       "archived": false,
       "fork": false
@@ -9105,7 +9105,7 @@
         "offline-llm",
         "qwen"
       ],
-      "stars": 1788,
+      "stars": 1823,
       "url": "https://github.com/webbrain-one/webbrain",
       "archived": false,
       "fork": false
@@ -9123,7 +9123,7 @@
         "humanizer",
         "writing-tools"
       ],
-      "stars": 389,
+      "stars": 390,
       "url": "https://github.com/JensHeitmann/humanizer-stack",
       "archived": false,
       "fork": false
@@ -9133,7 +9133,7 @@
       "description": "Removes 20+ patterns of AI slop from any piece of writing.",
       "language": "Python",
       "topics": [],
-      "stars": 13889,
+      "stars": 13925,
       "url": "https://github.com/petergyang/no-ai-slop",
       "archived": false,
       "fork": false
@@ -9174,7 +9174,7 @@
         "static-analysis",
         "tree-sitter"
       ],
-      "stars": 32981,
+      "stars": 33006,
       "url": "https://github.com/tirth8205/code-review-graph",
       "archived": false,
       "fork": false
@@ -9184,7 +9184,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 124761,
+      "stars": 125037,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
@@ -9215,7 +9215,7 @@
         "qwen",
         "token-saver"
       ],
-      "stars": 91221,
+      "stars": 91577,
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "archived": false,
       "fork": false
@@ -9229,7 +9229,7 @@
         "latex",
         "typst"
       ],
-      "stars": 572,
+      "stars": 575,
       "url": "https://github.com/bahayonghang/academic-writing-skills",
       "archived": false,
       "fork": false
@@ -9254,7 +9254,7 @@
         "word",
         "xlsx"
       ],
-      "stars": 33681,
+      "stars": 33711,
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "archived": false,
       "fork": false
@@ -9285,7 +9285,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 49346,
+      "stars": 49424,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -9295,7 +9295,7 @@
       "description": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
       "language": null,
       "topics": [],
-      "stars": 923,
+      "stars": 922,
       "url": "https://github.com/Kulaxyz/self-learning-skills",
       "archived": false,
       "fork": false
@@ -9326,7 +9326,7 @@
         "windsurf",
         "windsurf-ai"
       ],
-      "stars": 144937,
+      "stars": 144951,
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "archived": false,
       "fork": false
@@ -9345,7 +9345,7 @@
         "generative-ai",
         "google-cloud"
       ],
-      "stars": 6462,
+      "stars": 6471,
       "url": "https://github.com/google/agents-cli",
       "archived": false,
       "fork": false
@@ -9366,7 +9366,7 @@
         "slide",
         "slides"
       ],
-      "stars": 81263,
+      "stars": 81655,
       "url": "https://github.com/hugohe3/ppt-master",
       "archived": false,
       "fork": false
@@ -9381,7 +9381,7 @@
         "codex",
         "swift"
       ],
-      "stars": 23466,
+      "stars": 23505,
       "url": "https://github.com/steipete/CodexBar",
       "archived": false,
       "fork": false
@@ -9405,7 +9405,7 @@
         "skills",
         "verification"
       ],
-      "stars": 159,
+      "stars": 160,
       "url": "https://github.com/AlexZio00/sovereign-skills",
       "archived": false,
       "fork": false
@@ -9433,7 +9433,7 @@
         "mcp",
         "prompt-engineering"
       ],
-      "stars": 11853,
+      "stars": 11858,
       "url": "https://github.com/cobusgreyling/loop-engineering",
       "archived": false,
       "fork": false
@@ -9461,7 +9461,7 @@
         "social-science",
         "sociology"
       ],
-      "stars": 5260,
+      "stars": 5371,
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
       "archived": false,
       "fork": false
@@ -9492,7 +9492,7 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 201613,
+      "stars": 202643,
       "url": "https://github.com/DietrichGebert/ponytail",
       "archived": false,
       "fork": false
@@ -9549,7 +9549,7 @@
         "tools",
         "transparency"
       ],
-      "stars": 53886,
+      "stars": 53907,
       "url": "https://github.com/elder-plinius/CL4R1T4S",
       "archived": false,
       "fork": false
@@ -9580,7 +9580,7 @@
         "twitter",
         "youtube"
       ],
-      "stars": 77656,
+      "stars": 78651,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "archived": false,
       "fork": false
@@ -9602,7 +9602,7 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 123184,
+      "stars": 123949,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "archived": false,
       "fork": false
@@ -9633,7 +9633,7 @@
         "opentui",
         "token-usage"
       ],
-      "stars": 5924,
+      "stars": 5929,
       "url": "https://github.com/junhoyeo/tokscale",
       "archived": false,
       "fork": false
@@ -9649,7 +9649,7 @@
         "preregistration",
         "reproducible-research"
       ],
-      "stars": 379,
+      "stars": 380,
       "url": "https://github.com/K-Dense-AI/science-superpowers",
       "archived": false,
       "fork": false
@@ -9702,7 +9702,7 @@
         "translationese",
         "writing"
       ],
-      "stars": 6847,
+      "stars": 6871,
       "url": "https://github.com/epoko77-ai/im-not-ai",
       "archived": false,
       "fork": false
@@ -9719,7 +9719,7 @@
         "cursor",
         "skills"
       ],
-      "stars": 121419,
+      "stars": 121763,
       "url": "https://github.com/addyosmani/agent-skills",
       "archived": false,
       "fork": false
@@ -9729,7 +9729,7 @@
       "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
       "language": "Python",
       "topics": [],
-      "stars": 7571,
+      "stars": 7574,
       "url": "https://github.com/SakanaAI/AI-Scientist-v2",
       "archived": false,
       "fork": false
@@ -9744,7 +9744,7 @@
         "python",
         "rag"
       ],
-      "stars": 146272,
+      "stars": 146481,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "archived": false,
       "fork": false
@@ -9773,7 +9773,7 @@
         "tmux",
         "workspace-manager"
       ],
-      "stars": 29016,
+      "stars": 29044,
       "url": "https://github.com/manaflow-ai/cmux",
       "archived": false,
       "fork": false
@@ -9805,7 +9805,7 @@
         "zotero",
         "zotero-plugin"
       ],
-      "stars": 6123,
+      "stars": 6150,
       "url": "https://github.com/54yyyu/zotero-mcp",
       "archived": false,
       "fork": false
@@ -9864,7 +9864,7 @@
         "scientific-computing",
         "scientific-visualization"
       ],
-      "stars": 58973,
+      "stars": 59152,
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "archived": false,
       "fork": false
@@ -9874,7 +9874,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 26098,
+      "stars": 26120,
       "url": "https://github.com/karpathy/nn-zero-to-hero",
       "archived": false,
       "fork": false
@@ -9918,7 +9918,7 @@
         "tensor-methods",
         "tensorly"
       ],
-      "stars": 4005,
+      "stars": 4007,
       "url": "https://github.com/neuraloperator/neuraloperator",
       "archived": false,
       "fork": false
@@ -9948,7 +9948,7 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "stars": 65667,
+      "stars": 65735,
       "url": "https://github.com/upstash/context7",
       "archived": false,
       "fork": false
@@ -9973,7 +9973,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 69648,
+      "stars": 69856,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
@@ -10015,7 +10015,7 @@
         "upscalerimage",
         "upscayl"
       ],
-      "stars": 53430,
+      "stars": 53504,
       "url": "https://github.com/upscayl/upscayl",
       "archived": false,
       "fork": false
@@ -10153,7 +10153,7 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 24980,
+      "stars": 25523,
       "url": "https://github.com/citrolabs/ego-lite",
       "archived": false,
       "fork": false
@@ -10184,7 +10184,7 @@
         "sqlite",
         "supermemory"
       ],
-      "stars": 120705,
+      "stars": 121069,
       "url": "https://github.com/thedotmack/claude-mem",
       "archived": false,
       "fork": false
@@ -10207,7 +10207,7 @@
         "pstack-claude",
         "skills"
       ],
-      "stars": 5468,
+      "stars": 5616,
       "url": "https://github.com/backnotprop/pstack",
       "archived": false,
       "fork": false
@@ -10238,7 +10238,7 @@
         "touhou",
         "typescript"
       ],
-      "stars": 483658,
+      "stars": 485583,
       "url": "https://github.com/morluto/rea",
       "archived": false,
       "fork": false
@@ -10258,7 +10258,7 @@
         "zotero",
         "zotero-plugin"
       ],
-      "stars": 3665,
+      "stars": 3677,
       "url": "https://github.com/yilewang/llm-for-zotero",
       "archived": false,
       "fork": false
@@ -10289,7 +10289,7 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 145702,
+      "stars": 148737,
       "url": "https://github.com/stablyai/orca",
       "archived": false,
       "fork": false
@@ -10299,7 +10299,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 6001,
+      "stars": 6019,
       "url": "https://github.com/humanlayer/skills",
       "archived": false,
       "fork": false
@@ -10322,7 +10322,7 @@
         "webgl",
         "worldview"
       ],
-      "stars": 67510,
+      "stars": 67695,
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "archived": false,
       "fork": false
@@ -10337,7 +10337,7 @@
         "terminal",
         "vscode"
       ],
-      "stars": 2293,
+      "stars": 2295,
       "url": "https://github.com/zenbu-labs/terminal-code",
       "archived": false,
       "fork": false
@@ -10347,7 +10347,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "topics": [],
-      "stars": 20438,
+      "stars": 20754,
       "url": "https://github.com/cursor/plugins",
       "archived": false,
       "fork": false
@@ -10357,7 +10357,7 @@
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18172,
+      "stars": 18208,
       "url": "https://github.com/langchain-ai/openwiki",
       "archived": false,
       "fork": false
@@ -10377,7 +10377,7 @@
         "markdown",
         "review"
       ],
-      "stars": 1482,
+      "stars": 1483,
       "url": "https://github.com/petergyang/human-review",
       "archived": false,
       "fork": false
@@ -10404,7 +10404,7 @@
         "tauri",
         "webdav"
       ],
-      "stars": 13081,
+      "stars": 13083,
       "url": "https://github.com/codexu/note-gen",
       "archived": false,
       "fork": false
@@ -10435,7 +10435,7 @@
         "offline-llm",
         "qwen"
       ],
-      "stars": 1788,
+      "stars": 1823,
       "url": "https://github.com/webbrain-one/webbrain",
       "archived": false,
       "fork": false
@@ -10454,7 +10454,7 @@
         "code",
         "vibe-coding"
       ],
-      "stars": 84187,
+      "stars": 85729,
       "url": "https://github.com/pingdotgg/t3code",
       "archived": false,
       "fork": false
@@ -10464,7 +10464,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 124761,
+      "stars": 125037,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
@@ -10495,7 +10495,7 @@
         "qwen",
         "token-saver"
       ],
-      "stars": 91221,
+      "stars": 91577,
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "archived": false,
       "fork": false
@@ -10584,7 +10584,7 @@
         "mcp",
         "prompt-engineering"
       ],
-      "stars": 11853,
+      "stars": 11858,
       "url": "https://github.com/cobusgreyling/loop-engineering",
       "archived": false,
       "fork": false
@@ -10603,7 +10603,7 @@
         "opus",
         "sonnet"
       ],
-      "stars": 4077,
+      "stars": 4080,
       "url": "https://github.com/steipete/oracle",
       "archived": false,
       "fork": false
@@ -10627,7 +10627,7 @@
         "pdfmerger",
         "self-hosted"
       ],
-      "stars": 97727,
+      "stars": 97844,
       "url": "https://github.com/Stirling-Tools/Stirling-PDF",
       "archived": false,
       "fork": false
@@ -10648,7 +10648,7 @@
         "self-hosted",
         "typescript"
       ],
-      "stars": 46219,
+      "stars": 46259,
       "url": "https://github.com/reactive-resume/reactive-resume",
       "archived": false,
       "fork": false
@@ -10679,7 +10679,7 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 201613,
+      "stars": 202643,
       "url": "https://github.com/DietrichGebert/ponytail",
       "archived": false,
       "fork": false
@@ -10699,7 +10699,7 @@
         "llm",
         "openai"
       ],
-      "stars": 94579,
+      "stars": 94679,
       "url": "https://github.com/OpenHands/OpenHands",
       "archived": false,
       "fork": false
@@ -10730,7 +10730,7 @@
         "text-processing",
         "writing-tools"
       ],
-      "stars": 393,
+      "stars": 394,
       "url": "https://github.com/devswha/patina",
       "archived": false,
       "fork": false
@@ -10740,7 +10740,7 @@
       "description": "\ud55c\uad6d\uc778\uc744 \uc704\ud55c \uc2a4\ud0ac \ubaa8\uc74c\uc9d1 - \uc5d0\uc774\uc804\ud2b8\ub97c \ud55c\uad6d\uc778\uc73c\ub85c",
       "language": "JavaScript",
       "topics": [],
-      "stars": 8577,
+      "stars": 8595,
       "url": "https://github.com/NomaDamas/k-skill",
       "archived": false,
       "fork": false
@@ -10750,7 +10750,7 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "topics": [],
-      "stars": 79199,
+      "stars": 79329,
       "url": "https://github.com/colbymchenry/codegraph",
       "archived": false,
       "fork": false
@@ -10772,7 +10772,7 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 123184,
+      "stars": 123949,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "archived": false,
       "fork": false
@@ -10797,7 +10797,7 @@
         "orchestration",
         "typescript"
       ],
-      "stars": 3963,
+      "stars": 3969,
       "url": "https://github.com/code-yeongyu/lazycodex",
       "archived": false,
       "fork": false
@@ -10816,7 +10816,7 @@
         "readme",
         "statistics"
       ],
-      "stars": 2362,
+      "stars": 2363,
       "url": "https://github.com/Ashutosh00710/github-readme-activity-graph",
       "archived": false,
       "fork": false
@@ -10834,7 +10834,7 @@
         "readme",
         "serverless"
       ],
-      "stars": 633,
+      "stars": 634,
       "url": "https://github.com/PiyushSuthar/github-readme-quotes",
       "archived": false,
       "fork": false
@@ -10864,7 +10864,7 @@
       "description": "The open source coding agent.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 230063,
+      "stars": 230388,
       "url": "https://github.com/anomalyco/opencode",
       "archived": false,
       "fork": false
@@ -10881,7 +10881,7 @@
         "cursor",
         "skills"
       ],
-      "stars": 121419,
+      "stars": 121763,
       "url": "https://github.com/addyosmani/agent-skills",
       "archived": false,
       "fork": false
@@ -10902,7 +10902,7 @@
         "semantic-search",
         "vectors"
       ],
-      "stars": 5585,
+      "stars": 5590,
       "url": "https://github.com/brianpetro/obsidian-smart-connections",
       "archived": false,
       "fork": false
@@ -10974,7 +10974,7 @@
         "pdf",
         "search"
       ],
-      "stars": 2206,
+      "stars": 2207,
       "url": "https://github.com/scambier/obsidian-omnisearch",
       "archived": false,
       "fork": false
@@ -10998,7 +10998,7 @@
         "obsidian-plugin",
         "obsidian-theme"
       ],
-      "stars": 831,
+      "stars": 832,
       "url": "https://github.com/kepano/obsidian-minimal-settings",
       "archived": false,
       "fork": false
@@ -11011,7 +11011,7 @@
         "obsidian-md",
         "obsidian-plugin"
       ],
-      "stars": 1371,
+      "stars": 1372,
       "url": "https://github.com/liamcain/obsidian-periodic-notes",
       "archived": false,
       "fork": false
@@ -11024,7 +11024,7 @@
         "obsidian-md",
         "obsidian-plugin"
       ],
-      "stars": 5423,
+      "stars": 5428,
       "url": "https://github.com/SilentVoid13/Templater",
       "archived": false,
       "fork": false
@@ -11076,7 +11076,7 @@
       "description": "An obsidian toolbar plugin, modified from the Cmenu plugin",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1600,
+      "stars": 1601,
       "url": "https://github.com/PKM-er/obsidian-editing-toolbar",
       "archived": false,
       "fork": false
@@ -11089,7 +11089,7 @@
         "obsidian",
         "plugin"
       ],
-      "stars": 941,
+      "stars": 940,
       "url": "https://github.com/tadashi-aikawa/obsidian-various-complements-plugin",
       "archived": false,
       "fork": false
@@ -11103,7 +11103,7 @@
         "obsidian-plugin",
         "outliner"
       ],
-      "stars": 1379,
+      "stars": 1380,
       "url": "https://github.com/vslinko/obsidian-outliner",
       "archived": false,
       "fork": false
@@ -11126,7 +11126,7 @@
         "safari",
         "safari-extension"
       ],
-      "stars": 5759,
+      "stars": 5780,
       "url": "https://github.com/obsidianmd/obsidian-clipper",
       "archived": false,
       "fork": false
@@ -11175,7 +11175,7 @@
       "description": "OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 33872,
+      "stars": 33883,
       "url": "https://github.com/Yeachan-Heo/oh-my-codex",
       "archived": false,
       "fork": false
@@ -11234,7 +11234,7 @@
         "understandcode",
         "vibe-coding"
       ],
-      "stars": 94931,
+      "stars": 95067,
       "url": "https://github.com/Egonex-AI/Understand-Anything",
       "archived": false,
       "fork": false
@@ -11244,7 +11244,7 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 13999,
+      "stars": 13996,
       "url": "https://github.com/andrewyng/context-hub",
       "archived": false,
       "fork": false
@@ -11270,7 +11270,7 @@
         "tui",
         "typescript"
       ],
-      "stars": 71206,
+      "stars": 71241,
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
       "archived": false,
       "fork": false
@@ -11313,7 +11313,7 @@
         "rust",
         "tauri"
       ],
-      "stars": 22475,
+      "stars": 22478,
       "url": "https://github.com/winfunc/opcode",
       "archived": false,
       "fork": false
@@ -11323,7 +11323,7 @@
       "description": "\ud83d\udcd6 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other Code Editors",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1395,
+      "stars": 1394,
       "url": "https://github.com/regenrek/deepwiki-mcp",
       "archived": false,
       "fork": false
@@ -11350,7 +11350,7 @@
         "cloudflare",
         "mcp"
       ],
-      "stars": 1737,
+      "stars": 1736,
       "url": "https://github.com/supermemoryai/supermemory-mcp",
       "archived": false,
       "fork": false
@@ -11375,7 +11375,7 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "stars": 65667,
+      "stars": 65735,
       "url": "https://github.com/upstash/context7",
       "archived": false,
       "fork": false
@@ -11385,7 +11385,7 @@
       "description": "Model Context Protocol Reference Servers",
       "language": "TypeScript",
       "topics": [],
-      "stars": 92364,
+      "stars": 92416,
       "url": "https://github.com/modelcontextprotocol/servers",
       "archived": false,
       "fork": false
@@ -11411,7 +11411,7 @@
       "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
       "language": "TypeScript",
       "topics": [],
-      "stars": 20159,
+      "stars": 20166,
       "url": "https://github.com/stackblitz-labs/bolt.diy",
       "archived": false,
       "fork": true
@@ -11433,7 +11433,7 @@
         "upscalerimage",
         "upscayl"
       ],
-      "stars": 53430,
+      "stars": 53504,
       "url": "https://github.com/upscayl/upscayl",
       "archived": false,
       "fork": false
@@ -11516,7 +11516,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6261,
+      "stars": 6264,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -11526,7 +11526,7 @@
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18172,
+      "stars": 18208,
       "url": "https://github.com/langchain-ai/openwiki",
       "archived": false,
       "fork": false
@@ -11549,7 +11549,7 @@
         "gemini-skills",
         "skills"
       ],
-      "stars": 37655,
+      "stars": 37691,
       "url": "https://github.com/VoltAgent/awesome-agent-skills",
       "archived": false,
       "fork": false
@@ -11577,7 +11577,7 @@
       "description": "A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a reusable skill/rule for next time.",
       "language": null,
       "topics": [],
-      "stars": 923,
+      "stars": 922,
       "url": "https://github.com/Kulaxyz/self-learning-skills",
       "archived": false,
       "fork": false
@@ -11603,7 +11603,7 @@
         "internet-infrastructure",
         "nameserver"
       ],
-      "stars": 209624,
+      "stars": 209764,
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
       "archived": false,
       "fork": false
@@ -11640,7 +11640,7 @@
         "ai",
         "mcp"
       ],
-      "stars": 98659,
+      "stars": 98694,
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "archived": false,
       "fork": false
@@ -11728,7 +11728,7 @@
         "python",
         "rag"
       ],
-      "stars": 146272,
+      "stars": 146481,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "archived": false,
       "fork": false
@@ -11756,7 +11756,7 @@
         "codex-subagents",
         "subagents"
       ],
-      "stars": 6541,
+      "stars": 6544,
       "url": "https://github.com/VoltAgent/awesome-codex-subagents",
       "archived": false,
       "fork": false
@@ -11865,7 +11865,7 @@
         "tensor-methods",
         "tensorly"
       ],
-      "stars": 4005,
+      "stars": 4007,
       "url": "https://github.com/neuraloperator/neuraloperator",
       "archived": false,
       "fork": false
@@ -11962,7 +11962,7 @@
         "pocket-flow",
         "pocketflow"
       ],
-      "stars": 12777,
+      "stars": 12776,
       "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
       "archived": false,
       "fork": false
@@ -12025,7 +12025,7 @@
         "tufte-latex",
         "tufte-style"
       ],
-      "stars": 1900,
+      "stars": 1901,
       "url": "https://github.com/Tufte-LaTeX/tufte-latex",
       "archived": false,
       "fork": false
@@ -12252,7 +12252,7 @@
         "account-manager",
         "antigravity"
       ],
-      "stars": 34545,
+      "stars": 34679,
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "archived": false,
       "fork": false
@@ -12303,7 +12303,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1200,
+      "stars": 1202,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -12362,7 +12362,7 @@
         "offline-llm",
         "qwen"
       ],
-      "stars": 1788,
+      "stars": 1823,
       "url": "https://github.com/webbrain-one/webbrain",
       "archived": false,
       "fork": false
@@ -12382,7 +12382,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 124761,
+      "stars": 125037,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
@@ -12450,7 +12450,7 @@
         "sharepoint",
         "webdav"
       ],
-      "stars": 4933,
+      "stars": 4937,
       "url": "https://github.com/iterate-ch/cyberduck",
       "archived": false,
       "fork": false
@@ -12471,7 +12471,7 @@
         "self-hosted",
         "typescript"
       ],
-      "stars": 46219,
+      "stars": 46259,
       "url": "https://github.com/reactive-resume/reactive-resume",
       "archived": false,
       "fork": false
@@ -12502,7 +12502,7 @@
         "twitter",
         "youtube"
       ],
-      "stars": 77656,
+      "stars": 78651,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "archived": false,
       "fork": false
@@ -12543,7 +12543,7 @@
         "socmint",
         "username"
       ],
-      "stars": 41440,
+      "stars": 41490,
       "url": "https://github.com/soxoj/maigret",
       "archived": false,
       "fork": false
@@ -12553,7 +12553,7 @@
       "description": "Remote Control for Codex.",
       "language": "Swift",
       "topics": [],
-      "stars": 3357,
+      "stars": 3354,
       "url": "https://github.com/Emanuele-web04/remodex",
       "archived": false,
       "fork": false
@@ -12600,7 +12600,7 @@
         "semantic-search",
         "vectors"
       ],
-      "stars": 5585,
+      "stars": 5590,
       "url": "https://github.com/brianpetro/obsidian-smart-connections",
       "archived": false,
       "fork": false
@@ -12623,7 +12623,7 @@
         "safari",
         "safari-extension"
       ],
-      "stars": 5759,
+      "stars": 5780,
       "url": "https://github.com/obsidianmd/obsidian-clipper",
       "archived": false,
       "fork": false
@@ -12667,7 +12667,7 @@
         "personal-website",
         "portfolio-website"
       ],
-      "stars": 17856,
+      "stars": 17859,
       "url": "https://github.com/academicpages/academicpages.github.io",
       "archived": false,
       "fork": false
@@ -12724,7 +12724,7 @@
       "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
       "language": "TypeScript",
       "topics": [],
-      "stars": 20159,
+      "stars": 20166,
       "url": "https://github.com/stackblitz-labs/bolt.diy",
       "archived": false,
       "fork": true
@@ -12786,7 +12786,7 @@
         "account-manager",
         "antigravity"
       ],
-      "stars": 34545,
+      "stars": 34679,
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "archived": false,
       "fork": false
@@ -12819,7 +12819,7 @@
         "programming",
         "vibe-coding"
       ],
-      "stars": 31827,
+      "stars": 31869,
       "url": "https://github.com/oraios/serena",
       "archived": false,
       "fork": false
@@ -12850,7 +12850,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1200,
+      "stars": 1202,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -12873,7 +12873,7 @@
         "prompt-engineering",
         "writing-tools"
       ],
-      "stars": 3987,
+      "stars": 3999,
       "url": "https://github.com/Nanako0129/sepia",
       "archived": false,
       "fork": false
@@ -12894,7 +12894,7 @@
         "openai",
         "swift"
       ],
-      "stars": 8225,
+      "stars": 8237,
       "url": "https://github.com/osaurus-ai/osaurus",
       "archived": false,
       "fork": false
@@ -12909,7 +12909,7 @@
         "terminal",
         "vscode"
       ],
-      "stars": 2293,
+      "stars": 2295,
       "url": "https://github.com/zenbu-labs/terminal-code",
       "archived": false,
       "fork": false
@@ -12919,7 +12919,7 @@
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18172,
+      "stars": 18208,
       "url": "https://github.com/langchain-ai/openwiki",
       "archived": false,
       "fork": false
@@ -12939,7 +12939,7 @@
         "markdown",
         "review"
       ],
-      "stars": 1482,
+      "stars": 1483,
       "url": "https://github.com/petergyang/human-review",
       "archived": false,
       "fork": false
@@ -12961,7 +12961,7 @@
         "terminal-based",
         "tui"
       ],
-      "stars": 24145,
+      "stars": 24150,
       "url": "https://github.com/yorukot/superfile",
       "archived": false,
       "fork": false
@@ -12984,7 +12984,7 @@
         "gemini-skills",
         "skills"
       ],
-      "stars": 37655,
+      "stars": 37691,
       "url": "https://github.com/VoltAgent/awesome-agent-skills",
       "archived": false,
       "fork": false
@@ -13017,7 +13017,7 @@
         "static-analysis",
         "tree-sitter"
       ],
-      "stars": 32981,
+      "stars": 33006,
       "url": "https://github.com/tirth8205/code-review-graph",
       "archived": false,
       "fork": false
@@ -13027,7 +13027,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 124761,
+      "stars": 125037,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
@@ -13058,7 +13058,7 @@
         "qwen",
         "token-saver"
       ],
-      "stars": 91221,
+      "stars": 91577,
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "archived": false,
       "fork": false
@@ -13072,7 +13072,7 @@
         "latex",
         "typst"
       ],
-      "stars": 572,
+      "stars": 575,
       "url": "https://github.com/bahayonghang/academic-writing-skills",
       "archived": false,
       "fork": false
@@ -13097,7 +13097,7 @@
         "word",
         "xlsx"
       ],
-      "stars": 33681,
+      "stars": 33711,
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "archived": false,
       "fork": false
@@ -13128,7 +13128,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 49346,
+      "stars": 49424,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -13159,7 +13159,7 @@
         "windsurf",
         "windsurf-ai"
       ],
-      "stars": 144937,
+      "stars": 144951,
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "archived": false,
       "fork": false
@@ -13173,7 +13173,7 @@
         "git",
         "terminal"
       ],
-      "stars": 84206,
+      "stars": 84219,
       "url": "https://github.com/jesseduffield/lazygit",
       "archived": false,
       "fork": false
@@ -13183,7 +13183,7 @@
       "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan",
       "language": "Swift",
       "topics": [],
-      "stars": 9260,
+      "stars": 9263,
       "url": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
       "archived": false,
       "fork": false
@@ -13202,7 +13202,7 @@
         "generative-ai",
         "google-cloud"
       ],
-      "stars": 6462,
+      "stars": 6471,
       "url": "https://github.com/google/agents-cli",
       "archived": false,
       "fork": false
@@ -13230,7 +13230,7 @@
         "spec",
         "spec-driven"
       ],
-      "stars": 152975,
+      "stars": 153256,
       "url": "https://github.com/github/spec-kit",
       "archived": false,
       "fork": false
@@ -13277,7 +13277,7 @@
         "mcp",
         "prompt-engineering"
       ],
-      "stars": 11853,
+      "stars": 11858,
       "url": "https://github.com/cobusgreyling/loop-engineering",
       "archived": false,
       "fork": false
@@ -13308,7 +13308,7 @@
         "sharepoint",
         "webdav"
       ],
-      "stars": 4933,
+      "stars": 4937,
       "url": "https://github.com/iterate-ch/cyberduck",
       "archived": false,
       "fork": false
@@ -13332,7 +13332,7 @@
         "pdfmerger",
         "self-hosted"
       ],
-      "stars": 97727,
+      "stars": 97844,
       "url": "https://github.com/Stirling-Tools/Stirling-PDF",
       "archived": false,
       "fork": false
@@ -13342,7 +13342,7 @@
       "description": "ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.",
       "language": "Python",
       "topics": [],
-      "stars": 74,
+      "stars": 75,
       "url": "https://github.com/llnl/paraview_mcp",
       "archived": false,
       "fork": false
@@ -13383,7 +13383,7 @@
         "tokens",
         "typescript"
       ],
-      "stars": 81168,
+      "stars": 81240,
       "url": "https://github.com/headroomlabs-ai/headroom",
       "archived": false,
       "fork": false
@@ -13393,7 +13393,7 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "topics": [],
-      "stars": 79199,
+      "stars": 79329,
       "url": "https://github.com/colbymchenry/codegraph",
       "archived": false,
       "fork": false
@@ -13424,7 +13424,7 @@
         "opentui",
         "token-usage"
       ],
-      "stars": 5924,
+      "stars": 5929,
       "url": "https://github.com/junhoyeo/tokscale",
       "archived": false,
       "fork": false
@@ -13434,7 +13434,7 @@
       "description": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
       "language": "Python",
       "topics": [],
-      "stars": 3557,
+      "stars": 3565,
       "url": "https://github.com/google-deepmind/science-skills",
       "archived": false,
       "fork": false
@@ -13458,7 +13458,7 @@
         "rust",
         "token-optimization"
       ],
-      "stars": 88242,
+      "stars": 88396,
       "url": "https://github.com/rtk-ai/rtk",
       "archived": false,
       "fork": false
@@ -13478,7 +13478,7 @@
       "description": "Lightweight coding agent that runs in your terminal",
       "language": "Rust",
       "topics": [],
-      "stars": 136819,
+      "stars": 136982,
       "url": "https://github.com/openai/codex",
       "archived": false,
       "fork": false
@@ -13499,7 +13499,7 @@
         "terminal",
         "winfetch"
       ],
-      "stars": 25527,
+      "stars": 25515,
       "url": "https://github.com/fastfetch-cli/fastfetch",
       "archived": false,
       "fork": false
@@ -13509,7 +13509,7 @@
       "description": "An obsidian toolbar plugin, modified from the Cmenu plugin",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1600,
+      "stars": 1601,
       "url": "https://github.com/PKM-er/obsidian-editing-toolbar",
       "archived": false,
       "fork": false
@@ -13538,7 +13538,7 @@
         "tmux",
         "workspace-manager"
       ],
-      "stars": 29016,
+      "stars": 29044,
       "url": "https://github.com/manaflow-ai/cmux",
       "archived": false,
       "fork": false
@@ -13548,7 +13548,7 @@
       "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "topics": [],
-      "stars": 64618,
+      "stars": 64672,
       "url": "https://github.com/ghostty-org/ghostty",
       "archived": false,
       "fork": false
@@ -13571,7 +13571,7 @@
         "safari",
         "safari-extension"
       ],
-      "stars": 5759,
+      "stars": 5780,
       "url": "https://github.com/obsidianmd/obsidian-clipper",
       "archived": false,
       "fork": false
@@ -13602,7 +13602,7 @@
         "skills",
         "tree-sitter"
       ],
-      "stars": 155080,
+      "stars": 155709,
       "url": "https://github.com/Graphify-Labs/graphify",
       "archived": false,
       "fork": false
@@ -13665,7 +13665,7 @@
         "understandcode",
         "vibe-coding"
       ],
-      "stars": 94931,
+      "stars": 95067,
       "url": "https://github.com/Egonex-AI/Understand-Anything",
       "archived": false,
       "fork": false
@@ -13683,7 +13683,7 @@
         "openai",
         "pdf"
       ],
-      "stars": 199033,
+      "stars": 199254,
       "url": "https://github.com/microsoft/markitdown",
       "archived": false,
       "fork": false
@@ -13693,7 +13693,7 @@
       "description": null,
       "language": "Rust",
       "topics": [],
-      "stars": 2919,
+      "stars": 2918,
       "url": "https://github.com/Polymarket/polymarket-cli",
       "archived": false,
       "fork": false
@@ -13762,7 +13762,7 @@
         "mcp",
         "registry"
       ],
-      "stars": 34353,
+      "stars": 34612,
       "url": "https://github.com/davila7/claude-code-templates",
       "archived": false,
       "fork": false
@@ -13788,7 +13788,7 @@
         "rust",
         "tauri"
       ],
-      "stars": 22475,
+      "stars": 22478,
       "url": "https://github.com/winfunc/opcode",
       "archived": false,
       "fork": false
@@ -13819,7 +13819,7 @@
         "terminal",
         "theme"
       ],
-      "stars": 7786,
+      "stars": 7787,
       "url": "https://github.com/ohmybash/oh-my-bash",
       "archived": false,
       "fork": false
@@ -13866,7 +13866,7 @@
         "machine-learning",
         "ocean"
       ],
-      "stars": 1458,
+      "stars": 1457,
       "url": "https://github.com/CliMA/Oceananigans.jl",
       "archived": false,
       "fork": false
@@ -14027,7 +14027,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 26098,
+      "stars": 26120,
       "url": "https://github.com/karpathy/nn-zero-to-hero",
       "archived": false,
       "fork": false
@@ -14532,7 +14532,7 @@
       "description": "ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.",
       "language": "Python",
       "topics": [],
-      "stars": 74,
+      "stars": 75,
       "url": "https://github.com/llnl/paraview_mcp",
       "archived": false,
       "fork": false
@@ -14734,7 +14734,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 49346,
+      "stars": 49424,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -14793,7 +14793,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 69648,
+      "stars": 69856,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
@@ -14945,7 +14945,7 @@
         "machine-learning",
         "ocean"
       ],
-      "stars": 1458,
+      "stars": 1457,
       "url": "https://github.com/CliMA/Oceananigans.jl",
       "archived": false,
       "fork": false
@@ -15001,7 +15001,7 @@
         "skills",
         "verification"
       ],
-      "stars": 159,
+      "stars": 160,
       "url": "https://github.com/AlexZio00/sovereign-skills",
       "archived": false,
       "fork": false
