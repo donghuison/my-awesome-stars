@@ -1,11 +1,2207 @@
 {
+  "Python Projects": [
+    {
+      "name": "NVIDIA/nsight",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 35,
+      "url": "https://github.com/NVIDIA/nsight",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "labarba/sciwrite",
+      "description": "Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin Sainani's \"Writing in the Sciences\" methodology.",
+      "language": "Python",
+      "topics": [],
+      "stars": 1255,
+      "url": "https://github.com/labarba/sciwrite",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "stanfordnlp/dspy",
+      "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
+      "language": "Python",
+      "topics": [],
+      "stars": 39608,
+      "url": "https://github.com/stanfordnlp/dspy",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "t3dotgg/tstack",
+      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+      "language": "Python",
+      "topics": [],
+      "stars": 5361,
+      "url": "https://github.com/t3dotgg/tstack",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "assafelovic/gpt-researcher",
+      "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "deepresearch",
+        "llms",
+        "mcp",
+        "mcp-server",
+        "python",
+        "research",
+        "search",
+        "webscraping"
+      ],
+      "stars": 31279,
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "phone-harness/phone-harness",
+      "description": "let your agent control your phone",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "automation",
+        "developer-tools",
+        "mobile-ai",
+        "mobile-development"
+      ],
+      "stars": 7687,
+      "url": "https://github.com/phone-harness/phone-harness",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ai-job-search-dev/ai-job-search",
+      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "career",
+        "claude-code",
+        "cover-letter",
+        "cv",
+        "interview-preparation",
+        "job-application",
+        "job-hunting",
+        "job-search",
+        "latex",
+        "resume"
+      ],
+      "stars": 76779,
+      "url": "https://github.com/ai-job-search-dev/ai-job-search",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "minhqdao/fortran-mcp",
+      "description": "Local MCP server providing curated Fortran documentation for AI-assisted development",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "coding-assistant",
+        "developer-tools",
+        "fortran",
+        "hybrid-search",
+        "lexical-search",
+        "llm-tooling",
+        "local-development",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "modern-fortran",
+        "rag",
+        "semantic-search",
+        "vector-search"
+      ],
+      "stars": 13,
+      "url": "https://github.com/minhqdao/fortran-mcp",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cis-lagae/STAGGER",
+      "description": "Tools and tables to process models from the stagger-grid.",
+      "language": "Python",
+      "topics": [],
+      "stars": 4,
+      "url": "https://github.com/cis-lagae/STAGGER",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RIKEN-RCCS/HPC-Agentic-SDK",
+      "description": "A marketplace of plugins (skills, mcp servers, etc) for R-CCS's research products and resources.",
+      "language": "Python",
+      "topics": [],
+      "stars": 9,
+      "url": "https://github.com/RIKEN-RCCS/HPC-Agentic-SDK",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "oraios/serena",
+      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-coding",
+        "claude",
+        "claude-code",
+        "codex",
+        "ide",
+        "jetbrains",
+        "language-server",
+        "mcp-server",
+        "programming"
+      ],
+      "stars": 32436,
+      "url": "https://github.com/oraios/serena",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SakanaAI/AI-Scientist-v3",
+      "description": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
+      "language": "Python",
+      "topics": [],
+      "stars": 900,
+      "url": "https://github.com/SakanaAI/AI-Scientist-v3",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ITA-Solar/helita",
+      "description": "A Python library for solar physics from the Institute of Theoretical Astrophysics, University of Oslo",
+      "language": "Python",
+      "topics": [],
+      "stars": 12,
+      "url": "https://github.com/ITA-Solar/helita",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "atlassian/atlassian-mcp-server",
+      "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "atlassian",
+        "bitbucket",
+        "chatgpt",
+        "claude",
+        "compass",
+        "confluence",
+        "copilot",
+        "cursor",
+        "developer-tools",
+        "jira",
+        "jira-service-management",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "oauth",
+        "rovo",
+        "vscode"
+      ],
+      "stars": 1222,
+      "url": "https://github.com/atlassian/atlassian-mcp-server",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Nanako0129/sepia",
+      "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-writing",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "fiction",
+        "grok",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "writing-tools"
+      ],
+      "stars": 4128,
+      "url": "https://github.com/Nanako0129/sepia",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "miqdadbadjuber/anti-slop",
+      "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
+      "language": "Python",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "ai-coding-agent",
+        "ai-slop",
+        "anti-slop",
+        "claude-code",
+        "copywriting",
+        "design-rules",
+        "ui-design"
+      ],
+      "stars": 11734,
+      "url": "https://github.com/miqdadbadjuber/anti-slop",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "alexgreensh/attention-span",
+      "description": "Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens.",
+      "language": "Python",
+      "topics": [
+        "adhd-friendly",
+        "ai-slop-reduction",
+        "anti-slop",
+        "claude-code",
+        "claude-plugin",
+        "claude-skills",
+        "eli5",
+        "explainability",
+        "explainable-ai",
+        "output-style",
+        "skills"
+      ],
+      "stars": 1670,
+      "url": "https://github.com/alexgreensh/attention-span",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hacktivist123/agent-session-resume",
+      "description": "Cross-agent session resume skill for Claude Code, Codex, Antigravity, and OpenCode.",
+      "language": "Python",
+      "topics": [],
+      "stars": 246,
+      "url": "https://github.com/hacktivist123/agent-session-resume",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "maziarraissi/PINNs",
+      "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
+      "language": "Python",
+      "topics": [],
+      "stars": 6291,
+      "url": "https://github.com/maziarraissi/PINNs",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fortran-lang/fprettify",
+      "description": "auto-formatter for modern fortran source code",
+      "language": "Python",
+      "topics": [
+        "auto-formatter",
+        "coding-style",
+        "developer-tools",
+        "fortran"
+      ],
+      "stars": 439,
+      "url": "https://github.com/fortran-lang/fprettify",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "guillaumemeyer/watermarks-remover",
+      "description": "A privacy-first app that strips AI watermarks from content you own.",
+      "language": "Python",
+      "topics": [
+        "agent-skill",
+        "ai",
+        "anthropic",
+        "c2pa",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "openai",
+        "provenance",
+        "synthid",
+        "watermark",
+        "watermark-detection",
+        "watermark-tools",
+        "watermarking",
+        "watermarks"
+      ],
+      "stars": 31004,
+      "url": "https://github.com/guillaumemeyer/watermarks-remover",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shepherd-agents/shepherd",
+      "description": "A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run. Couples agent and environments in a copy-on-write fork ~5x faster than docker commit, with ~95% KV-cache reuse on replay. Framework built for meta-agents to supervise, optimize, and train other agents",
+      "language": "Python",
+      "topics": [
+        "mcts-rl",
+        "meta-agents",
+        "meta-optimization",
+        "runtime-supervision",
+        "tree-rl",
+        "workflow-automation"
+      ],
+      "stars": 2704,
+      "url": "https://github.com/shepherd-agents/shepherd",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JensHeitmann/humanizer-stack",
+      "description": "Two-pass pipeline for removing AI writing tells from outward-facing text: a surface pass plus a structural pass grounded in the StoryScope study. Packaged as Claude Code Skills.      Free community: skool.com/jens-ai-community-1306",
+      "language": "Python",
+      "topics": [
+        "ai-detection",
+        "ai-writing",
+        "anthropic",
+        "claude-code",
+        "claude-skills",
+        "humanizer",
+        "writing-tools"
+      ],
+      "stars": 424,
+      "url": "https://github.com/JensHeitmann/humanizer-stack",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "petergyang/no-ai-slop",
+      "description": "Removes 20+ patterns of AI slop from any piece of writing.",
+      "language": "Python",
+      "topics": [],
+      "stars": 14364,
+      "url": "https://github.com/petergyang/no-ai-slop",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "boutproject/STORM",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 13,
+      "url": "https://github.com/boutproject/STORM",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yakovkinii/SolRaT",
+      "description": "SolRaT is a forward-modeling non-LTE radiative transfer code for stellar atmospheres",
+      "language": "Python",
+      "topics": [
+        "magnetic-fields",
+        "multi-term-atom",
+        "stokes-parameters",
+        "sun",
+        "synthesis"
+      ],
+      "stars": 5,
+      "url": "https://github.com/yakovkinii/SolRaT",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "is-isee/S2MFD",
+      "description": "Solar/Stellar Mean Field Dynamo Code",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "url": "https://github.com/is-isee/S2MFD",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tirth8205/code-review-graph",
+      "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
+      "language": "Python",
+      "topics": [
+        "ai-coding",
+        "claude",
+        "claude-code",
+        "code-review",
+        "graphrag",
+        "incremental",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "python",
+        "static-analysis",
+        "tree-sitter"
+      ],
+      "stars": 33256,
+      "url": "https://github.com/tirth8205/code-review-graph",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "bahayonghang/academic-writing-skills",
+      "description": "AI-powered post-writing toolkit for academic papers \u2014 format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-style paper audits. 5 skills for LaTeX, Typst & PDF. Focused on enhancing existing text quality, not generating from scratch.",
+      "language": "Python",
+      "topics": [
+        "academic",
+        "latex",
+        "typst"
+      ],
+      "stars": 618,
+      "url": "https://github.com/bahayonghang/academic-writing-skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "prime-radiant-inc/superpowers-autoresearch",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 60,
+      "url": "https://github.com/prime-radiant-inc/superpowers-autoresearch",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "google/agents-cli",
+      "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
+      "language": "Python",
+      "topics": [
+        "adk",
+        "agent-development-kit",
+        "agents",
+        "coding-agent",
+        "gemini",
+        "gemini-enterprise-agent-platform",
+        "generative-ai",
+        "google-cloud"
+      ],
+      "stars": 6629,
+      "url": "https://github.com/google/agents-cli",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "hugohe3/ppt-master",
+      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "aippt",
+        "office",
+        "powerpoint",
+        "powerpoint-generation",
+        "ppt",
+        "pptx",
+        "presentation",
+        "slide",
+        "slides"
+      ],
+      "stars": 86108,
+      "url": "https://github.com/hugohe3/ppt-master",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "federicodeponte/opendraft",
+      "description": "The open-source agent system that writes research papers with verified citations. Every citation checked against Crossref, OpenAlex and Semantic Scholar.",
+      "language": "Python",
+      "topics": [
+        "academic-writing",
+        "agents",
+        "ai-agents",
+        "citation-verification",
+        "citations",
+        "crossref",
+        "dissertation",
+        "literature-review",
+        "llm",
+        "multi-agent",
+        "open-source",
+        "openalex",
+        "python",
+        "research-assistant",
+        "research-paper",
+        "research-paper-generator",
+        "semantic-scholar",
+        "thesis",
+        "thesis-generator",
+        "thesis-writer"
+      ],
+      "stars": 567,
+      "url": "https://github.com/federicodeponte/opendraft",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "github/spec-kit",
+      "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "copilot",
+        "development",
+        "engineering",
+        "prd",
+        "spec",
+        "spec-driven"
+      ],
+      "stars": 156501,
+      "url": "https://github.com/github/spec-kit",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "AlexZio00/sovereign-skills",
+      "description": "22 production-grade skills for AI coding agents \u2014 setup, scope, discipline, code review, security, session management, governance, ops, and quality audits (eval-leakage, doc-drift, single-source-of-truth, skill routing). Works with Claude Code, Codex, and Cursor.",
+      "language": "Python",
+      "topics": [
+        "agentic-workflows",
+        "ai-agents",
+        "audit",
+        "claude-code",
+        "code-review",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "llm-agents",
+        "single-source-of-truth",
+        "skill-routing",
+        "skills",
+        "verification"
+      ],
+      "stars": 162,
+      "url": "https://github.com/AlexZio00/sovereign-skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jennyzzt/dgm",
+      "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
+      "language": "Python",
+      "topics": [],
+      "stars": 2639,
+      "url": "https://github.com/jennyzzt/dgm",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "PlasmaHua/PyMHD",
+      "description": "A Python package for post-processing MHD turbulence simulations.",
+      "language": "Python",
+      "topics": [],
+      "stars": 4,
+      "url": "https://github.com/PlasmaHua/PyMHD",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "yt-dlp/yt-dlp",
+      "description": "A feature-rich command-line audio/video downloader",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "stars": 217369,
+      "url": "https://github.com/yt-dlp/yt-dlp",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "openai/whisper",
+      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "language": "Python",
+      "topics": [],
+      "stars": 115301,
+      "url": "https://github.com/openai/whisper",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kimimgo/viznoir",
+      "description": "VTK is all you need. AI-Ready VTK visualization for science and engineering.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "cfd",
+        "headless-rendering",
+        "mcp",
+        "model-context-protocol",
+        "openfoam",
+        "python",
+        "scientific-visualization",
+        "visualization",
+        "vtk"
+      ],
+      "stars": 20,
+      "url": "https://github.com/kimimgo/viznoir",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tpeterka/ChatVis",
+      "description": "Scientific visualization agent and benchmark",
+      "language": "Python",
+      "topics": [],
+      "stars": 4,
+      "url": "https://github.com/tpeterka/ChatVis",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "llnl/paraview_mcp",
+      "description": "ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.",
+      "language": "Python",
+      "topics": [],
+      "stars": 80,
+      "url": "https://github.com/llnl/paraview_mcp",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pyvista/pyvista-mcp-server",
+      "description": "PyVista-based MCP (Model Context Protocol) server",
+      "language": "Python",
+      "topics": [],
+      "stars": 7,
+      "url": "https://github.com/pyvista/pyvista-mcp-server",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Data-Only-Greater/convergence",
+      "description": "A Python program to Perform Calculations Associated with a Grid Convergence Study",
+      "language": "Python",
+      "topics": [
+        "cfd",
+        "grid-convergence-analysis",
+        "mesh-independence"
+      ],
+      "stars": 9,
+      "url": "https://github.com/Data-Only-Greater/convergence",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ORNL/cfd-verify",
+      "description": "Solution verification for scientific computing",
+      "language": "Python",
+      "topics": [
+        "cfd",
+        "computational-fluid-dynamics",
+        "scientific-computing",
+        "uncertainty-quantification",
+        "validation",
+        "verification",
+        "vvuq"
+      ],
+      "stars": 7,
+      "url": "https://github.com/ORNL/cfd-verify",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "artificial-intelligence",
+        "automation",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "instagram",
+        "llms",
+        "mcp-server",
+        "openclaw",
+        "osint",
+        "python3",
+        "reddit",
+        "tiktok",
+        "twitter",
+        "youtube"
+      ],
+      "stars": 86567,
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "headroomlabs-ai/headroom",
+      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "anthropic",
+        "claude-code",
+        "compression",
+        "context-engineering",
+        "context-window",
+        "cursor",
+        "fastapi",
+        "langchain",
+        "llm",
+        "mcp",
+        "openai",
+        "prompt-engineering",
+        "proxy",
+        "python",
+        "rag",
+        "token-optimization",
+        "tokens",
+        "typescript"
+      ],
+      "stars": 82438,
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "matsuikentaro1/humanizer_academic",
+      "description": "A Claude Code skill that removes signs of AI-generated writing from academic medical papers, making them sound more natural and professionally written.",
+      "language": "Python",
+      "topics": [],
+      "stars": 336,
+      "url": "https://github.com/matsuikentaro1/humanizer_academic",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "blader/humanizer",
+      "description": "Agent skill that removes signs of AI-generated writing from text",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-humanizer",
+        "ai-writing",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "cursor",
+        "humanize-ai-text",
+        "humanizer",
+        "llm",
+        "prompt-engineering",
+        "writing-tools"
+      ],
+      "stars": 83331,
+      "url": "https://github.com/blader/humanizer",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Imbad0202/academic-research-skills",
+      "description": "Academic Research Skills for Claude Code: research \u2192 write \u2192 review \u2192 revise \u2192 finalize",
+      "language": "Python",
+      "topics": [
+        "academic-pipeline",
+        "academic-writing",
+        "ai-research",
+        "claude",
+        "claude-code",
+        "literature-review",
+        "peer-review",
+        "prompt-engineering"
+      ],
+      "stars": 61429,
+      "url": "https://github.com/Imbad0202/academic-research-skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "anthropics/defending-code-reference-harness",
+      "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
+      "language": "Python",
+      "topics": [
+        "security"
+      ],
+      "stars": 8100,
+      "url": "https://github.com/anthropics/defending-code-reference-harness",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "google-deepmind/science-skills",
+      "description": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
+      "language": "Python",
+      "topics": [],
+      "stars": 3881,
+      "url": "https://github.com/google-deepmind/science-skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Yuan1z0825/nature-skills",
+      "description": "\u7b26\u5408nature\u8bba\u6587\u5b66\u672f\u8868\u8fbe\u548c\u79d1\u7814\u7ed8\u56fe\u7684Skill",
+      "language": "Python",
+      "topics": [
+        "codex-skills",
+        "nature",
+        "nature-skills"
+      ],
+      "stars": 57879,
+      "url": "https://github.com/Yuan1z0825/nature-skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "openai/skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "topics": [],
+      "stars": 30669,
+      "url": "https://github.com/openai/skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Fortran-FOSS-Programmers/ford",
+      "description": "Automatically generates FORtran Documentation from comments within the code.",
+      "language": "Python",
+      "topics": [
+        "documentation-generator",
+        "documentation-tool",
+        "fortran",
+        "fortran-documenter",
+        "fortran-language",
+        "static-analysis"
+      ],
+      "stars": 461,
+      "url": "https://github.com/Fortran-FOSS-Programmers/ford",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Imbad0202/academic-research-skills-codex",
+      "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
+      "language": "Python",
+      "topics": [
+        "academic-pipeline",
+        "academic-research",
+        "academic-writing",
+        "ai-research",
+        "codex",
+        "literature-review",
+        "openai-codex",
+        "peer-review",
+        "prompt-engineering",
+        "research-assistant"
+      ],
+      "stars": 15999,
+      "url": "https://github.com/Imbad0202/academic-research-skills-codex",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/navier-stokes-jax",
+      "description": "A simple Navier Stokes solver written in JAX with inverse-problem optimizer",
+      "language": "Python",
+      "topics": [],
+      "stars": 11,
+      "url": "https://github.com/pmocz/navier-stokes-jax",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Squirbie/im-not-ai-codex",
+      "description": "Codex plugin port of epoko77-ai/im-not-ai for Korean AI-tell rewriting",
+      "language": "Python",
+      "topics": [],
+      "stars": 74,
+      "url": "https://github.com/Squirbie/im-not-ai-codex",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "soxoj/maigret",
+      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 6K websites",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "cybersecurity",
+        "identification",
+        "information-gathering",
+        "infosec",
+        "investigation",
+        "open-source",
+        "osint",
+        "osint-framework",
+        "osint-python",
+        "pentesting",
+        "python",
+        "python3",
+        "reconnaissance",
+        "redteam",
+        "scraping",
+        "sherlock",
+        "social-network",
+        "socmint",
+        "username"
+      ],
+      "stars": 42134,
+      "url": "https://github.com/soxoj/maigret",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wtbarnes/fiasco",
+      "description": "Python interface to the CHIANTI atomic database",
+      "language": "Python",
+      "topics": [
+        "astronomy",
+        "atomic-physics",
+        "chianti",
+        "chianti-atomic-database",
+        "python",
+        "solar",
+        "solar-physics",
+        "spectroscopy"
+      ],
+      "stars": 36,
+      "url": "https://github.com/wtbarnes/fiasco",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "NCAR/stokespy",
+      "description": "Package for analysis of solar spectropolarimetric data and inversions",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/NCAR/stokespy",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "epoko77-ai/im-not-ai",
+      "description": "AI\uac00 \uc4f4 \ud55c\uae00\uc744 \uc0ac\ub78c \uae00\ucc98\ub7fc \uc724\ubb38\ud558\ub294 \uc5d0\uc774\uc804\ud2b8 \uc2a4\ud0ac (Claude Code \u00b7 Codex CLI \u00b7 Gemini CLI \u00b7 GitHub Copilot CLI) \u2014 Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, awkward AI vocabulary and 80+ other AI tells",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-detection",
+        "claude",
+        "claude-code",
+        "claude-skill",
+        "codex",
+        "gemini-cli",
+        "github-copilot",
+        "humanizer",
+        "korean",
+        "korean-nlp",
+        "llm",
+        "nlp",
+        "translationese",
+        "writing"
+      ],
+      "stars": 7160,
+      "url": "https://github.com/epoko77-ai/im-not-ai",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "K-Dense-AI/mimeo",
+      "description": "Mimeograph an expert into a SKILL.md or AGENTS.md for your agent.",
+      "language": "Python",
+      "topics": [],
+      "stars": 300,
+      "url": "https://github.com/K-Dense-AI/mimeo",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SakanaAI/AI-Scientist-v2",
+      "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+      "language": "Python",
+      "topics": [],
+      "stars": 7655,
+      "url": "https://github.com/SakanaAI/AI-Scientist-v2",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "stars": 148835,
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "aradi/fypp",
+      "description": "Python powered Fortran preprocessor",
+      "language": "Python",
+      "topics": [
+        "fortran",
+        "metaprogramming",
+        "preprocessor"
+      ],
+      "stars": 221,
+      "url": "https://github.com/aradi/fypp",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Graphify-Labs/graphify",
+      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search",
+        "codex",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "graphify",
+        "graphrag",
+        "knowledge-graph",
+        "leiden",
+        "llm",
+        "mcp",
+        "openclaw",
+        "rag",
+        "skills",
+        "tree-sitter"
+      ],
+      "stars": 163672,
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Katagiri-Hoshino-Lab/VibeCodeHPC",
+      "description": "CLI-based multi-agents for Auto-Tuning (e.g. HPC code optimazation loops) supporting Local LLMs",
+      "language": "Python",
+      "topics": [
+        "auto-tuning",
+        "claude-code",
+        "cline-cli",
+        "codex-cli",
+        "gemini-cli",
+        "hpc",
+        "kimi-cli",
+        "local-llm",
+        "multiagent",
+        "opencode",
+        "qwen-code",
+        "ssh-agent",
+        "tmux",
+        "vibe-local"
+      ],
+      "stars": 44,
+      "url": "https://github.com/Katagiri-Hoshino-Lab/VibeCodeHPC",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ykawazura/calliope",
+      "description": "Three-dimensional pseudospectral MHD code for solving MRI-driven turbulence in a shearing frame",
+      "language": "Python",
+      "topics": [],
+      "stars": 6,
+      "url": "https://github.com/ykawazura/calliope",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "54yyyu/zotero-mcp",
+      "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "research-tools",
+        "semantic-search",
+        "zotero",
+        "zotero-plugin"
+      ],
+      "stars": 6520,
+      "url": "https://github.com/54yyyu/zotero-mcp",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "microsoft/markitdown",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "language": "Python",
+      "topics": [
+        "autogen",
+        "autogen-extension",
+        "langchain",
+        "markdown",
+        "microsoft-office",
+        "openai",
+        "pdf"
+      ],
+      "stars": 203433,
+      "url": "https://github.com/microsoft/markitdown",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ToBlick/mrx",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 32,
+      "url": "https://github.com/ToBlick/mrx",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "leo1200/astronomix",
+      "description": "differentiable (magneto)hydrodynamics for astrophysics in JAX",
+      "language": "Python",
+      "topics": [
+        "astrophysics",
+        "differentiable-programming",
+        "differentiable-simulations",
+        "fluid-dynamics",
+        "jax",
+        "mhd-simulation"
+      ],
+      "stars": 77,
+      "url": "https://github.com/leo1200/astronomix",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "666ghj/MiroFish",
+      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "financial-forecasting",
+        "future-prediction",
+        "knowledge-graph",
+        "llms",
+        "multi-agent-simulation",
+        "public-opinion-analysis",
+        "python3",
+        "social-prediction",
+        "swarm-intelligence"
+      ],
+      "stars": 88600,
+      "url": "https://github.com/666ghj/MiroFish",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "K-Dense-AI/claude-scientific-writer",
+      "description": "A general purpose scientific writer",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "skills",
+        "tools",
+        "writer"
+      ],
+      "stars": 2670,
+      "url": "https://github.com/K-Dense-AI/claude-scientific-writer",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "K-Dense-AI/scientific-agent-skills",
+      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude",
+        "claude-skills",
+        "claudecode",
+        "clinical-research",
+        "computational-biology",
+        "data-analysis",
+        "drug-discovery",
+        "genomics",
+        "materials-science",
+        "metabolomics",
+        "proteomics",
+        "scientific-computing",
+        "scientific-visualization"
+      ],
+      "stars": 61288,
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "LM-SAL/SunToday",
+      "description": "Repository for SunToday (https://suntoday.lmsal.com) images",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/LM-SAL/SunToday",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "glue-viz/glue-solar",
+      "description": "Work in progress solar physics plugins for glue :sun_with_face: ",
+      "language": "Python",
+      "topics": [],
+      "stars": 10,
+      "url": "https://github.com/glue-viz/glue-solar",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tiagopereira/rt-viz",
+      "description": "Radiative Transfer visualisations",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/tiagopereira/rt-viz",
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "huggingface/smolagents",
+      "description": "\ud83e\udd17 smolagents: a barebones library for agents that think in code.",
+      "language": "Python",
+      "topics": [],
+      "stars": 30938,
+      "url": "https://github.com/huggingface/smolagents",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "jiwoncpark/aracle",
+      "description": "Predictive model of solar magnetic flux emergence using deep learning",
+      "language": "Python",
+      "topics": [
+        "hmi",
+        "instance-segmentation",
+        "object-detection",
+        "spaceweather"
+      ],
+      "stars": 2,
+      "url": "https://github.com/jiwoncpark/aracle",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "spectralDNS/spectralDNS",
+      "description": "Spectral Navier Stokes (and similar) solvers in Python",
+      "language": "Python",
+      "topics": [],
+      "stars": 358,
+      "url": "https://github.com/spectralDNS/spectralDNS",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "openai/gpt-oss",
+      "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
+      "language": "Python",
+      "topics": [],
+      "stars": 20634,
+      "url": "https://github.com/openai/gpt-oss",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "neuraloperator/neuraloperator",
+      "description": "Learning in infinite dimension with neural operators.",
+      "language": "Python",
+      "topics": [
+        "fno",
+        "fourier-neural-operator",
+        "neural-operator",
+        "neural-operators",
+        "partial-differential-equations",
+        "pytorch",
+        "tensor-methods",
+        "tensorly"
+      ],
+      "stars": 4027,
+      "url": "https://github.com/neuraloperator/neuraloperator",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "davila7/claude-code-templates",
+      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "anthropic-claude",
+        "claude",
+        "claude-code",
+        "claude-code-plugins",
+        "cli",
+        "mcp",
+        "registry"
+      ],
+      "stars": 35166,
+      "url": "https://github.com/davila7/claude-code-templates",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "QwenLM/Qwen3-Coder",
+      "description": "Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.",
+      "language": "Python",
+      "topics": [],
+      "stars": 16898,
+      "url": "https://github.com/QwenLM/Qwen3-Coder",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cfinch/Shocksolution_Examples",
+      "description": "Example code from shocksolution.com",
+      "language": "Python",
+      "topics": [],
+      "stars": 93,
+      "url": "https://github.com/cfinch/Shocksolution_Examples",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "mem0ai/mem0",
+      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
+      "language": "Python",
+      "topics": [
+        "agentic-memory",
+        "agentic-memory-system",
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "genai",
+        "llm",
+        "long-term-memory",
+        "memory",
+        "memory-management",
+        "python",
+        "rag",
+        "state-management"
+      ],
+      "stars": 70811,
+      "url": "https://github.com/mem0ai/mem0",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/constrainedtransport-python",
+      "description": "Finite Volume Constrained Transport MHD simulation of the Orszag-Tang vortex",
+      "language": "Python",
+      "topics": [
+        "astrophysics",
+        "constrained-transport",
+        "finite-volume",
+        "magnetohydrodynamics",
+        "mhd",
+        "orszag-tang",
+        "scientific-computing",
+        "simulation",
+        "tutorial"
+      ],
+      "stars": 21,
+      "url": "https://github.com/pmocz/constrainedtransport-python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/finitevolume2-python",
+      "description": "Create Your Own Finite Volume Fluid Simulation (With Python) Part 2:  Boundary Conditions and Source Terms",
+      "language": "Python",
+      "topics": [
+        "euler-equation",
+        "finite-volume",
+        "rayleigh-taylor",
+        "scientific-computing",
+        "simulation",
+        "tutorial"
+      ],
+      "stars": 32,
+      "url": "https://github.com/pmocz/finitevolume2-python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/nbody-performance-comparison",
+      "description": "Directly compare performance of vectorized and for-loop implementations of the N-body problem in Matlab, Julia, and Python",
+      "language": "Python",
+      "topics": [],
+      "stars": 9,
+      "url": "https://github.com/pmocz/nbody-performance-comparison",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/cfd-comparison-python",
+      "description": "Comparison of various numerical methods for computational fluid dynamics",
+      "language": "Python",
+      "topics": [
+        "cfd",
+        "finite-volume",
+        "lattice-boltzmann",
+        "smoothed-particle-hydrodynamics",
+        "spectral-methods"
+      ],
+      "stars": 78,
+      "url": "https://github.com/pmocz/cfd-comparison-python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/KelvinHelmholtzInstability",
+      "description": "Kelvin Helmholtz Instability (KHI) simulation in python using a 2D finite volume scheme",
+      "language": "Python",
+      "topics": [],
+      "stars": 23,
+      "url": "https://github.com/pmocz/KelvinHelmholtzInstability",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JohannesBuchner/presentations",
+      "description": "Research presentations on Astronomy and Astrostatistics ",
+      "language": "Python",
+      "topics": [
+        "astronomy",
+        "astrophysics",
+        "astrostatistics",
+        "presentation-slides",
+        "research",
+        "statistics"
+      ],
+      "stars": 2,
+      "url": "https://github.com/JohannesBuchner/presentations",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JohannesBuchner/languagecheck",
+      "description": "Improve the language of your paper before submission",
+      "language": "Python",
+      "topics": [
+        "grammar-checker",
+        "language-analysis",
+        "latex",
+        "overleaf",
+        "proof-reading",
+        "publishing",
+        "python"
+      ],
+      "stars": 112,
+      "url": "https://github.com/JohannesBuchner/languagecheck",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "khumbird/nuen-rad-hyrdro",
+      "description": "1-D Lagrangian Radiation Hydrodynamics Code",
+      "language": "Python",
+      "topics": [],
+      "stars": 5,
+      "url": "https://github.com/khumbird/nuen-rad-hyrdro",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "okada39/pinn_cavity",
+      "description": "Physics informed neural network (PINN) for cavity flow governed by Navier-Stokes equation.",
+      "language": "Python",
+      "topics": [],
+      "stars": 165,
+      "url": "https://github.com/okada39/pinn_cavity",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "okada39/pinn_wave",
+      "description": "Physics Informed Neural Network (PINN) for the wave equation.",
+      "language": "Python",
+      "topics": [],
+      "stars": 214,
+      "url": "https://github.com/okada39/pinn_wave",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "justinh2002/mhd_data_analysis",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/justinh2002/mhd_data_analysis",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "justinh2002/num_methods_pack",
+      "description": "random numerical solvers for elliptic/hyperbolic pdes which i update at sporadic times, finite difference, finite elements, finite volume, pseuodpsectral etc",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/justinh2002/num_methods_pack",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "FinMacDov/PhD_codes",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/FinMacDov/PhD_codes",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Paper2Poster/Paper2Poster",
+      "description": "[NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "multi-agent-systems",
+        "paper",
+        "poster",
+        "pptx",
+        "task-automation"
+      ],
+      "stars": 4119,
+      "url": "https://github.com/Paper2Poster/Paper2Poster",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "predsci/MagMAP",
+      "description": "Python package for downloading and processing solar magnetograms.",
+      "language": "Python",
+      "topics": [],
+      "stars": 9,
+      "url": "https://github.com/predsci/MagMAP",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "predsci/OFT",
+      "description": "Open Source Flux Transport",
+      "language": "Python",
+      "topics": [],
+      "stars": 9,
+      "url": "https://github.com/predsci/OFT",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
+      "description": "Pocket Flow: Codebase to Tutorial",
+      "language": "Python",
+      "topics": [
+        "coding",
+        "large-language-model",
+        "large-language-models",
+        "llm",
+        "llm-agent",
+        "llm-agents",
+        "llm-application",
+        "llm-apps",
+        "llm-framework",
+        "llm-frameworks",
+        "llms",
+        "pocket-flow",
+        "pocketflow"
+      ],
+      "stars": 12819,
+      "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "komeisugiura/defn18",
+      "description": "Deep Flare Net 2018",
+      "language": "Python",
+      "topics": [],
+      "stars": 19,
+      "url": "https://github.com/komeisugiura/defn18",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "predsci/HipFT",
+      "description": "High-performance Flux Transport",
+      "language": "Python",
+      "topics": [
+        "do-concurrent",
+        "flux-transport",
+        "fortran",
+        "gpgpu",
+        "gpu",
+        "magnetogram",
+        "openmp",
+        "openmp-target",
+        "solar-physics",
+        "standard-parallelism",
+        "stdpar"
+      ],
+      "stars": 40,
+      "url": "https://github.com/predsci/HipFT",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DedalusProject/dedalus",
+      "description": "A flexible framework for solving PDEs with modern spectral methods.",
+      "language": "Python",
+      "topics": [
+        "fluid-dynamics",
+        "pde-solver",
+        "spectral-methods"
+      ],
+      "stars": 720,
+      "url": "https://github.com/DedalusProject/dedalus",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "DedalusProject/methods_paper_examples",
+      "description": "Example problems from the Dedalus methods paper.",
+      "language": "Python",
+      "topics": [],
+      "stars": 22,
+      "url": "https://github.com/DedalusProject/methods_paper_examples",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "Rui-Zhuo/Flux_emergence_of_bipolars_by_SDO",
+      "description": "Research code for investigating magnetic flux emergence and subsurface connectivity in solar active region 13664 using SDO/HMI observations, solenoidal kinematic-stack reconstruction (SoKS), and coronal NLFFF extrapolation.",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "url": "https://github.com/Rui-Zhuo/Flux_emergence_of_bipolars_by_SDO",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wtbarnes/sunkit-dem",
+      "description": "Differential Emission Measures",
+      "language": "Python",
+      "topics": [],
+      "stars": 3,
+      "url": "https://github.com/wtbarnes/sunkit-dem",
+      "archived": false,
+      "fork": true
+    },
+    {
+      "name": "andyto1234/eis_flare_project_esa_computer",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/andyto1234/eis_flare_project_esa_computer",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "okada39/pinn_burgers",
+      "description": "Physics Informed Neural Network (PINN) for Burgers' equation.",
+      "language": "Python",
+      "topics": [],
+      "stars": 76,
+      "url": "https://github.com/okada39/pinn_burgers",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pourion/solver_conservations",
+      "description": "1. 2D Riemann solver for conservation laws with WENO interpolation, and TVD-RK3 time integration/ 2. supporting HLL and MUSTA Riemann solvers / 3.  Option for Strang splitting with Gudonov fluxes  and Euler in time / 4. with a simple WENO-based advection method",
+      "language": "Python",
+      "topics": [],
+      "stars": 3,
+      "url": "https://github.com/pourion/solver_conservations",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "levimcclenny/SA-PINNs",
+      "description": "Implementation of the paper \"Self-Adaptive Physics-Informed Neural Networks using a Soft Attention Mechanism\" [AAAI-MLPS 2021]",
+      "language": "Python",
+      "topics": [
+        "adaptive-pinns",
+        "deep-learning",
+        "neural-network",
+        "neural-networks",
+        "pdes",
+        "physics-informed-learning",
+        "pinns",
+        "scientific-computing",
+        "sciml",
+        "stiff-pdes",
+        "tensorflow"
+      ],
+      "stars": 305,
+      "url": "https://github.com/levimcclenny/SA-PINNs",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "space-weather-KU/chainer-semi",
+      "description": "Chainer Playground\u306e\u653b\u7565\u672c\u3067\u3059",
+      "language": "Python",
+      "topics": [],
+      "stars": 4,
+      "url": "https://github.com/space-weather-KU/chainer-semi",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "fortran-lang/fortls",
+      "description": "fortls - Fortran Language Server",
+      "language": "Python",
+      "topics": [
+        "fortls",
+        "fortran",
+        "language-server-protocol",
+        "lsp"
+      ],
+      "stars": 353,
+      "url": "https://github.com/fortran-lang/fortls",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "GiMattia/PyPLUTO",
+      "description": "A data analysis Python package for the PLUTO code",
+      "language": "Python",
+      "topics": [
+        "python",
+        "visualization"
+      ],
+      "stars": 15,
+      "url": "https://github.com/GiMattia/PyPLUTO",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cheshirepezz/CEM",
+      "description": "Computational ElectroMagnetism on a Yee Lattice",
+      "language": "Python",
+      "topics": [
+        "cem",
+        "fdtd",
+        "maxwell-equation",
+        "plasma-physics",
+        "yee-grid"
+      ],
+      "stars": 19,
+      "url": "https://github.com/cheshirepezz/CEM",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cheshirepezz/esPiC1D",
+      "description": "1D Particle-in-Cell code using explicit method",
+      "language": "Python",
+      "topics": [
+        "fdtd",
+        "filamentation-instability",
+        "pic",
+        "plasma-physics",
+        "weibel-instability"
+      ],
+      "stars": 8,
+      "url": "https://github.com/cheshirepezz/esPiC1D",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "igarashitc/tython",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/igarashitc/tython",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "igarashitc/ThermalEquilibrium",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/igarashitc/ThermalEquilibrium",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wtbarnes/synthesizAR",
+      "description": "Python package for forward modeling optically-thin emission from field-aligned hydrodynamic models",
+      "language": "Python",
+      "topics": [],
+      "stars": 12,
+      "url": "https://github.com/wtbarnes/synthesizAR",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ahmadpeyvan/RiemannONet",
+      "description": "This repository consists of two-step training DeepONet code.",
+      "language": "Python",
+      "topics": [],
+      "stars": 13,
+      "url": "https://github.com/ahmadpeyvan/RiemannONet",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "RamiCassia/Godunov-Loss-Functions-for-Modelling-of-Hyperbolic-Conservation-Laws",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 3,
+      "url": "https://github.com/RamiCassia/Godunov-Loss-Functions-for-Modelling-of-Hyperbolic-Conservation-Laws",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "tlrh314/AurigaGCS",
+      "description": "Code for paper: The globular cluster system of the Auriga simulations.",
+      "language": "Python",
+      "topics": [],
+      "stars": 3,
+      "url": "https://github.com/tlrh314/AurigaGCS",
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "henrywatkins/gawain",
+      "description": "A simple numerical MHD simulation code in python.",
+      "language": "Python",
+      "topics": [
+        "magnetohydrodynamics",
+        "numerical-simulations",
+        "plasma-physics",
+        "python"
+      ],
+      "stars": 22,
+      "url": "https://github.com/henrywatkins/gawain",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "oekrice/outflow",
+      "description": "Python script to calculate equilibrium solutions of the magnetofrictional model, taking into account solar wind outflow in the solar corona.",
+      "language": "Python",
+      "topics": [],
+      "stars": 5,
+      "url": "https://github.com/oekrice/outflow",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "itztli/flares-monitor",
+      "description": "Check solar flares in real time",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/itztli/flares-monitor",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "opensbli/opensbli",
+      "description": "A framework for the automated derivation and parallel execution of finite difference solvers on a range of computer architectures.",
+      "language": "Python",
+      "topics": [
+        "automatic-code-generation",
+        "code-generation",
+        "compressible-fluid-dynamics",
+        "computational-fluid-dynamics",
+        "finite-differences",
+        "gpu-computing",
+        "high-performance-computing",
+        "numerical-modelling",
+        "parallel-computing"
+      ],
+      "stars": 116,
+      "url": "https://github.com/opensbli/opensbli",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/riemann-solver",
+      "description": "Riemann solver for the Euler equations",
+      "language": "Python",
+      "topics": [
+        "computational-fluid-dynamics",
+        "interactive",
+        "riemann-problem",
+        "scientific-computing",
+        "tutorial"
+      ],
+      "stars": 32,
+      "url": "https://github.com/pmocz/riemann-solver",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "ibackus/sod-shocktube",
+      "description": "A simple pythonic implementation of a Riemann solver for the analytic solution of the sod shock tube.",
+      "language": "Python",
+      "topics": [],
+      "stars": 31,
+      "url": "https://github.com/ibackus/sod-shocktube",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "github-nakasho/mhdflow_1d",
+      "description": "MHD simulation code with Python Interface",
+      "language": "Python",
+      "topics": [],
+      "stars": 5,
+      "url": "https://github.com/github-nakasho/mhdflow_1d",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "github-nakasho/solar-limb-darkening",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/github-nakasho/solar-limb-darkening",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/artificialneuralnetwork-python",
+      "description": "Artificial Neural Network for Image Classification",
+      "language": "Python",
+      "topics": [
+        "artificial-neural-networks",
+        "astrophysics",
+        "machine-learning",
+        "scientific-computing",
+        "tutorial"
+      ],
+      "stars": 13,
+      "url": "https://github.com/pmocz/artificialneuralnetwork-python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/advectiondiffusion-jax",
+      "description": "Solve the advection diffusion equations looped into an optimization problem with JAX/autodiff",
+      "language": "Python",
+      "topics": [
+        "automatic-differentiation",
+        "jax",
+        "scientific-computing",
+        "tutorial"
+      ],
+      "stars": 14,
+      "url": "https://github.com/pmocz/advectiondiffusion-jax",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "wacmkxiaoyi/Shockfinder",
+      "description": "ShockFinder is an interactive scientic simulation data analysis software based on python and supports multi-process, multi-mode, I/O access and drawing.",
+      "language": "Python",
+      "topics": [],
+      "stars": 3,
+      "url": "https://github.com/wacmkxiaoyi/Shockfinder",
+      "archived": true,
+      "fork": false
+    },
+    {
+      "name": "IhmeGroup/quail",
+      "description": "A lightweight discontinuous Galerkin code for teaching and prototyping",
+      "language": "Python",
+      "topics": [],
+      "stars": 67,
+      "url": "https://github.com/IhmeGroup/quail",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "alt2019/1d-wave-equation-PML-BC",
+      "description": "PML for 1d wave equation",
+      "language": "Python",
+      "topics": [],
+      "stars": 3,
+      "url": "https://github.com/alt2019/1d-wave-equation-PML-BC",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "shop2world/ultrashop",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "url": "https://github.com/shop2world/ultrashop",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "JeongHyunJin/Jeong2020_SolarFarsideMagnetograms",
+      "description": "Jeong et al. (2020) \"Solar coronal magnetic field extrapolation from synchronic data with AI-generated farside\", The Astrophysical Journal Letters, Volume 903, Issue 2, id.L25, 9 pp.",
+      "language": "Python",
+      "topics": [],
+      "stars": 6,
+      "url": "https://github.com/JeongHyunJin/Jeong2020_SolarFarsideMagnetograms",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "geoffvasil/nssl_mri",
+      "description": "Code for computing Magneto-Rotational Instability (MRI) eigenfunctions in the solar Near-Surface Shear Layer (NSSL)",
+      "language": "Python",
+      "topics": [],
+      "stars": 8,
+      "url": "https://github.com/geoffvasil/nssl_mri",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "pmocz/finitevolume-python",
+      "description": "Finite Volume simulation of the Kelvin-Helmholtz Instability",
+      "language": "Python",
+      "topics": [
+        "astrophysics",
+        "euler-equations",
+        "finite-volume",
+        "kelvin-helmholtz-instability",
+        "scientific-computing",
+        "simulation",
+        "tutorial"
+      ],
+      "stars": 150,
+      "url": "https://github.com/pmocz/finitevolume-python",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "cmoestl/3DCORE",
+      "description": "3D coronal mass ejection flux rope modeling",
+      "language": "Python",
+      "topics": [
+        "heliophysics",
+        "solarwind",
+        "spacephysics",
+        "spaceweather"
+      ],
+      "stars": 7,
+      "url": "https://github.com/cmoestl/3DCORE",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "kpetrovay/Polar-SFT",
+      "description": "The code in this repository solves the radial component of the magnetic  flux transport equation (induction equation) on the solar surface in  the 1D (axisymmetric) case, including a heuristic decay term -B_r/tau on  the right hand side.",
+      "language": "Python",
+      "topics": [
+        "solar-physics"
+      ],
+      "stars": 6,
+      "url": "https://github.com/kpetrovay/Polar-SFT",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "peichmb/non-axisymmetric-ft",
+      "description": "Transport of magnetic flux on the solar surface and interior. I wrote this code for this paper: https://doi.org/10.1051/0004-6361/201730509. Please, cite it if you use the code!",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "url": "https://github.com/peichmb/non-axisymmetric-ft",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "SWAT-Sheffield/Flux-Surfaces",
+      "description": "Run SAC and compute flux surfaces to do MHD wave analysis",
+      "language": "Python",
+      "topics": [],
+      "stars": 1,
+      "url": "https://github.com/SWAT-Sheffield/Flux-Surfaces",
+      "archived": false,
+      "fork": false
+    },
+    {
+      "name": "chianti-atomic/ChiantiPy",
+      "description": "ChiantiPy is a python package to calculate the radiative properties of astrophysical plasmas based on the CHIANTI atomic database",
+      "language": "Python",
+      "topics": [
+        "astrophysics",
+        "chianti",
+        "chianti-atomic-database",
+        "python",
+        "spectroscopy"
+      ],
+      "stars": 77,
+      "url": "https://github.com/chianti-atomic/ChiantiPy",
+      "archived": false,
+      "fork": false
+    }
+  ],
   "Uncategorized": [
     {
       "name": "zlab-princeton-internal/ai-paper-checking",
       "description": null,
       "language": null,
       "topics": [],
-      "stars": 308,
+      "stars": 319,
       "url": "https://github.com/zlab-princeton-internal/ai-paper-checking",
       "archived": false,
       "fork": false
@@ -19,7 +2215,7 @@
         "hacktoberfest",
         "homebrew"
       ],
-      "stars": 22351,
+      "stars": 22353,
       "url": "https://github.com/Homebrew/homebrew-cask",
       "archived": false,
       "fork": false
@@ -38,7 +2234,7 @@
         "scientific-writing",
         "writing-assistant"
       ],
-      "stars": 7840,
+      "stars": 7888,
       "url": "https://github.com/AIScientists-Dev/academic-humanizer",
       "archived": false,
       "fork": false
@@ -57,7 +2253,7 @@
         "pdf-viewer",
         "rust"
       ],
-      "stars": 24092,
+      "stars": 24181,
       "url": "https://github.com/storytold/pdfcraft",
       "archived": false,
       "fork": false
@@ -74,7 +2270,7 @@
         "raw-processing",
         "rust"
       ],
-      "stars": 17121,
+      "stars": 17143,
       "url": "https://github.com/storytold/lightcraft",
       "archived": false,
       "fork": false
@@ -91,7 +2287,7 @@
         "video-editor",
         "video-processing"
       ],
-      "stars": 20164,
+      "stars": 20201,
       "url": "https://github.com/storytold/filmcraft",
       "archived": false,
       "fork": false
@@ -109,7 +2305,7 @@
         "photo-editing",
         "rust"
       ],
-      "stars": 85315,
+      "stars": 85447,
       "url": "https://github.com/storytold/photocraft",
       "archived": false,
       "fork": false
@@ -125,7 +2321,7 @@
         "twitter",
         "x"
       ],
-      "stars": 14438,
+      "stars": 14439,
       "url": "https://github.com/zedeus/nitter",
       "archived": true,
       "fork": false
@@ -135,7 +2331,7 @@
       "description": "Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.",
       "language": "Shell",
       "topics": [],
-      "stars": 2595,
+      "stars": 2598,
       "url": "https://github.com/DannyMac180/sol-advisor",
       "archived": false,
       "fork": false
@@ -145,7 +2341,7 @@
       "description": "Algorithm powering the For You feed on X",
       "language": "Rust",
       "topics": [],
-      "stars": 34878,
+      "stars": 34903,
       "url": "https://github.com/xai-org/x-algorithm",
       "archived": false,
       "fork": false
@@ -164,7 +2360,7 @@
         "mermaid",
         "svg"
       ],
-      "stars": 83253,
+      "stars": 83449,
       "url": "https://github.com/cathrynlavery/diagram-design",
       "archived": false,
       "fork": false
@@ -174,7 +2370,7 @@
       "description": null,
       "language": "Rust",
       "topics": [],
-      "stars": 24048,
+      "stars": 24102,
       "url": "https://github.com/andrewyng/openworker",
       "archived": false,
       "fork": false
@@ -189,7 +2385,7 @@
         "courses",
         "curriculum"
       ],
-      "stars": 213800,
+      "stars": 213874,
       "url": "https://github.com/ossu/computer-science",
       "archived": false,
       "fork": false
@@ -218,7 +2414,7 @@
         "tui",
         "workspace-manager"
       ],
-      "stars": 56037,
+      "stars": 56144,
       "url": "https://github.com/herdrdev/herdr",
       "archived": false,
       "fork": false
@@ -228,7 +2424,7 @@
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
       "topics": [],
-      "stars": 71712,
+      "stars": 71944,
       "url": "https://github.com/Nutlope/hallmark",
       "archived": false,
       "fork": false
@@ -248,7 +2444,7 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "topics": [],
-      "stars": 353952,
+      "stars": 354814,
       "url": "https://github.com/mattpocock/skills",
       "archived": false,
       "fork": false
@@ -267,7 +2463,7 @@
         "subagent-driven-development",
         "superpowers"
       ],
-      "stars": 341386,
+      "stars": 341951,
       "url": "https://github.com/obra/superpowers",
       "archived": false,
       "fork": false
@@ -314,7 +2510,7 @@
         "neovim-plugin",
         "nvim"
       ],
-      "stars": 28036,
+      "stars": 28043,
       "url": "https://github.com/LazyVim/LazyVim",
       "archived": false,
       "fork": false
@@ -324,7 +2520,7 @@
       "description": "Beautiful, Modern & Opinionated Linux",
       "language": "Shell",
       "topics": [],
-      "stars": 48818,
+      "stars": 48876,
       "url": "https://github.com/omacom/omarchy",
       "archived": false,
       "fork": false
@@ -355,7 +2551,7 @@
         "opencode",
         "skills"
       ],
-      "stars": 59454,
+      "stars": 59549,
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "archived": false,
       "fork": false
@@ -379,7 +2575,7 @@
         "rust",
         "tauri"
       ],
-      "stars": 695,
+      "stars": 696,
       "url": "https://github.com/chrisryugj/Docufinder",
       "archived": false,
       "fork": false
@@ -389,7 +2585,7 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "topics": [],
-      "stars": 234847,
+      "stars": 235135,
       "url": "https://github.com/anomalyco/opencode",
       "archived": false,
       "fork": false
@@ -408,7 +2604,7 @@
         "markdown",
         "public-data"
       ],
-      "stars": 1568,
+      "stars": 1569,
       "url": "https://github.com/legalize-kr/legalize-kr",
       "archived": false,
       "fork": false
@@ -438,7 +2634,7 @@
         "obsidian",
         "obsidian-md"
       ],
-      "stars": 24353,
+      "stars": 24363,
       "url": "https://github.com/obsidianmd/obsidian-releases",
       "archived": false,
       "fork": false
@@ -448,7 +2644,7 @@
       "description": "tmux source code",
       "language": "C",
       "topics": [],
-      "stars": 51006,
+      "stars": 51008,
       "url": "https://github.com/tmux/tmux",
       "archived": false,
       "fork": false
@@ -467,7 +2663,7 @@
         "tcsh",
         "zsh"
       ],
-      "stars": 15629,
+      "stars": 15641,
       "url": "https://github.com/direnv/direnv",
       "archived": false,
       "fork": false
@@ -497,7 +2693,7 @@
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": null,
       "topics": [],
-      "stars": 242248,
+      "stars": 242500,
       "url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "archived": false,
       "fork": false
@@ -629,7 +2825,7 @@
         "portfolio-website",
         "theme"
       ],
-      "stars": 16444,
+      "stars": 16446,
       "url": "https://github.com/alshedivat/al-folio",
       "archived": false,
       "fork": false
@@ -886,7 +3082,7 @@
         "responsive-web-design",
         "rubygems"
       ],
-      "stars": 10358,
+      "stars": 10359,
       "url": "https://github.com/cotes2020/jekyll-theme-chirpy",
       "archived": false,
       "fork": false
@@ -958,7 +3154,7 @@
       "description": null,
       "language": null,
       "topics": [],
-      "stars": 1413,
+      "stars": 1529,
       "url": "https://github.com/zlab-princeton-internal/figure-guide",
       "archived": false,
       "fork": false
@@ -968,7 +3164,7 @@
       "description": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
       "language": null,
       "topics": [],
-      "stars": 2981,
+      "stars": 3196,
       "url": "https://github.com/zlab-princeton-internal/writing-guide",
       "archived": false,
       "fork": false
@@ -1030,7 +3226,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6290,
+      "stars": 6291,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -1040,7 +3236,7 @@
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18423,
+      "stars": 18433,
       "url": "https://github.com/langchain-ai/openwiki",
       "archived": false,
       "fork": false
@@ -1094,7 +3290,7 @@
         "internet-infrastructure",
         "nameserver"
       ],
-      "stars": 211879,
+      "stars": 211988,
       "url": "https://github.com/DigitalPlatDev/FreeDomain",
       "archived": false,
       "fork": false
@@ -1118,7 +3314,7 @@
         "swift",
         "teleprompter"
       ],
-      "stars": 1405,
+      "stars": 1404,
       "url": "https://github.com/saif0200/notchprompt",
       "archived": false,
       "fork": false
@@ -1131,7 +3327,7 @@
         "ai",
         "mcp"
       ],
-      "stars": 99418,
+      "stars": 99462,
       "url": "https://github.com/punkpeye/awesome-mcp-servers",
       "archived": false,
       "fork": false
@@ -1178,7 +3374,7 @@
         "slides",
         "themes"
       ],
-      "stars": 1070,
+      "stars": 1069,
       "url": "https://github.com/favourhong/Awesome-Marp",
       "archived": false,
       "fork": false
@@ -1219,7 +3415,7 @@
         "python",
         "rag"
       ],
-      "stars": 148712,
+      "stars": 148835,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "archived": false,
       "fork": false
@@ -1247,7 +3443,7 @@
         "codex-subagents",
         "subagents"
       ],
-      "stars": 6687,
+      "stars": 6693,
       "url": "https://github.com/VoltAgent/awesome-codex-subagents",
       "archived": false,
       "fork": false
@@ -1356,7 +3552,7 @@
         "tensor-methods",
         "tensorly"
       ],
-      "stars": 4026,
+      "stars": 4027,
       "url": "https://github.com/neuraloperator/neuraloperator",
       "archived": false,
       "fork": false
@@ -1453,7 +3649,7 @@
         "pocket-flow",
         "pocketflow"
       ],
-      "stars": 12814,
+      "stars": 12819,
       "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
       "archived": false,
       "fork": false
@@ -1858,7 +4054,7 @@
       "topics": [
         "mach"
       ],
-      "stars": 344,
+      "stars": 345,
       "url": "https://github.com/mdolab/adflow",
       "archived": false,
       "fork": false
@@ -2236,7 +4432,7 @@
         "scientific-computing",
         "simulation"
       ],
-      "stars": 456,
+      "stars": 457,
       "url": "https://github.com/MFlowCode/MFC",
       "archived": false,
       "fork": false
@@ -2475,7 +4671,7 @@
       "description": "M3D-C1 is a code for simulating magnetized plasmas using an extended-MHD model.",
       "language": "Fortran",
       "topics": [],
-      "stars": 48,
+      "stars": 50,
       "url": "https://github.com/PrincetonUniversity/M3DC1",
       "archived": false,
       "fork": false
@@ -3335,7 +5531,7 @@
         "high-performance-computing",
         "unstructured-meshes"
       ],
-      "stars": 302,
+      "stars": 303,
       "url": "https://github.com/flexi-framework/flexi",
       "archived": false,
       "fork": false
@@ -3485,7 +5681,7 @@
         "stellar-astrophysics",
         "stellar-evolution"
       ],
-      "stars": 269,
+      "stars": 270,
       "url": "https://github.com/MESAHub/mesa",
       "archived": false,
       "fork": false
@@ -3708,2199 +5904,13 @@
       "fork": false
     }
   ],
-  "Python Projects": [
-    {
-      "name": "labarba/sciwrite",
-      "description": "Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin Sainani's \"Writing in the Sciences\" methodology.",
-      "language": "Python",
-      "topics": [],
-      "stars": 1251,
-      "url": "https://github.com/labarba/sciwrite",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "stanfordnlp/dspy",
-      "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
-      "language": "Python",
-      "topics": [],
-      "stars": 39600,
-      "url": "https://github.com/stanfordnlp/dspy",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "t3dotgg/tstack",
-      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
-      "language": "Python",
-      "topics": [],
-      "stars": 5326,
-      "url": "https://github.com/t3dotgg/tstack",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "assafelovic/gpt-researcher",
-      "description": "An autonomous agent that conducts deep research on any data using any LLM providers",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "automation",
-        "deepresearch",
-        "llms",
-        "mcp",
-        "mcp-server",
-        "python",
-        "research",
-        "search",
-        "webscraping"
-      ],
-      "stars": 31263,
-      "url": "https://github.com/assafelovic/gpt-researcher",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "phone-harness/phone-harness",
-      "description": "let your agent control your phone",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "automation",
-        "developer-tools",
-        "mobile-ai",
-        "mobile-development"
-      ],
-      "stars": 7646,
-      "url": "https://github.com/phone-harness/phone-harness",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ai-job-search-dev/ai-job-search",
-      "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "career",
-        "claude-code",
-        "cover-letter",
-        "cv",
-        "interview-preparation",
-        "job-application",
-        "job-hunting",
-        "job-search",
-        "latex",
-        "resume"
-      ],
-      "stars": 76685,
-      "url": "https://github.com/ai-job-search-dev/ai-job-search",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "minhqdao/fortran-mcp",
-      "description": "Local MCP server providing curated Fortran documentation for AI-assisted development",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "ai-tools",
-        "coding-assistant",
-        "developer-tools",
-        "fortran",
-        "hybrid-search",
-        "lexical-search",
-        "llm-tooling",
-        "local-development",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "modern-fortran",
-        "rag",
-        "semantic-search",
-        "vector-search"
-      ],
-      "stars": 13,
-      "url": "https://github.com/minhqdao/fortran-mcp",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "cis-lagae/STAGGER",
-      "description": "Tools and tables to process models from the stagger-grid.",
-      "language": "Python",
-      "topics": [],
-      "stars": 4,
-      "url": "https://github.com/cis-lagae/STAGGER",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "RIKEN-RCCS/HPC-Agentic-SDK",
-      "description": "A marketplace of plugins (skills, mcp servers, etc) for R-CCS's research products and resources.",
-      "language": "Python",
-      "topics": [],
-      "stars": 9,
-      "url": "https://github.com/RIKEN-RCCS/HPC-Agentic-SDK",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "oraios/serena",
-      "description": "A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-coding",
-        "claude",
-        "claude-code",
-        "codex",
-        "ide",
-        "jetbrains",
-        "language-server",
-        "mcp-server",
-        "programming"
-      ],
-      "stars": 32409,
-      "url": "https://github.com/oraios/serena",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "SakanaAI/AI-Scientist-v3",
-      "description": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
-      "language": "Python",
-      "topics": [],
-      "stars": 897,
-      "url": "https://github.com/SakanaAI/AI-Scientist-v3",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ITA-Solar/helita",
-      "description": "A Python library for solar physics from the Institute of Theoretical Astrophysics, University of Oslo",
-      "language": "Python",
-      "topics": [],
-      "stars": 12,
-      "url": "https://github.com/ITA-Solar/helita",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "atlassian/atlassian-mcp-server",
-      "description": "Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cursor, VS Code, and other AI tools using OAuth 2.1 or API tokens.",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "atlassian",
-        "bitbucket",
-        "chatgpt",
-        "claude",
-        "compass",
-        "confluence",
-        "copilot",
-        "cursor",
-        "developer-tools",
-        "jira",
-        "jira-service-management",
-        "llm",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "oauth",
-        "rovo",
-        "vscode"
-      ],
-      "stars": 1221,
-      "url": "https://github.com/atlassian/atlassian-mcp-server",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Nanako0129/sepia",
-      "description": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-writing",
-        "antigravity",
-        "claude-code",
-        "codex",
-        "developer-tools",
-        "fiction",
-        "grok",
-        "humanizer",
-        "llm",
-        "prompt-engineering",
-        "writing-tools"
-      ],
-      "stars": 4124,
-      "url": "https://github.com/Nanako0129/sepia",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "miqdadbadjuber/anti-slop",
-      "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
-      "language": "Python",
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "ai-agents",
-        "ai-coding-agent",
-        "ai-slop",
-        "anti-slop",
-        "claude-code",
-        "copywriting",
-        "design-rules",
-        "ui-design"
-      ],
-      "stars": 11697,
-      "url": "https://github.com/miqdadbadjuber/anti-slop",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "alexgreensh/attention-span",
-      "description": "Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens.",
-      "language": "Python",
-      "topics": [
-        "adhd-friendly",
-        "ai-slop-reduction",
-        "anti-slop",
-        "claude-code",
-        "claude-plugin",
-        "claude-skills",
-        "eli5",
-        "explainability",
-        "explainable-ai",
-        "output-style",
-        "skills"
-      ],
-      "stars": 1665,
-      "url": "https://github.com/alexgreensh/attention-span",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "hacktivist123/agent-session-resume",
-      "description": "Cross-agent session resume skill for Claude Code, Codex, Antigravity, and OpenCode.",
-      "language": "Python",
-      "topics": [],
-      "stars": 246,
-      "url": "https://github.com/hacktivist123/agent-session-resume",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "maziarraissi/PINNs",
-      "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
-      "language": "Python",
-      "topics": [],
-      "stars": 6290,
-      "url": "https://github.com/maziarraissi/PINNs",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "fortran-lang/fprettify",
-      "description": "auto-formatter for modern fortran source code",
-      "language": "Python",
-      "topics": [
-        "auto-formatter",
-        "coding-style",
-        "developer-tools",
-        "fortran"
-      ],
-      "stars": 439,
-      "url": "https://github.com/fortran-lang/fprettify",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "guillaumemeyer/watermarks-remover",
-      "description": "A privacy-first app that strips AI watermarks from content you own.",
-      "language": "Python",
-      "topics": [
-        "agent-skill",
-        "ai",
-        "anthropic",
-        "c2pa",
-        "chatgpt",
-        "claude",
-        "gemini",
-        "openai",
-        "provenance",
-        "synthid",
-        "watermark",
-        "watermark-detection",
-        "watermark-tools",
-        "watermarking",
-        "watermarks"
-      ],
-      "stars": 30947,
-      "url": "https://github.com/guillaumemeyer/watermarks-remover",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "shepherd-agents/shepherd",
-      "description": "A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run. Couples agent and environments in a copy-on-write fork ~5x faster than docker commit, with ~95% KV-cache reuse on replay. Framework built for meta-agents to supervise, optimize, and train other agents",
-      "language": "Python",
-      "topics": [
-        "mcts-rl",
-        "meta-agents",
-        "meta-optimization",
-        "runtime-supervision",
-        "tree-rl",
-        "workflow-automation"
-      ],
-      "stars": 2703,
-      "url": "https://github.com/shepherd-agents/shepherd",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "JensHeitmann/humanizer-stack",
-      "description": "Two-pass pipeline for removing AI writing tells from outward-facing text: a surface pass plus a structural pass grounded in the StoryScope study. Packaged as Claude Code Skills.      Free community: skool.com/jens-ai-community-1306",
-      "language": "Python",
-      "topics": [
-        "ai-detection",
-        "ai-writing",
-        "anthropic",
-        "claude-code",
-        "claude-skills",
-        "humanizer",
-        "writing-tools"
-      ],
-      "stars": 422,
-      "url": "https://github.com/JensHeitmann/humanizer-stack",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "petergyang/no-ai-slop",
-      "description": "Removes 20+ patterns of AI slop from any piece of writing.",
-      "language": "Python",
-      "topics": [],
-      "stars": 14349,
-      "url": "https://github.com/petergyang/no-ai-slop",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "boutproject/STORM",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 13,
-      "url": "https://github.com/boutproject/STORM",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "yakovkinii/SolRaT",
-      "description": "SolRaT is a forward-modeling non-LTE radiative transfer code for stellar atmospheres",
-      "language": "Python",
-      "topics": [
-        "magnetic-fields",
-        "multi-term-atom",
-        "stokes-parameters",
-        "sun",
-        "synthesis"
-      ],
-      "stars": 5,
-      "url": "https://github.com/yakovkinii/SolRaT",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "is-isee/S2MFD",
-      "description": "Solar/Stellar Mean Field Dynamo Code",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "url": "https://github.com/is-isee/S2MFD",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "tirth8205/code-review-graph",
-      "description": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.",
-      "language": "Python",
-      "topics": [
-        "ai-coding",
-        "claude",
-        "claude-code",
-        "code-review",
-        "graphrag",
-        "incremental",
-        "knowledge-graph",
-        "llm",
-        "mcp",
-        "python",
-        "static-analysis",
-        "tree-sitter"
-      ],
-      "stars": 33237,
-      "url": "https://github.com/tirth8205/code-review-graph",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "bahayonghang/academic-writing-skills",
-      "description": "AI-powered post-writing toolkit for academic papers \u2014 format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-style paper audits. 5 skills for LaTeX, Typst & PDF. Focused on enhancing existing text quality, not generating from scratch.",
-      "language": "Python",
-      "topics": [
-        "academic",
-        "latex",
-        "typst"
-      ],
-      "stars": 618,
-      "url": "https://github.com/bahayonghang/academic-writing-skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "prime-radiant-inc/superpowers-autoresearch",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 60,
-      "url": "https://github.com/prime-radiant-inc/superpowers-autoresearch",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "google/agents-cli",
-      "description": "The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.",
-      "language": "Python",
-      "topics": [
-        "adk",
-        "agent-development-kit",
-        "agents",
-        "coding-agent",
-        "gemini",
-        "gemini-enterprise-agent-platform",
-        "generative-ai",
-        "google-cloud"
-      ],
-      "stars": 6619,
-      "url": "https://github.com/google/agents-cli",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "hugohe3/ppt-master",
-      "description": "AI turns documents or topics into real, native PowerPoint decks\u2014with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. \u00b7 by Hugo He",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "aippt",
-        "office",
-        "powerpoint",
-        "powerpoint-generation",
-        "ppt",
-        "pptx",
-        "presentation",
-        "slide",
-        "slides"
-      ],
-      "stars": 85865,
-      "url": "https://github.com/hugohe3/ppt-master",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "federicodeponte/opendraft",
-      "description": "The open-source agent system that writes research papers with verified citations. Every citation checked against Crossref, OpenAlex and Semantic Scholar.",
-      "language": "Python",
-      "topics": [
-        "academic-writing",
-        "agents",
-        "ai-agents",
-        "citation-verification",
-        "citations",
-        "crossref",
-        "dissertation",
-        "literature-review",
-        "llm",
-        "multi-agent",
-        "open-source",
-        "openalex",
-        "python",
-        "research-assistant",
-        "research-paper",
-        "research-paper-generator",
-        "semantic-scholar",
-        "thesis",
-        "thesis-generator",
-        "thesis-writer"
-      ],
-      "stars": 566,
-      "url": "https://github.com/federicodeponte/opendraft",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "github/spec-kit",
-      "description": "\ud83d\udcab Toolkit to help you get started with SDD or any other process!",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "copilot",
-        "development",
-        "engineering",
-        "prd",
-        "spec",
-        "spec-driven"
-      ],
-      "stars": 156406,
-      "url": "https://github.com/github/spec-kit",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "AlexZio00/sovereign-skills",
-      "description": "22 production-grade skills for AI coding agents \u2014 setup, scope, discipline, code review, security, session management, governance, ops, and quality audits (eval-leakage, doc-drift, single-source-of-truth, skill routing). Works with Claude Code, Codex, and Cursor.",
-      "language": "Python",
-      "topics": [
-        "agentic-workflows",
-        "ai-agents",
-        "audit",
-        "claude-code",
-        "code-review",
-        "codex",
-        "cursor",
-        "developer-tools",
-        "llm-agents",
-        "single-source-of-truth",
-        "skill-routing",
-        "skills",
-        "verification"
-      ],
-      "stars": 162,
-      "url": "https://github.com/AlexZio00/sovereign-skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "jennyzzt/dgm",
-      "description": "Darwin G\u00f6del Machine: Open-Ended Evolution of Self-Improving Agents",
-      "language": "Python",
-      "topics": [],
-      "stars": 2632,
-      "url": "https://github.com/jennyzzt/dgm",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "PlasmaHua/PyMHD",
-      "description": "A Python package for post-processing MHD turbulence simulations.",
-      "language": "Python",
-      "topics": [],
-      "stars": 4,
-      "url": "https://github.com/PlasmaHua/PyMHD",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "yt-dlp/yt-dlp",
-      "description": "A feature-rich command-line audio/video downloader",
-      "language": "Python",
-      "topics": [
-        "cli",
-        "downloader",
-        "python",
-        "sponsorblock",
-        "youtube-dl",
-        "youtube-downloader",
-        "yt-dlp"
-      ],
-      "stars": 217108,
-      "url": "https://github.com/yt-dlp/yt-dlp",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "openai/whisper",
-      "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
-      "language": "Python",
-      "topics": [],
-      "stars": 115217,
-      "url": "https://github.com/openai/whisper",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "kimimgo/viznoir",
-      "description": "VTK is all you need. AI-Ready VTK visualization for science and engineering.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "cfd",
-        "headless-rendering",
-        "mcp",
-        "model-context-protocol",
-        "openfoam",
-        "python",
-        "scientific-visualization",
-        "visualization",
-        "vtk"
-      ],
-      "stars": 20,
-      "url": "https://github.com/kimimgo/viznoir",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "tpeterka/ChatVis",
-      "description": "Scientific visualization agent and benchmark",
-      "language": "Python",
-      "topics": [],
-      "stars": 4,
-      "url": "https://github.com/tpeterka/ChatVis",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "llnl/paraview_mcp",
-      "description": "ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.",
-      "language": "Python",
-      "topics": [],
-      "stars": 80,
-      "url": "https://github.com/llnl/paraview_mcp",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pyvista/pyvista-mcp-server",
-      "description": "PyVista-based MCP (Model Context Protocol) server",
-      "language": "Python",
-      "topics": [],
-      "stars": 7,
-      "url": "https://github.com/pyvista/pyvista-mcp-server",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Data-Only-Greater/convergence",
-      "description": "A Python program to Perform Calculations Associated with a Grid Convergence Study",
-      "language": "Python",
-      "topics": [
-        "cfd",
-        "grid-convergence-analysis",
-        "mesh-independence"
-      ],
-      "stars": 9,
-      "url": "https://github.com/Data-Only-Greater/convergence",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ORNL/cfd-verify",
-      "description": "Solution verification for scientific computing",
-      "language": "Python",
-      "topics": [
-        "cfd",
-        "computational-fluid-dynamics",
-        "scientific-computing",
-        "uncertainty-quantification",
-        "validation",
-        "verification",
-        "vvuq"
-      ],
-      "stars": 7,
-      "url": "https://github.com/ORNL/cfd-verify",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "artificial-intelligence",
-        "automation",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-code-skills",
-        "claude-skills",
-        "codex",
-        "cursor",
-        "instagram",
-        "llms",
-        "mcp-server",
-        "openclaw",
-        "osint",
-        "python3",
-        "reddit",
-        "tiktok",
-        "twitter",
-        "youtube"
-      ],
-      "stars": 86221,
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "headroomlabs-ai/headroom",
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "anthropic",
-        "claude-code",
-        "compression",
-        "context-engineering",
-        "context-window",
-        "cursor",
-        "fastapi",
-        "langchain",
-        "llm",
-        "mcp",
-        "openai",
-        "prompt-engineering",
-        "proxy",
-        "python",
-        "rag",
-        "token-optimization",
-        "tokens",
-        "typescript"
-      ],
-      "stars": 82398,
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "matsuikentaro1/humanizer_academic",
-      "description": "A Claude Code skill that removes signs of AI-generated writing from academic medical papers, making them sound more natural and professionally written.",
-      "language": "Python",
-      "topics": [],
-      "stars": 335,
-      "url": "https://github.com/matsuikentaro1/humanizer_academic",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "blader/humanizer",
-      "description": "Agent skill that removes signs of AI-generated writing from text",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-humanizer",
-        "ai-writing",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "cursor",
-        "humanize-ai-text",
-        "humanizer",
-        "llm",
-        "prompt-engineering",
-        "writing-tools"
-      ],
-      "stars": 82942,
-      "url": "https://github.com/blader/humanizer",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Imbad0202/academic-research-skills",
-      "description": "Academic Research Skills for Claude Code: research \u2192 write \u2192 review \u2192 revise \u2192 finalize",
-      "language": "Python",
-      "topics": [
-        "academic-pipeline",
-        "academic-writing",
-        "ai-research",
-        "claude",
-        "claude-code",
-        "literature-review",
-        "peer-review",
-        "prompt-engineering"
-      ],
-      "stars": 61319,
-      "url": "https://github.com/Imbad0202/academic-research-skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "anthropics/defending-code-reference-harness",
-      "description": "Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize",
-      "language": "Python",
-      "topics": [
-        "security"
-      ],
-      "stars": 8097,
-      "url": "https://github.com/anthropics/defending-code-reference-harness",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "google-deepmind/science-skills",
-      "description": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
-      "language": "Python",
-      "topics": [],
-      "stars": 3875,
-      "url": "https://github.com/google-deepmind/science-skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Yuan1z0825/nature-skills",
-      "description": "\u7b26\u5408nature\u8bba\u6587\u5b66\u672f\u8868\u8fbe\u548c\u79d1\u7814\u7ed8\u56fe\u7684Skill",
-      "language": "Python",
-      "topics": [
-        "codex-skills",
-        "nature",
-        "nature-skills"
-      ],
-      "stars": 57762,
-      "url": "https://github.com/Yuan1z0825/nature-skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "openai/skills",
-      "description": "Skills Catalog for Codex",
-      "language": "Python",
-      "topics": [],
-      "stars": 30581,
-      "url": "https://github.com/openai/skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Fortran-FOSS-Programmers/ford",
-      "description": "Automatically generates FORtran Documentation from comments within the code.",
-      "language": "Python",
-      "topics": [
-        "documentation-generator",
-        "documentation-tool",
-        "fortran",
-        "fortran-documenter",
-        "fortran-language",
-        "static-analysis"
-      ],
-      "stars": 461,
-      "url": "https://github.com/Fortran-FOSS-Programmers/ford",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Imbad0202/academic-research-skills-codex",
-      "description": "Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows",
-      "language": "Python",
-      "topics": [
-        "academic-pipeline",
-        "academic-research",
-        "academic-writing",
-        "ai-research",
-        "codex",
-        "literature-review",
-        "openai-codex",
-        "peer-review",
-        "prompt-engineering",
-        "research-assistant"
-      ],
-      "stars": 15984,
-      "url": "https://github.com/Imbad0202/academic-research-skills-codex",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/navier-stokes-jax",
-      "description": "A simple Navier Stokes solver written in JAX with inverse-problem optimizer",
-      "language": "Python",
-      "topics": [],
-      "stars": 11,
-      "url": "https://github.com/pmocz/navier-stokes-jax",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Squirbie/im-not-ai-codex",
-      "description": "Codex plugin port of epoko77-ai/im-not-ai for Korean AI-tell rewriting",
-      "language": "Python",
-      "topics": [],
-      "stars": 74,
-      "url": "https://github.com/Squirbie/im-not-ai-codex",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "soxoj/maigret",
-      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 6K websites",
-      "language": "Python",
-      "topics": [
-        "cli",
-        "cybersecurity",
-        "identification",
-        "information-gathering",
-        "infosec",
-        "investigation",
-        "open-source",
-        "osint",
-        "osint-framework",
-        "osint-python",
-        "pentesting",
-        "python",
-        "python3",
-        "reconnaissance",
-        "redteam",
-        "scraping",
-        "sherlock",
-        "social-network",
-        "socmint",
-        "username"
-      ],
-      "stars": 42111,
-      "url": "https://github.com/soxoj/maigret",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "wtbarnes/fiasco",
-      "description": "Python interface to the CHIANTI atomic database",
-      "language": "Python",
-      "topics": [
-        "astronomy",
-        "atomic-physics",
-        "chianti",
-        "chianti-atomic-database",
-        "python",
-        "solar",
-        "solar-physics",
-        "spectroscopy"
-      ],
-      "stars": 36,
-      "url": "https://github.com/wtbarnes/fiasco",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "NCAR/stokespy",
-      "description": "Package for analysis of solar spectropolarimetric data and inversions",
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/NCAR/stokespy",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "epoko77-ai/im-not-ai",
-      "description": "AI\uac00 \uc4f4 \ud55c\uae00\uc744 \uc0ac\ub78c \uae00\ucc98\ub7fc \uc724\ubb38\ud558\ub294 \uc5d0\uc774\uc804\ud2b8 \uc2a4\ud0ac (Claude Code \u00b7 Codex CLI \u00b7 Gemini CLI \u00b7 GitHub Copilot CLI) \u2014 Korean AI-text humanizer: detects and rewrites translationese, mechanical parallelism, awkward AI vocabulary and 80+ other AI tells",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-detection",
-        "claude",
-        "claude-code",
-        "claude-skill",
-        "codex",
-        "gemini-cli",
-        "github-copilot",
-        "humanizer",
-        "korean",
-        "korean-nlp",
-        "llm",
-        "nlp",
-        "translationese",
-        "writing"
-      ],
-      "stars": 7150,
-      "url": "https://github.com/epoko77-ai/im-not-ai",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "K-Dense-AI/mimeo",
-      "description": "Mimeograph an expert into a SKILL.md or AGENTS.md for your agent.",
-      "language": "Python",
-      "topics": [],
-      "stars": 299,
-      "url": "https://github.com/K-Dense-AI/mimeo",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "SakanaAI/AI-Scientist-v2",
-      "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
-      "language": "Python",
-      "topics": [],
-      "stars": 7651,
-      "url": "https://github.com/SakanaAI/AI-Scientist-v2",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Shubhamsaboo/awesome-llm-apps",
-      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "llms",
-        "python",
-        "rag"
-      ],
-      "stars": 148712,
-      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "aradi/fypp",
-      "description": "Python powered Fortran preprocessor",
-      "language": "Python",
-      "topics": [
-        "fortran",
-        "metaprogramming",
-        "preprocessor"
-      ],
-      "stars": 221,
-      "url": "https://github.com/aradi/fypp",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Graphify-Labs/graphify",
-      "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "antigravity",
-        "ast",
-        "claude-code",
-        "code-analysis",
-        "code-search",
-        "codex",
-        "cursor",
-        "developer-tools",
-        "gemini",
-        "graphify",
-        "graphrag",
-        "knowledge-graph",
-        "leiden",
-        "llm",
-        "mcp",
-        "openclaw",
-        "rag",
-        "skills",
-        "tree-sitter"
-      ],
-      "stars": 163265,
-      "url": "https://github.com/Graphify-Labs/graphify",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Katagiri-Hoshino-Lab/VibeCodeHPC",
-      "description": "CLI-based multi-agents for Auto-Tuning (e.g. HPC code optimazation loops) supporting Local LLMs",
-      "language": "Python",
-      "topics": [
-        "auto-tuning",
-        "claude-code",
-        "cline-cli",
-        "codex-cli",
-        "gemini-cli",
-        "hpc",
-        "kimi-cli",
-        "local-llm",
-        "multiagent",
-        "opencode",
-        "qwen-code",
-        "ssh-agent",
-        "tmux",
-        "vibe-local"
-      ],
-      "stars": 44,
-      "url": "https://github.com/Katagiri-Hoshino-Lab/VibeCodeHPC",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ykawazura/calliope",
-      "description": "Three-dimensional pseudospectral MHD code for solving MRI-driven turbulence in a shearing frame",
-      "language": "Python",
-      "topics": [],
-      "stars": 6,
-      "url": "https://github.com/ykawazura/calliope",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "54yyyu/zotero-mcp",
-      "description": "Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summaries, analyze citations, and more.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "research-tools",
-        "semantic-search",
-        "zotero",
-        "zotero-plugin"
-      ],
-      "stars": 6504,
-      "url": "https://github.com/54yyyu/zotero-mcp",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "microsoft/markitdown",
-      "description": "Python tool for converting files and office documents to Markdown.",
-      "language": "Python",
-      "topics": [
-        "autogen",
-        "autogen-extension",
-        "langchain",
-        "markdown",
-        "microsoft-office",
-        "openai",
-        "pdf"
-      ],
-      "stars": 203173,
-      "url": "https://github.com/microsoft/markitdown",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ToBlick/mrx",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 32,
-      "url": "https://github.com/ToBlick/mrx",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "leo1200/astronomix",
-      "description": "differentiable (magneto)hydrodynamics for astrophysics in JAX",
-      "language": "Python",
-      "topics": [
-        "astrophysics",
-        "differentiable-programming",
-        "differentiable-simulations",
-        "fluid-dynamics",
-        "jax",
-        "mhd-simulation"
-      ],
-      "stars": 77,
-      "url": "https://github.com/leo1200/astronomix",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "666ghj/MiroFish",
-      "description": "A Simple and Universal Swarm Intelligence Engine, Predicting Anything. \u7b80\u6d01\u901a\u7528\u7684\u7fa4\u4f53\u667a\u80fd\u5f15\u64ce\uff0c\u9884\u6d4b\u4e07\u7269",
-      "language": "Python",
-      "topics": [
-        "agent-memory",
-        "financial-forecasting",
-        "future-prediction",
-        "knowledge-graph",
-        "llms",
-        "multi-agent-simulation",
-        "public-opinion-analysis",
-        "python3",
-        "social-prediction",
-        "swarm-intelligence"
-      ],
-      "stars": 88528,
-      "url": "https://github.com/666ghj/MiroFish",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "K-Dense-AI/claude-scientific-writer",
-      "description": "A general purpose scientific writer",
-      "language": "Python",
-      "topics": [
-        "ai-agents",
-        "anthropic",
-        "claude",
-        "skills",
-        "tools",
-        "writer"
-      ],
-      "stars": 2670,
-      "url": "https://github.com/K-Dense-AI/claude-scientific-writer",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "K-Dense-AI/scientific-agent-skills",
-      "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-scientist",
-        "bioinformatics",
-        "chemoinformatics",
-        "claude",
-        "claude-skills",
-        "claudecode",
-        "clinical-research",
-        "computational-biology",
-        "data-analysis",
-        "drug-discovery",
-        "genomics",
-        "materials-science",
-        "metabolomics",
-        "proteomics",
-        "scientific-computing",
-        "scientific-visualization"
-      ],
-      "stars": 61129,
-      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "LM-SAL/SunToday",
-      "description": "Repository for SunToday (https://suntoday.lmsal.com) images",
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/LM-SAL/SunToday",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "glue-viz/glue-solar",
-      "description": "Work in progress solar physics plugins for glue :sun_with_face: ",
-      "language": "Python",
-      "topics": [],
-      "stars": 10,
-      "url": "https://github.com/glue-viz/glue-solar",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "tiagopereira/rt-viz",
-      "description": "Radiative Transfer visualisations",
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/tiagopereira/rt-viz",
-      "archived": true,
-      "fork": false
-    },
-    {
-      "name": "huggingface/smolagents",
-      "description": "\ud83e\udd17 smolagents: a barebones library for agents that think in code.",
-      "language": "Python",
-      "topics": [],
-      "stars": 30919,
-      "url": "https://github.com/huggingface/smolagents",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "jiwoncpark/aracle",
-      "description": "Predictive model of solar magnetic flux emergence using deep learning",
-      "language": "Python",
-      "topics": [
-        "hmi",
-        "instance-segmentation",
-        "object-detection",
-        "spaceweather"
-      ],
-      "stars": 2,
-      "url": "https://github.com/jiwoncpark/aracle",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "spectralDNS/spectralDNS",
-      "description": "Spectral Navier Stokes (and similar) solvers in Python",
-      "language": "Python",
-      "topics": [],
-      "stars": 358,
-      "url": "https://github.com/spectralDNS/spectralDNS",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "openai/gpt-oss",
-      "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
-      "language": "Python",
-      "topics": [],
-      "stars": 20630,
-      "url": "https://github.com/openai/gpt-oss",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "neuraloperator/neuraloperator",
-      "description": "Learning in infinite dimension with neural operators.",
-      "language": "Python",
-      "topics": [
-        "fno",
-        "fourier-neural-operator",
-        "neural-operator",
-        "neural-operators",
-        "partial-differential-equations",
-        "pytorch",
-        "tensor-methods",
-        "tensorly"
-      ],
-      "stars": 4026,
-      "url": "https://github.com/neuraloperator/neuraloperator",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "davila7/claude-code-templates",
-      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "anthropic",
-        "anthropic-claude",
-        "claude",
-        "claude-code",
-        "claude-code-plugins",
-        "cli",
-        "mcp",
-        "registry"
-      ],
-      "stars": 35145,
-      "url": "https://github.com/davila7/claude-code-templates",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "QwenLM/Qwen3-Coder",
-      "description": "Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.",
-      "language": "Python",
-      "topics": [],
-      "stars": 16898,
-      "url": "https://github.com/QwenLM/Qwen3-Coder",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "cfinch/Shocksolution_Examples",
-      "description": "Example code from shocksolution.com",
-      "language": "Python",
-      "topics": [],
-      "stars": 93,
-      "url": "https://github.com/cfinch/Shocksolution_Examples",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "mem0ai/mem0",
-      "description": "The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.",
-      "language": "Python",
-      "topics": [
-        "agentic-memory",
-        "agentic-memory-system",
-        "agents",
-        "ai",
-        "ai-agents",
-        "chatgpt",
-        "genai",
-        "llm",
-        "long-term-memory",
-        "memory",
-        "memory-management",
-        "python",
-        "rag",
-        "state-management"
-      ],
-      "stars": 70762,
-      "url": "https://github.com/mem0ai/mem0",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/constrainedtransport-python",
-      "description": "Finite Volume Constrained Transport MHD simulation of the Orszag-Tang vortex",
-      "language": "Python",
-      "topics": [
-        "astrophysics",
-        "constrained-transport",
-        "finite-volume",
-        "magnetohydrodynamics",
-        "mhd",
-        "orszag-tang",
-        "scientific-computing",
-        "simulation",
-        "tutorial"
-      ],
-      "stars": 21,
-      "url": "https://github.com/pmocz/constrainedtransport-python",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/finitevolume2-python",
-      "description": "Create Your Own Finite Volume Fluid Simulation (With Python) Part 2:  Boundary Conditions and Source Terms",
-      "language": "Python",
-      "topics": [
-        "euler-equation",
-        "finite-volume",
-        "rayleigh-taylor",
-        "scientific-computing",
-        "simulation",
-        "tutorial"
-      ],
-      "stars": 32,
-      "url": "https://github.com/pmocz/finitevolume2-python",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/nbody-performance-comparison",
-      "description": "Directly compare performance of vectorized and for-loop implementations of the N-body problem in Matlab, Julia, and Python",
-      "language": "Python",
-      "topics": [],
-      "stars": 9,
-      "url": "https://github.com/pmocz/nbody-performance-comparison",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/cfd-comparison-python",
-      "description": "Comparison of various numerical methods for computational fluid dynamics",
-      "language": "Python",
-      "topics": [
-        "cfd",
-        "finite-volume",
-        "lattice-boltzmann",
-        "smoothed-particle-hydrodynamics",
-        "spectral-methods"
-      ],
-      "stars": 78,
-      "url": "https://github.com/pmocz/cfd-comparison-python",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/KelvinHelmholtzInstability",
-      "description": "Kelvin Helmholtz Instability (KHI) simulation in python using a 2D finite volume scheme",
-      "language": "Python",
-      "topics": [],
-      "stars": 23,
-      "url": "https://github.com/pmocz/KelvinHelmholtzInstability",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "JohannesBuchner/presentations",
-      "description": "Research presentations on Astronomy and Astrostatistics ",
-      "language": "Python",
-      "topics": [
-        "astronomy",
-        "astrophysics",
-        "astrostatistics",
-        "presentation-slides",
-        "research",
-        "statistics"
-      ],
-      "stars": 2,
-      "url": "https://github.com/JohannesBuchner/presentations",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "JohannesBuchner/languagecheck",
-      "description": "Improve the language of your paper before submission",
-      "language": "Python",
-      "topics": [
-        "grammar-checker",
-        "language-analysis",
-        "latex",
-        "overleaf",
-        "proof-reading",
-        "publishing",
-        "python"
-      ],
-      "stars": 112,
-      "url": "https://github.com/JohannesBuchner/languagecheck",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "khumbird/nuen-rad-hyrdro",
-      "description": "1-D Lagrangian Radiation Hydrodynamics Code",
-      "language": "Python",
-      "topics": [],
-      "stars": 5,
-      "url": "https://github.com/khumbird/nuen-rad-hyrdro",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "okada39/pinn_cavity",
-      "description": "Physics informed neural network (PINN) for cavity flow governed by Navier-Stokes equation.",
-      "language": "Python",
-      "topics": [],
-      "stars": 165,
-      "url": "https://github.com/okada39/pinn_cavity",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "okada39/pinn_wave",
-      "description": "Physics Informed Neural Network (PINN) for the wave equation.",
-      "language": "Python",
-      "topics": [],
-      "stars": 215,
-      "url": "https://github.com/okada39/pinn_wave",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "justinh2002/mhd_data_analysis",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/justinh2002/mhd_data_analysis",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "justinh2002/num_methods_pack",
-      "description": "random numerical solvers for elliptic/hyperbolic pdes which i update at sporadic times, finite difference, finite elements, finite volume, pseuodpsectral etc",
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/justinh2002/num_methods_pack",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "FinMacDov/PhD_codes",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/FinMacDov/PhD_codes",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Paper2Poster/Paper2Poster",
-      "description": "[NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "multi-agent-systems",
-        "paper",
-        "poster",
-        "pptx",
-        "task-automation"
-      ],
-      "stars": 4119,
-      "url": "https://github.com/Paper2Poster/Paper2Poster",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "predsci/MagMAP",
-      "description": "Python package for downloading and processing solar magnetograms.",
-      "language": "Python",
-      "topics": [],
-      "stars": 9,
-      "url": "https://github.com/predsci/MagMAP",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "predsci/OFT",
-      "description": "Open Source Flux Transport",
-      "language": "Python",
-      "topics": [],
-      "stars": 9,
-      "url": "https://github.com/predsci/OFT",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-      "description": "Pocket Flow: Codebase to Tutorial",
-      "language": "Python",
-      "topics": [
-        "coding",
-        "large-language-model",
-        "large-language-models",
-        "llm",
-        "llm-agent",
-        "llm-agents",
-        "llm-application",
-        "llm-apps",
-        "llm-framework",
-        "llm-frameworks",
-        "llms",
-        "pocket-flow",
-        "pocketflow"
-      ],
-      "stars": 12814,
-      "url": "https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "komeisugiura/defn18",
-      "description": "Deep Flare Net 2018",
-      "language": "Python",
-      "topics": [],
-      "stars": 19,
-      "url": "https://github.com/komeisugiura/defn18",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "predsci/HipFT",
-      "description": "High-performance Flux Transport",
-      "language": "Python",
-      "topics": [
-        "do-concurrent",
-        "flux-transport",
-        "fortran",
-        "gpgpu",
-        "gpu",
-        "magnetogram",
-        "openmp",
-        "openmp-target",
-        "solar-physics",
-        "standard-parallelism",
-        "stdpar"
-      ],
-      "stars": 40,
-      "url": "https://github.com/predsci/HipFT",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "DedalusProject/dedalus",
-      "description": "A flexible framework for solving PDEs with modern spectral methods.",
-      "language": "Python",
-      "topics": [
-        "fluid-dynamics",
-        "pde-solver",
-        "spectral-methods"
-      ],
-      "stars": 720,
-      "url": "https://github.com/DedalusProject/dedalus",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "DedalusProject/methods_paper_examples",
-      "description": "Example problems from the Dedalus methods paper.",
-      "language": "Python",
-      "topics": [],
-      "stars": 22,
-      "url": "https://github.com/DedalusProject/methods_paper_examples",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "Rui-Zhuo/Flux_emergence_of_bipolars_by_SDO",
-      "description": "Research code for investigating magnetic flux emergence and subsurface connectivity in solar active region 13664 using SDO/HMI observations, solenoidal kinematic-stack reconstruction (SoKS), and coronal NLFFF extrapolation.",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "url": "https://github.com/Rui-Zhuo/Flux_emergence_of_bipolars_by_SDO",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "wtbarnes/sunkit-dem",
-      "description": "Differential Emission Measures",
-      "language": "Python",
-      "topics": [],
-      "stars": 3,
-      "url": "https://github.com/wtbarnes/sunkit-dem",
-      "archived": false,
-      "fork": true
-    },
-    {
-      "name": "andyto1234/eis_flare_project_esa_computer",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/andyto1234/eis_flare_project_esa_computer",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "okada39/pinn_burgers",
-      "description": "Physics Informed Neural Network (PINN) for Burgers' equation.",
-      "language": "Python",
-      "topics": [],
-      "stars": 76,
-      "url": "https://github.com/okada39/pinn_burgers",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pourion/solver_conservations",
-      "description": "1. 2D Riemann solver for conservation laws with WENO interpolation, and TVD-RK3 time integration/ 2. supporting HLL and MUSTA Riemann solvers / 3.  Option for Strang splitting with Gudonov fluxes  and Euler in time / 4. with a simple WENO-based advection method",
-      "language": "Python",
-      "topics": [],
-      "stars": 3,
-      "url": "https://github.com/pourion/solver_conservations",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "levimcclenny/SA-PINNs",
-      "description": "Implementation of the paper \"Self-Adaptive Physics-Informed Neural Networks using a Soft Attention Mechanism\" [AAAI-MLPS 2021]",
-      "language": "Python",
-      "topics": [
-        "adaptive-pinns",
-        "deep-learning",
-        "neural-network",
-        "neural-networks",
-        "pdes",
-        "physics-informed-learning",
-        "pinns",
-        "scientific-computing",
-        "sciml",
-        "stiff-pdes",
-        "tensorflow"
-      ],
-      "stars": 304,
-      "url": "https://github.com/levimcclenny/SA-PINNs",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "space-weather-KU/chainer-semi",
-      "description": "Chainer Playground\u306e\u653b\u7565\u672c\u3067\u3059",
-      "language": "Python",
-      "topics": [],
-      "stars": 4,
-      "url": "https://github.com/space-weather-KU/chainer-semi",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "fortran-lang/fortls",
-      "description": "fortls - Fortran Language Server",
-      "language": "Python",
-      "topics": [
-        "fortls",
-        "fortran",
-        "language-server-protocol",
-        "lsp"
-      ],
-      "stars": 353,
-      "url": "https://github.com/fortran-lang/fortls",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "GiMattia/PyPLUTO",
-      "description": "A data analysis Python package for the PLUTO code",
-      "language": "Python",
-      "topics": [
-        "python",
-        "visualization"
-      ],
-      "stars": 15,
-      "url": "https://github.com/GiMattia/PyPLUTO",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "cheshirepezz/CEM",
-      "description": "Computational ElectroMagnetism on a Yee Lattice",
-      "language": "Python",
-      "topics": [
-        "cem",
-        "fdtd",
-        "maxwell-equation",
-        "plasma-physics",
-        "yee-grid"
-      ],
-      "stars": 19,
-      "url": "https://github.com/cheshirepezz/CEM",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "cheshirepezz/esPiC1D",
-      "description": "1D Particle-in-Cell code using explicit method",
-      "language": "Python",
-      "topics": [
-        "fdtd",
-        "filamentation-instability",
-        "pic",
-        "plasma-physics",
-        "weibel-instability"
-      ],
-      "stars": 8,
-      "url": "https://github.com/cheshirepezz/esPiC1D",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "igarashitc/tython",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/igarashitc/tython",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "igarashitc/ThermalEquilibrium",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/igarashitc/ThermalEquilibrium",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "wtbarnes/synthesizAR",
-      "description": "Python package for forward modeling optically-thin emission from field-aligned hydrodynamic models",
-      "language": "Python",
-      "topics": [],
-      "stars": 12,
-      "url": "https://github.com/wtbarnes/synthesizAR",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ahmadpeyvan/RiemannONet",
-      "description": "This repository consists of two-step training DeepONet code.",
-      "language": "Python",
-      "topics": [],
-      "stars": 13,
-      "url": "https://github.com/ahmadpeyvan/RiemannONet",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "RamiCassia/Godunov-Loss-Functions-for-Modelling-of-Hyperbolic-Conservation-Laws",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 3,
-      "url": "https://github.com/RamiCassia/Godunov-Loss-Functions-for-Modelling-of-Hyperbolic-Conservation-Laws",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "tlrh314/AurigaGCS",
-      "description": "Code for paper: The globular cluster system of the Auriga simulations.",
-      "language": "Python",
-      "topics": [],
-      "stars": 3,
-      "url": "https://github.com/tlrh314/AurigaGCS",
-      "archived": true,
-      "fork": false
-    },
-    {
-      "name": "henrywatkins/gawain",
-      "description": "A simple numerical MHD simulation code in python.",
-      "language": "Python",
-      "topics": [
-        "magnetohydrodynamics",
-        "numerical-simulations",
-        "plasma-physics",
-        "python"
-      ],
-      "stars": 22,
-      "url": "https://github.com/henrywatkins/gawain",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "oekrice/outflow",
-      "description": "Python script to calculate equilibrium solutions of the magnetofrictional model, taking into account solar wind outflow in the solar corona.",
-      "language": "Python",
-      "topics": [],
-      "stars": 5,
-      "url": "https://github.com/oekrice/outflow",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "itztli/flares-monitor",
-      "description": "Check solar flares in real time",
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/itztli/flares-monitor",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "opensbli/opensbli",
-      "description": "A framework for the automated derivation and parallel execution of finite difference solvers on a range of computer architectures.",
-      "language": "Python",
-      "topics": [
-        "automatic-code-generation",
-        "code-generation",
-        "compressible-fluid-dynamics",
-        "computational-fluid-dynamics",
-        "finite-differences",
-        "gpu-computing",
-        "high-performance-computing",
-        "numerical-modelling",
-        "parallel-computing"
-      ],
-      "stars": 116,
-      "url": "https://github.com/opensbli/opensbli",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/riemann-solver",
-      "description": "Riemann solver for the Euler equations",
-      "language": "Python",
-      "topics": [
-        "computational-fluid-dynamics",
-        "interactive",
-        "riemann-problem",
-        "scientific-computing",
-        "tutorial"
-      ],
-      "stars": 32,
-      "url": "https://github.com/pmocz/riemann-solver",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "ibackus/sod-shocktube",
-      "description": "A simple pythonic implementation of a Riemann solver for the analytic solution of the sod shock tube.",
-      "language": "Python",
-      "topics": [],
-      "stars": 31,
-      "url": "https://github.com/ibackus/sod-shocktube",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "github-nakasho/mhdflow_1d",
-      "description": "MHD simulation code with Python Interface",
-      "language": "Python",
-      "topics": [],
-      "stars": 5,
-      "url": "https://github.com/github-nakasho/mhdflow_1d",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "github-nakasho/solar-limb-darkening",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/github-nakasho/solar-limb-darkening",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/artificialneuralnetwork-python",
-      "description": "Artificial Neural Network for Image Classification",
-      "language": "Python",
-      "topics": [
-        "artificial-neural-networks",
-        "astrophysics",
-        "machine-learning",
-        "scientific-computing",
-        "tutorial"
-      ],
-      "stars": 13,
-      "url": "https://github.com/pmocz/artificialneuralnetwork-python",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/advectiondiffusion-jax",
-      "description": "Solve the advection diffusion equations looped into an optimization problem with JAX/autodiff",
-      "language": "Python",
-      "topics": [
-        "automatic-differentiation",
-        "jax",
-        "scientific-computing",
-        "tutorial"
-      ],
-      "stars": 14,
-      "url": "https://github.com/pmocz/advectiondiffusion-jax",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "wacmkxiaoyi/Shockfinder",
-      "description": "ShockFinder is an interactive scientic simulation data analysis software based on python and supports multi-process, multi-mode, I/O access and drawing.",
-      "language": "Python",
-      "topics": [],
-      "stars": 3,
-      "url": "https://github.com/wacmkxiaoyi/Shockfinder",
-      "archived": true,
-      "fork": false
-    },
-    {
-      "name": "IhmeGroup/quail",
-      "description": "A lightweight discontinuous Galerkin code for teaching and prototyping",
-      "language": "Python",
-      "topics": [],
-      "stars": 67,
-      "url": "https://github.com/IhmeGroup/quail",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "alt2019/1d-wave-equation-PML-BC",
-      "description": "PML for 1d wave equation",
-      "language": "Python",
-      "topics": [],
-      "stars": 3,
-      "url": "https://github.com/alt2019/1d-wave-equation-PML-BC",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "shop2world/ultrashop",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "url": "https://github.com/shop2world/ultrashop",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "JeongHyunJin/Jeong2020_SolarFarsideMagnetograms",
-      "description": "Jeong et al. (2020) \"Solar coronal magnetic field extrapolation from synchronic data with AI-generated farside\", The Astrophysical Journal Letters, Volume 903, Issue 2, id.L25, 9 pp.",
-      "language": "Python",
-      "topics": [],
-      "stars": 6,
-      "url": "https://github.com/JeongHyunJin/Jeong2020_SolarFarsideMagnetograms",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "geoffvasil/nssl_mri",
-      "description": "Code for computing Magneto-Rotational Instability (MRI) eigenfunctions in the solar Near-Surface Shear Layer (NSSL)",
-      "language": "Python",
-      "topics": [],
-      "stars": 8,
-      "url": "https://github.com/geoffvasil/nssl_mri",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "pmocz/finitevolume-python",
-      "description": "Finite Volume simulation of the Kelvin-Helmholtz Instability",
-      "language": "Python",
-      "topics": [
-        "astrophysics",
-        "euler-equations",
-        "finite-volume",
-        "kelvin-helmholtz-instability",
-        "scientific-computing",
-        "simulation",
-        "tutorial"
-      ],
-      "stars": 150,
-      "url": "https://github.com/pmocz/finitevolume-python",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "cmoestl/3DCORE",
-      "description": "3D coronal mass ejection flux rope modeling",
-      "language": "Python",
-      "topics": [
-        "heliophysics",
-        "solarwind",
-        "spacephysics",
-        "spaceweather"
-      ],
-      "stars": 7,
-      "url": "https://github.com/cmoestl/3DCORE",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "kpetrovay/Polar-SFT",
-      "description": "The code in this repository solves the radial component of the magnetic  flux transport equation (induction equation) on the solar surface in  the 1D (axisymmetric) case, including a heuristic decay term -B_r/tau on  the right hand side.",
-      "language": "Python",
-      "topics": [
-        "solar-physics"
-      ],
-      "stars": 6,
-      "url": "https://github.com/kpetrovay/Polar-SFT",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "peichmb/non-axisymmetric-ft",
-      "description": "Transport of magnetic flux on the solar surface and interior. I wrote this code for this paper: https://doi.org/10.1051/0004-6361/201730509. Please, cite it if you use the code!",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "url": "https://github.com/peichmb/non-axisymmetric-ft",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "SWAT-Sheffield/Flux-Surfaces",
-      "description": "Run SAC and compute flux surfaces to do MHD wave analysis",
-      "language": "Python",
-      "topics": [],
-      "stars": 1,
-      "url": "https://github.com/SWAT-Sheffield/Flux-Surfaces",
-      "archived": false,
-      "fork": false
-    },
-    {
-      "name": "chianti-atomic/ChiantiPy",
-      "description": "ChiantiPy is a python package to calculate the radiative properties of astrophysical plasmas based on the CHIANTI atomic database",
-      "language": "Python",
-      "topics": [
-        "astrophysics",
-        "chianti",
-        "chianti-atomic-database",
-        "python",
-        "spectroscopy"
-      ],
-      "stars": 76,
-      "url": "https://github.com/chianti-atomic/ChiantiPy",
-      "archived": false,
-      "fork": false
-    }
-  ],
   "Machine Learning & AI": [
     {
       "name": "DannyMac180/skills",
       "description": "AI agent skills created by me: Dan McAteer",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1196,
+      "stars": 1201,
       "url": "https://github.com/DannyMac180/skills",
       "archived": false,
       "fork": false
@@ -5921,7 +5931,7 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 28938,
+      "stars": 29160,
       "url": "https://github.com/citrolabs/ego-lite",
       "archived": false,
       "fork": false
@@ -5944,7 +5954,7 @@
         "latex",
         "resume"
       ],
-      "stars": 76685,
+      "stars": 76779,
       "url": "https://github.com/ai-job-search-dev/ai-job-search",
       "archived": false,
       "fork": false
@@ -5975,7 +5985,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1221,
+      "stars": 1222,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -5998,7 +6008,7 @@
         "prompt-engineering",
         "writing-tools"
       ],
-      "stars": 4124,
+      "stars": 4128,
       "url": "https://github.com/Nanako0129/sepia",
       "archived": false,
       "fork": false
@@ -6019,7 +6029,7 @@
         "design-rules",
         "ui-design"
       ],
-      "stars": 11697,
+      "stars": 11734,
       "url": "https://github.com/miqdadbadjuber/anti-slop",
       "archived": false,
       "fork": false
@@ -6029,7 +6039,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6290,
+      "stars": 6291,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -6055,7 +6065,7 @@
         "watermarking",
         "watermarks"
       ],
-      "stars": 30947,
+      "stars": 31004,
       "url": "https://github.com/guillaumemeyer/watermarks-remover",
       "archived": false,
       "fork": false
@@ -6065,7 +6075,7 @@
       "description": "A skill file for removing AI tells from prose",
       "language": null,
       "topics": [],
-      "stars": 19747,
+      "stars": 19770,
       "url": "https://github.com/hardikpandya/stop-slop",
       "archived": false,
       "fork": false
@@ -6085,7 +6095,7 @@
         "markdown",
         "review"
       ],
-      "stars": 1513,
+      "stars": 1515,
       "url": "https://github.com/petergyang/human-review",
       "archived": false,
       "fork": false
@@ -6116,7 +6126,7 @@
         "safari-extension",
         "webmcp"
       ],
-      "stars": 1913,
+      "stars": 1923,
       "url": "https://github.com/webbrain-one/webbrain",
       "archived": false,
       "fork": false
@@ -6134,7 +6144,7 @@
         "humanizer",
         "writing-tools"
       ],
-      "stars": 422,
+      "stars": 424,
       "url": "https://github.com/JensHeitmann/humanizer-stack",
       "archived": false,
       "fork": false
@@ -6144,7 +6154,7 @@
       "description": "Removes 20+ patterns of AI slop from any piece of writing.",
       "language": "Python",
       "topics": [],
-      "stars": 14349,
+      "stars": 14364,
       "url": "https://github.com/petergyang/no-ai-slop",
       "archived": false,
       "fork": false
@@ -6185,7 +6195,7 @@
         "static-analysis",
         "tree-sitter"
       ],
-      "stars": 33237,
+      "stars": 33256,
       "url": "https://github.com/tirth8205/code-review-graph",
       "archived": false,
       "fork": false
@@ -6195,7 +6205,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 127909,
+      "stars": 128147,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
@@ -6234,7 +6244,7 @@
         "word",
         "xlsx"
       ],
-      "stars": 34182,
+      "stars": 34204,
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "archived": false,
       "fork": false
@@ -6265,7 +6275,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 50214,
+      "stars": 50249,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -6306,7 +6316,7 @@
         "windsurf",
         "windsurf-ai"
       ],
-      "stars": 145249,
+      "stars": 145260,
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "archived": false,
       "fork": false
@@ -6325,7 +6335,7 @@
         "generative-ai",
         "google-cloud"
       ],
-      "stars": 6619,
+      "stars": 6629,
       "url": "https://github.com/google/agents-cli",
       "archived": false,
       "fork": false
@@ -6346,7 +6356,7 @@
         "slide",
         "slides"
       ],
-      "stars": 85865,
+      "stars": 86108,
       "url": "https://github.com/hugohe3/ppt-master",
       "archived": false,
       "fork": false
@@ -6361,7 +6371,7 @@
         "codex",
         "swift"
       ],
-      "stars": 23856,
+      "stars": 23866,
       "url": "https://github.com/steipete/CodexBar",
       "archived": false,
       "fork": false
@@ -6413,7 +6423,7 @@
         "mcp",
         "prompt-engineering"
       ],
-      "stars": 11948,
+      "stars": 11953,
       "url": "https://github.com/cobusgreyling/loop-engineering",
       "archived": false,
       "fork": false
@@ -6442,7 +6452,7 @@
         "sociology",
         "statspai"
       ],
-      "stars": 5658,
+      "stars": 5670,
       "url": "https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills",
       "archived": false,
       "fork": false
@@ -6473,7 +6483,7 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 217279,
+      "stars": 217881,
       "url": "https://github.com/DietrichGebert/ponytail",
       "archived": false,
       "fork": false
@@ -6530,7 +6540,7 @@
         "tools",
         "transparency"
       ],
-      "stars": 54152,
+      "stars": 54196,
       "url": "https://github.com/elder-plinius/CL4R1T4S",
       "archived": false,
       "fork": false
@@ -6561,7 +6571,7 @@
         "twitter",
         "youtube"
       ],
-      "stars": 86221,
+      "stars": 86567,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "archived": false,
       "fork": false
@@ -6583,7 +6593,7 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 131739,
+      "stars": 132146,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "archived": false,
       "fork": false
@@ -6614,7 +6624,7 @@
         "opentui",
         "token-usage"
       ],
-      "stars": 6056,
+      "stars": 6067,
       "url": "https://github.com/junhoyeo/tokscale",
       "archived": false,
       "fork": false
@@ -6660,7 +6670,7 @@
       "description": "LLM-Wiki \u2014 \ub300\ud559\uc6d0\uc0dd\uc744 \uc704\ud55c AI \uc9c0\uc2dd \ubca0\uc774\uc2a4 (\ubd84\ud574\uc0dd\ubb3c\ud559 \ub300\ud559\uc6d0 \ud2b9\uac15, \uc548\uc900\uc6a9)",
       "language": "HTML",
       "topics": [],
-      "stars": 14,
+      "stars": 15,
       "url": "https://github.com/joonan30/lecture-llm-wiki",
       "archived": false,
       "fork": false
@@ -6686,7 +6696,7 @@
         "translationese",
         "writing"
       ],
-      "stars": 7150,
+      "stars": 7160,
       "url": "https://github.com/epoko77-ai/im-not-ai",
       "archived": false,
       "fork": false
@@ -6703,7 +6713,7 @@
         "cursor",
         "skills"
       ],
-      "stars": 125956,
+      "stars": 126113,
       "url": "https://github.com/addyosmani/agent-skills",
       "archived": false,
       "fork": false
@@ -6713,7 +6723,7 @@
       "description": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
       "language": "Python",
       "topics": [],
-      "stars": 7651,
+      "stars": 7655,
       "url": "https://github.com/SakanaAI/AI-Scientist-v2",
       "archived": false,
       "fork": false
@@ -6728,7 +6738,7 @@
         "python",
         "rag"
       ],
-      "stars": 148712,
+      "stars": 148835,
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
       "archived": false,
       "fork": false
@@ -6757,7 +6767,7 @@
         "tmux",
         "workspace-manager"
       ],
-      "stars": 29263,
+      "stars": 29271,
       "url": "https://github.com/manaflow-ai/cmux",
       "archived": false,
       "fork": false
@@ -6767,7 +6777,7 @@
       "description": "AI research assistant that lives in Zotero",
       "language": "TypeScript",
       "topics": [],
-      "stars": 286,
+      "stars": 287,
       "url": "https://github.com/jlegewie/beaver-zotero",
       "archived": false,
       "fork": false
@@ -6789,7 +6799,7 @@
         "zotero",
         "zotero-plugin"
       ],
-      "stars": 6504,
+      "stars": 6520,
       "url": "https://github.com/54yyyu/zotero-mcp",
       "archived": false,
       "fork": false
@@ -6848,7 +6858,7 @@
         "scientific-computing",
         "scientific-visualization"
       ],
-      "stars": 61129,
+      "stars": 61288,
       "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "archived": false,
       "fork": false
@@ -6858,7 +6868,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 26627,
+      "stars": 26646,
       "url": "https://github.com/karpathy/nn-zero-to-hero",
       "archived": false,
       "fork": false
@@ -6902,7 +6912,7 @@
         "tensor-methods",
         "tensorly"
       ],
-      "stars": 4026,
+      "stars": 4027,
       "url": "https://github.com/neuraloperator/neuraloperator",
       "archived": false,
       "fork": false
@@ -6932,7 +6942,7 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "stars": 66751,
+      "stars": 66791,
       "url": "https://github.com/upstash/context7",
       "archived": false,
       "fork": false
@@ -6957,7 +6967,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 70762,
+      "stars": 70811,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
@@ -6977,7 +6987,7 @@
       "description": "Physics Informed Neural Network (PINN) for the wave equation.",
       "language": "Python",
       "topics": [],
-      "stars": 215,
+      "stars": 214,
       "url": "https://github.com/okada39/pinn_wave",
       "archived": false,
       "fork": false
@@ -6999,7 +7009,7 @@
         "upscalerimage",
         "upscayl"
       ],
-      "stars": 54657,
+      "stars": 54705,
       "url": "https://github.com/upscayl/upscayl",
       "archived": false,
       "fork": false
@@ -7031,7 +7041,7 @@
         "stiff-pdes",
         "tensorflow"
       ],
-      "stars": 304,
+      "stars": 305,
       "url": "https://github.com/levimcclenny/SA-PINNs",
       "archived": false,
       "fork": false
@@ -7126,7 +7136,7 @@
       "description": "AI agent skills created by me: Dan McAteer",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1196,
+      "stars": 1201,
       "url": "https://github.com/DannyMac180/skills",
       "archived": false,
       "fork": false
@@ -7149,7 +7159,7 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "topics": [],
-      "stars": 8147,
+      "stars": 8247,
       "url": "https://github.com/google-gemini/demolab",
       "archived": false,
       "fork": false
@@ -7170,7 +7180,7 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 28938,
+      "stars": 29160,
       "url": "https://github.com/citrolabs/ego-lite",
       "archived": false,
       "fork": false
@@ -7201,7 +7211,7 @@
         "sqlite",
         "supermemory"
       ],
-      "stars": 123625,
+      "stars": 123762,
       "url": "https://github.com/thedotmack/claude-mem",
       "archived": false,
       "fork": false
@@ -7225,7 +7235,7 @@
         "pstack-claude",
         "skills"
       ],
-      "stars": 8547,
+      "stars": 8704,
       "url": "https://github.com/backnotprop/pstack",
       "archived": false,
       "fork": false
@@ -7256,7 +7266,7 @@
         "touhou",
         "typescript"
       ],
-      "stars": 505777,
+      "stars": 506981,
       "url": "https://github.com/morluto/rea",
       "archived": false,
       "fork": false
@@ -7276,7 +7286,7 @@
         "zotero",
         "zotero-plugin"
       ],
-      "stars": 3784,
+      "stars": 3792,
       "url": "https://github.com/yilewang/llm-for-zotero",
       "archived": false,
       "fork": false
@@ -7307,7 +7317,7 @@
         "worktrees",
         "yc-backed"
       ],
-      "stars": 199522,
+      "stars": 202777,
       "url": "https://github.com/stablyai/orca",
       "archived": false,
       "fork": false
@@ -7317,7 +7327,7 @@
       "description": null,
       "language": "TypeScript",
       "topics": [],
-      "stars": 6156,
+      "stars": 6159,
       "url": "https://github.com/humanlayer/skills",
       "archived": false,
       "fork": false
@@ -7340,7 +7350,7 @@
         "webgl",
         "worldview"
       ],
-      "stars": 69856,
+      "stars": 69934,
       "url": "https://github.com/bilawalsidhu/gods-eye-view",
       "archived": false,
       "fork": false
@@ -7365,7 +7375,7 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "topics": [],
-      "stars": 26706,
+      "stars": 26978,
       "url": "https://github.com/cursor/plugins",
       "archived": false,
       "fork": false
@@ -7375,7 +7385,7 @@
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18423,
+      "stars": 18433,
       "url": "https://github.com/langchain-ai/openwiki",
       "archived": false,
       "fork": false
@@ -7395,7 +7405,7 @@
         "markdown",
         "review"
       ],
-      "stars": 1513,
+      "stars": 1515,
       "url": "https://github.com/petergyang/human-review",
       "archived": false,
       "fork": false
@@ -7422,7 +7432,7 @@
         "tauri",
         "webdav"
       ],
-      "stars": 13149,
+      "stars": 13156,
       "url": "https://github.com/codexu/note-gen",
       "archived": false,
       "fork": false
@@ -7441,7 +7451,7 @@
         "code",
         "vibe-coding"
       ],
-      "stars": 106760,
+      "stars": 107932,
       "url": "https://github.com/pingdotgg/t3code",
       "archived": false,
       "fork": false
@@ -7451,14 +7461,14 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 127909,
+      "stars": 128147,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
     },
     {
       "name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "topics": [
         "a2a",
@@ -7482,7 +7492,7 @@
         "qwen",
         "token-saver"
       ],
-      "stars": 95304,
+      "stars": 95514,
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "archived": false,
       "fork": false
@@ -7572,7 +7582,7 @@
         "mcp",
         "prompt-engineering"
       ],
-      "stars": 11948,
+      "stars": 11953,
       "url": "https://github.com/cobusgreyling/loop-engineering",
       "archived": false,
       "fork": false
@@ -7615,7 +7625,7 @@
         "pdfmerger",
         "self-hosted"
       ],
-      "stars": 99341,
+      "stars": 99437,
       "url": "https://github.com/Stirling-Tools/Stirling-PDF",
       "archived": false,
       "fork": false
@@ -7636,7 +7646,7 @@
         "self-hosted",
         "typescript"
       ],
-      "stars": 46748,
+      "stars": 46781,
       "url": "https://github.com/reactive-resume/reactive-resume",
       "archived": false,
       "fork": false
@@ -7667,7 +7677,7 @@
         "prompt-engineering",
         "yagni"
       ],
-      "stars": 217279,
+      "stars": 217881,
       "url": "https://github.com/DietrichGebert/ponytail",
       "archived": false,
       "fork": false
@@ -7687,7 +7697,7 @@
         "llm",
         "openai"
       ],
-      "stars": 95968,
+      "stars": 96065,
       "url": "https://github.com/OpenHands/OpenHands",
       "archived": false,
       "fork": false
@@ -7720,7 +7730,7 @@
       ],
       "stars": 399,
       "url": "https://github.com/devswha/patina",
-      "archived": false,
+      "archived": true,
       "fork": false
     },
     {
@@ -7728,7 +7738,7 @@
       "description": "\ud55c\uad6d\uc778\uc744 \uc704\ud55c \uc2a4\ud0ac \ubaa8\uc74c\uc9d1 - \uc5d0\uc774\uc804\ud2b8\ub97c \ud55c\uad6d\uc778\uc73c\ub85c",
       "language": "JavaScript",
       "topics": [],
-      "stars": 8731,
+      "stars": 8745,
       "url": "https://github.com/NomaDamas/k-skill",
       "archived": false,
       "fork": false
@@ -7738,7 +7748,7 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "topics": [],
-      "stars": 80572,
+      "stars": 80763,
       "url": "https://github.com/colbymchenry/codegraph",
       "archived": false,
       "fork": false
@@ -7760,7 +7770,7 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 131739,
+      "stars": 132146,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "archived": false,
       "fork": false
@@ -7785,7 +7795,7 @@
         "orchestration",
         "typescript"
       ],
-      "stars": 4023,
+      "stars": 4025,
       "url": "https://github.com/code-yeongyu/lazycodex",
       "archived": false,
       "fork": false
@@ -7804,7 +7814,7 @@
         "readme",
         "statistics"
       ],
-      "stars": 2371,
+      "stars": 2372,
       "url": "https://github.com/Ashutosh00710/github-readme-activity-graph",
       "archived": false,
       "fork": false
@@ -7859,7 +7869,7 @@
         "cursor",
         "skills"
       ],
-      "stars": 125956,
+      "stars": 126113,
       "url": "https://github.com/addyosmani/agent-skills",
       "archived": false,
       "fork": false
@@ -7880,7 +7890,7 @@
         "semantic-search",
         "vectors"
       ],
-      "stars": 5619,
+      "stars": 5622,
       "url": "https://github.com/brianpetro/obsidian-smart-connections",
       "archived": false,
       "fork": false
@@ -7934,7 +7944,7 @@
         "graph-algorithms",
         "obsidian-plugin"
       ],
-      "stars": 535,
+      "stars": 536,
       "url": "https://github.com/SkepticMystic/graph-analysis",
       "archived": false,
       "fork": false
@@ -7962,7 +7972,7 @@
       "description": "Instantly share an Obsidian note with the full theme exactly like you see in your vault. Data is shared encrypted by default, and only you and the person you send it to have the key.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 743,
+      "stars": 744,
       "url": "https://github.com/alangrainger/share-note",
       "archived": false,
       "fork": false
@@ -7976,7 +7986,7 @@
         "obsidian-plugin",
         "obsidian-theme"
       ],
-      "stars": 844,
+      "stars": 845,
       "url": "https://github.com/kepano/obsidian-minimal-settings",
       "archived": false,
       "fork": false
@@ -8002,7 +8012,7 @@
         "obsidian-md",
         "obsidian-plugin"
       ],
-      "stars": 5461,
+      "stars": 5464,
       "url": "https://github.com/SilentVoid13/Templater",
       "archived": false,
       "fork": false
@@ -8054,7 +8064,7 @@
       "description": "An obsidian toolbar plugin, modified from the Cmenu plugin",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1613,
+      "stars": 1615,
       "url": "https://github.com/PKM-er/obsidian-editing-toolbar",
       "archived": false,
       "fork": false
@@ -8081,7 +8091,7 @@
         "obsidian-plugin",
         "outliner"
       ],
-      "stars": 1382,
+      "stars": 1384,
       "url": "https://github.com/vslinko/obsidian-outliner",
       "archived": false,
       "fork": false
@@ -8104,7 +8114,7 @@
         "safari",
         "safari-extension"
       ],
-      "stars": 5923,
+      "stars": 5931,
       "url": "https://github.com/obsidianmd/obsidian-clipper",
       "archived": false,
       "fork": false
@@ -8143,7 +8153,7 @@
       "description": "AI research assistant that lives in Zotero",
       "language": "TypeScript",
       "topics": [],
-      "stars": 286,
+      "stars": 287,
       "url": "https://github.com/jlegewie/beaver-zotero",
       "archived": false,
       "fork": false
@@ -8212,7 +8222,7 @@
         "understandcode",
         "vibe-coding"
       ],
-      "stars": 97200,
+      "stars": 97316,
       "url": "https://github.com/KnowifyLab/Understand-Anything",
       "archived": false,
       "fork": false
@@ -8222,7 +8232,7 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 14009,
+      "stars": 14007,
       "url": "https://github.com/andrewyng/context-hub",
       "archived": false,
       "fork": false
@@ -8248,7 +8258,7 @@
         "tui",
         "typescript"
       ],
-      "stars": 71609,
+      "stars": 71619,
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
       "archived": false,
       "fork": false
@@ -8291,7 +8301,7 @@
         "rust",
         "tauri"
       ],
-      "stars": 22504,
+      "stars": 22501,
       "url": "https://github.com/winfunc/opcode",
       "archived": false,
       "fork": false
@@ -8353,7 +8363,7 @@
         "mcp-server",
         "vibe-coding"
       ],
-      "stars": 66751,
+      "stars": 66791,
       "url": "https://github.com/upstash/context7",
       "archived": false,
       "fork": false
@@ -8363,7 +8373,7 @@
       "description": "Model Context Protocol Reference Servers",
       "language": "TypeScript",
       "topics": [],
-      "stars": 93046,
+      "stars": 93069,
       "url": "https://github.com/modelcontextprotocol/servers",
       "archived": false,
       "fork": false
@@ -8389,7 +8399,7 @@
       "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
       "language": "TypeScript",
       "topics": [],
-      "stars": 20230,
+      "stars": 20231,
       "url": "https://github.com/stackblitz-labs/bolt.diy",
       "archived": false,
       "fork": true
@@ -8411,7 +8421,7 @@
         "upscalerimage",
         "upscayl"
       ],
-      "stars": 54657,
+      "stars": 54705,
       "url": "https://github.com/upscayl/upscayl",
       "archived": false,
       "fork": false
@@ -8458,7 +8468,7 @@
         "account-manager",
         "antigravity"
       ],
-      "stars": 35777,
+      "stars": 35806,
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "archived": false,
       "fork": false
@@ -8509,7 +8519,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1221,
+      "stars": 1222,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -8537,7 +8547,7 @@
         "portability",
         "radiuss"
       ],
-      "stars": 427,
+      "stars": 428,
       "url": "https://github.com/llnl/Umpire",
       "archived": false,
       "fork": false
@@ -8568,7 +8578,7 @@
         "safari-extension",
         "webmcp"
       ],
-      "stars": 1913,
+      "stars": 1923,
       "url": "https://github.com/webbrain-one/webbrain",
       "archived": false,
       "fork": false
@@ -8588,7 +8598,7 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 127909,
+      "stars": 128147,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
@@ -8656,7 +8666,7 @@
         "sharepoint",
         "webdav"
       ],
-      "stars": 4968,
+      "stars": 4969,
       "url": "https://github.com/iterate-ch/cyberduck",
       "archived": false,
       "fork": false
@@ -8677,7 +8687,7 @@
         "self-hosted",
         "typescript"
       ],
-      "stars": 46748,
+      "stars": 46781,
       "url": "https://github.com/reactive-resume/reactive-resume",
       "archived": false,
       "fork": false
@@ -8718,7 +8728,7 @@
         "socmint",
         "username"
       ],
-      "stars": 42111,
+      "stars": 42134,
       "url": "https://github.com/soxoj/maigret",
       "archived": false,
       "fork": false
@@ -8775,7 +8785,7 @@
         "semantic-search",
         "vectors"
       ],
-      "stars": 5619,
+      "stars": 5622,
       "url": "https://github.com/brianpetro/obsidian-smart-connections",
       "archived": false,
       "fork": false
@@ -8798,7 +8808,7 @@
         "safari",
         "safari-extension"
       ],
-      "stars": 5923,
+      "stars": 5931,
       "url": "https://github.com/obsidianmd/obsidian-clipper",
       "archived": false,
       "fork": false
@@ -8842,7 +8852,7 @@
         "personal-website",
         "portfolio-website"
       ],
-      "stars": 17898,
+      "stars": 17902,
       "url": "https://github.com/academicpages/academicpages.github.io",
       "archived": false,
       "fork": false
@@ -8899,7 +8909,7 @@
       "description": "Prompt, run, edit, and deploy full-stack web applications using any LLM you want!",
       "language": "TypeScript",
       "topics": [],
-      "stars": 20230,
+      "stars": 20231,
       "url": "https://github.com/stackblitz-labs/bolt.diy",
       "archived": false,
       "fork": true
@@ -8968,7 +8978,7 @@
       "description": "DSPy: The framework for programming\u2014not prompting\u2014language models",
       "language": "Python",
       "topics": [],
-      "stars": 39600,
+      "stars": 39608,
       "url": "https://github.com/stanfordnlp/dspy",
       "archived": false,
       "fork": false
@@ -8989,7 +8999,7 @@
         "skills",
         "skills-sh"
       ],
-      "stars": 28938,
+      "stars": 29160,
       "url": "https://github.com/citrolabs/ego-lite",
       "archived": false,
       "fork": false
@@ -9019,7 +9029,7 @@
         "wasm",
         "webassembly"
       ],
-      "stars": 53823,
+      "stars": 53819,
       "url": "https://github.com/JetBrains/kotlin",
       "archived": false,
       "fork": false
@@ -9040,7 +9050,7 @@
         "rust",
         "text-extraction"
       ],
-      "stars": 20435,
+      "stars": 20444,
       "url": "https://github.com/firecrawl/pdf-inspector",
       "archived": false,
       "fork": false
@@ -9057,7 +9067,7 @@
         "tree-rl",
         "workflow-automation"
       ],
-      "stars": 2703,
+      "stars": 2704,
       "url": "https://github.com/shepherd-agents/shepherd",
       "archived": false,
       "fork": false
@@ -9144,7 +9154,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 50214,
+      "stars": 50249,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -9165,7 +9175,7 @@
         "slide",
         "slides"
       ],
-      "stars": 85865,
+      "stars": 86108,
       "url": "https://github.com/hugohe3/ppt-master",
       "archived": false,
       "fork": false
@@ -9206,7 +9216,7 @@
         "twitter",
         "youtube"
       ],
-      "stars": 86221,
+      "stars": 86567,
       "url": "https://github.com/mvanhorn/last30days-skill",
       "archived": false,
       "fork": false
@@ -9228,7 +9238,7 @@
         "ui-design",
         "web-design"
       ],
-      "stars": 131739,
+      "stars": 132146,
       "url": "https://github.com/Leonxlnx/taste-skill",
       "archived": false,
       "fork": false
@@ -9266,7 +9276,7 @@
         "readme",
         "statistics"
       ],
-      "stars": 2371,
+      "stars": 2372,
       "url": "https://github.com/Ashutosh00710/github-readme-activity-graph",
       "archived": false,
       "fork": false
@@ -9294,7 +9304,7 @@
         "software-architecture",
         "text-to-diagram"
       ],
-      "stars": 26270,
+      "stars": 26284,
       "url": "https://github.com/d2lang/d2",
       "archived": false,
       "fork": false
@@ -9317,7 +9327,7 @@
         "second-brain",
         "tauri"
       ],
-      "stars": 43262,
+      "stars": 43278,
       "url": "https://github.com/tinyhumansai/openhuman",
       "archived": false,
       "fork": false
@@ -9370,7 +9380,7 @@
         "python",
         "rag"
       ],
-      "stars": 30717,
+      "stars": 30747,
       "url": "https://github.com/opendataloader-project/opendataloader-pdf",
       "archived": false,
       "fork": false
@@ -9391,7 +9401,7 @@
         "terminal",
         "winfetch"
       ],
-      "stars": 25691,
+      "stars": 25704,
       "url": "https://github.com/fastfetch-cli/fastfetch",
       "archived": false,
       "fork": false
@@ -9401,7 +9411,7 @@
       "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "topics": [],
-      "stars": 65348,
+      "stars": 65374,
       "url": "https://github.com/ghostty-org/ghostty",
       "archived": false,
       "fork": false
@@ -9432,7 +9442,7 @@
         "skills",
         "tree-sitter"
       ],
-      "stars": 163265,
+      "stars": 163672,
       "url": "https://github.com/Graphify-Labs/graphify",
       "archived": false,
       "fork": false
@@ -9521,7 +9531,7 @@
         "tui",
         "typescript"
       ],
-      "stars": 71609,
+      "stars": 71619,
       "url": "https://github.com/code-yeongyu/oh-my-openagent",
       "archived": false,
       "fork": false
@@ -9531,7 +9541,7 @@
       "description": "gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI",
       "language": "Python",
       "topics": [],
-      "stars": 20630,
+      "stars": 20634,
       "url": "https://github.com/openai/gpt-oss",
       "archived": false,
       "fork": false
@@ -9566,7 +9576,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 70762,
+      "stars": 70811,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
@@ -9998,7 +10008,7 @@
         "stellar-astrophysics",
         "stellar-evolution"
       ],
-      "stars": 269,
+      "stars": 270,
       "url": "https://github.com/MESAHub/mesa",
       "archived": false,
       "fork": false
@@ -10034,7 +10044,7 @@
         "python",
         "spectroscopy"
       ],
-      "stars": 76,
+      "stars": 77,
       "url": "https://github.com/chianti-atomic/ChiantiPy",
       "archived": false,
       "fork": false
@@ -10093,7 +10103,7 @@
         "portability",
         "radiuss"
       ],
-      "stars": 427,
+      "stars": 428,
       "url": "https://github.com/llnl/Umpire",
       "archived": false,
       "fork": false
@@ -10375,7 +10385,7 @@
         "parallel-computing",
         "programming-model"
       ],
-      "stars": 2777,
+      "stars": 2778,
       "url": "https://github.com/kokkos/kokkos",
       "archived": false,
       "fork": false
@@ -10664,7 +10674,7 @@
       "topics": [
         "mach"
       ],
-      "stars": 344,
+      "stars": 345,
       "url": "https://github.com/mdolab/adflow",
       "archived": false,
       "fork": false
@@ -10740,7 +10750,7 @@
       "description": "Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations",
       "language": "Python",
       "topics": [],
-      "stars": 6290,
+      "stars": 6291,
       "url": "https://github.com/maziarraissi/PINNs",
       "archived": false,
       "fork": false
@@ -11088,7 +11098,7 @@
         "scientific-computing",
         "simulation"
       ],
-      "stars": 456,
+      "stars": 457,
       "url": "https://github.com/MFlowCode/MFC",
       "archived": false,
       "fork": false
@@ -11637,7 +11647,7 @@
       "description": "Physics Informed Neural Network (PINN) for the wave equation.",
       "language": "Python",
       "topics": [],
-      "stars": 215,
+      "stars": 214,
       "url": "https://github.com/okada39/pinn_wave",
       "archived": false,
       "fork": false
@@ -11836,7 +11846,7 @@
         "stiff-pdes",
         "tensorflow"
       ],
-      "stars": 304,
+      "stars": 305,
       "url": "https://github.com/levimcclenny/SA-PINNs",
       "archived": false,
       "fork": false
@@ -12692,7 +12702,7 @@
         "stellar-astrophysics",
         "stellar-evolution"
       ],
-      "stars": 269,
+      "stars": 270,
       "url": "https://github.com/MESAHub/mesa",
       "archived": false,
       "fork": false
@@ -12807,7 +12817,7 @@
         "account-manager",
         "antigravity"
       ],
-      "stars": 35777,
+      "stars": 35806,
       "url": "https://github.com/lbjlaq/Antigravity-Manager",
       "archived": false,
       "fork": false
@@ -12839,7 +12849,7 @@
         "mcp-server",
         "programming"
       ],
-      "stars": 32409,
+      "stars": 32436,
       "url": "https://github.com/oraios/serena",
       "archived": false,
       "fork": false
@@ -12870,7 +12880,7 @@
         "touhou",
         "typescript"
       ],
-      "stars": 505777,
+      "stars": 506981,
       "url": "https://github.com/morluto/rea",
       "archived": false,
       "fork": false
@@ -12901,7 +12911,7 @@
         "rovo",
         "vscode"
       ],
-      "stars": 1221,
+      "stars": 1222,
       "url": "https://github.com/atlassian/atlassian-mcp-server",
       "archived": false,
       "fork": false
@@ -12924,7 +12934,7 @@
         "prompt-engineering",
         "writing-tools"
       ],
-      "stars": 4124,
+      "stars": 4128,
       "url": "https://github.com/Nanako0129/sepia",
       "archived": false,
       "fork": false
@@ -12945,7 +12955,7 @@
         "openai",
         "swift"
       ],
-      "stars": 8324,
+      "stars": 8334,
       "url": "https://github.com/osaurus-ai/osaurus",
       "archived": false,
       "fork": false
@@ -12970,7 +12980,7 @@
       "description": "OpenWiki is a CLI that writes and maintains agent documentation for your codebase.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 18423,
+      "stars": 18433,
       "url": "https://github.com/langchain-ai/openwiki",
       "archived": false,
       "fork": false
@@ -12990,7 +13000,7 @@
         "markdown",
         "review"
       ],
-      "stars": 1513,
+      "stars": 1515,
       "url": "https://github.com/petergyang/human-review",
       "archived": false,
       "fork": false
@@ -13012,7 +13022,7 @@
         "terminal-based",
         "tui"
       ],
-      "stars": 24271,
+      "stars": 24272,
       "url": "https://github.com/yorukot/superfile",
       "archived": false,
       "fork": false
@@ -13035,7 +13045,7 @@
         "gemini-skills",
         "skills"
       ],
-      "stars": 38365,
+      "stars": 38445,
       "url": "https://github.com/VoltAgent/claude-code-skills",
       "archived": false,
       "fork": false
@@ -13068,7 +13078,7 @@
         "static-analysis",
         "tree-sitter"
       ],
-      "stars": 33237,
+      "stars": 33256,
       "url": "https://github.com/tirth8205/code-review-graph",
       "archived": false,
       "fork": false
@@ -13078,14 +13088,14 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "topics": [],
-      "stars": 127909,
+      "stars": 128147,
       "url": "https://github.com/earendil-works/pi",
       "archived": false,
       "fork": false
     },
     {
       "name": "cheaper-inference/OmniRoute",
-      "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
+      "description": "~11.8B free tokens a month. 540 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "topics": [
         "a2a",
@@ -13109,7 +13119,7 @@
         "qwen",
         "token-saver"
       ],
-      "stars": 95304,
+      "stars": 95514,
       "url": "https://github.com/cheaper-inference/OmniRoute",
       "archived": false,
       "fork": false
@@ -13148,7 +13158,7 @@
         "word",
         "xlsx"
       ],
-      "stars": 34182,
+      "stars": 34204,
       "url": "https://github.com/iOfficeAI/OfficeCLI",
       "archived": false,
       "fork": false
@@ -13179,7 +13189,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 50214,
+      "stars": 50249,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -13210,7 +13220,7 @@
         "windsurf",
         "windsurf-ai"
       ],
-      "stars": 145249,
+      "stars": 145260,
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools",
       "archived": false,
       "fork": false
@@ -13224,7 +13234,7 @@
         "git",
         "terminal"
       ],
-      "stars": 84574,
+      "stars": 84598,
       "url": "https://github.com/jesseduffield/lazygit",
       "archived": false,
       "fork": false
@@ -13234,7 +13244,7 @@
       "description": "Menu bar Tool to set Charge Limits and Prolong Battery Lifespan",
       "language": "Swift",
       "topics": [],
-      "stars": 9269,
+      "stars": 9267,
       "url": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring",
       "archived": false,
       "fork": false
@@ -13253,7 +13263,7 @@
         "generative-ai",
         "google-cloud"
       ],
-      "stars": 6619,
+      "stars": 6629,
       "url": "https://github.com/google/agents-cli",
       "archived": false,
       "fork": false
@@ -13281,7 +13291,7 @@
         "spec",
         "spec-driven"
       ],
-      "stars": 156406,
+      "stars": 156501,
       "url": "https://github.com/github/spec-kit",
       "archived": false,
       "fork": false
@@ -13328,7 +13338,7 @@
         "mcp",
         "prompt-engineering"
       ],
-      "stars": 11948,
+      "stars": 11953,
       "url": "https://github.com/cobusgreyling/loop-engineering",
       "archived": false,
       "fork": false
@@ -13359,7 +13369,7 @@
         "sharepoint",
         "webdav"
       ],
-      "stars": 4968,
+      "stars": 4969,
       "url": "https://github.com/iterate-ch/cyberduck",
       "archived": false,
       "fork": false
@@ -13383,7 +13393,7 @@
         "pdfmerger",
         "self-hosted"
       ],
-      "stars": 99341,
+      "stars": 99437,
       "url": "https://github.com/Stirling-Tools/Stirling-PDF",
       "archived": false,
       "fork": false
@@ -13434,7 +13444,7 @@
         "tokens",
         "typescript"
       ],
-      "stars": 82398,
+      "stars": 82438,
       "url": "https://github.com/headroomlabs-ai/headroom",
       "archived": false,
       "fork": false
@@ -13444,7 +13454,7 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent \u2014 fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "topics": [],
-      "stars": 80572,
+      "stars": 80763,
       "url": "https://github.com/colbymchenry/codegraph",
       "archived": false,
       "fork": false
@@ -13475,7 +13485,7 @@
         "opentui",
         "token-usage"
       ],
-      "stars": 6056,
+      "stars": 6067,
       "url": "https://github.com/junhoyeo/tokscale",
       "archived": false,
       "fork": false
@@ -13485,7 +13495,7 @@
       "description": "GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome, AFDB, UniProt and 30+ other databases and tools.",
       "language": "Python",
       "topics": [],
-      "stars": 3875,
+      "stars": 3881,
       "url": "https://github.com/google-deepmind/science-skills",
       "archived": false,
       "fork": false
@@ -13509,7 +13519,7 @@
         "rust",
         "token-optimization"
       ],
-      "stars": 90530,
+      "stars": 90678,
       "url": "https://github.com/rtk-ai/rtk",
       "archived": false,
       "fork": false
@@ -13529,7 +13539,7 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "topics": [],
-      "stars": 139378,
+      "stars": 139556,
       "url": "https://github.com/openai/codex",
       "archived": false,
       "fork": false
@@ -13555,7 +13565,7 @@
         "translationese",
         "writing"
       ],
-      "stars": 7150,
+      "stars": 7160,
       "url": "https://github.com/epoko77-ai/im-not-ai",
       "archived": false,
       "fork": false
@@ -13576,7 +13586,7 @@
         "terminal",
         "winfetch"
       ],
-      "stars": 25691,
+      "stars": 25704,
       "url": "https://github.com/fastfetch-cli/fastfetch",
       "archived": false,
       "fork": false
@@ -13586,7 +13596,7 @@
       "description": "An obsidian toolbar plugin, modified from the Cmenu plugin",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1613,
+      "stars": 1615,
       "url": "https://github.com/PKM-er/obsidian-editing-toolbar",
       "archived": false,
       "fork": false
@@ -13615,7 +13625,7 @@
         "tmux",
         "workspace-manager"
       ],
-      "stars": 29263,
+      "stars": 29271,
       "url": "https://github.com/manaflow-ai/cmux",
       "archived": false,
       "fork": false
@@ -13625,7 +13635,7 @@
       "description": "\ud83d\udc7b Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.",
       "language": "Zig",
       "topics": [],
-      "stars": 65348,
+      "stars": 65374,
       "url": "https://github.com/ghostty-org/ghostty",
       "archived": false,
       "fork": false
@@ -13648,7 +13658,7 @@
         "safari",
         "safari-extension"
       ],
-      "stars": 5923,
+      "stars": 5931,
       "url": "https://github.com/obsidianmd/obsidian-clipper",
       "archived": false,
       "fork": false
@@ -13679,7 +13689,7 @@
         "skills",
         "tree-sitter"
       ],
-      "stars": 163265,
+      "stars": 163672,
       "url": "https://github.com/Graphify-Labs/graphify",
       "archived": false,
       "fork": false
@@ -13742,7 +13752,7 @@
         "understandcode",
         "vibe-coding"
       ],
-      "stars": 97200,
+      "stars": 97316,
       "url": "https://github.com/KnowifyLab/Understand-Anything",
       "archived": false,
       "fork": false
@@ -13760,7 +13770,7 @@
         "openai",
         "pdf"
       ],
-      "stars": 203173,
+      "stars": 203433,
       "url": "https://github.com/microsoft/markitdown",
       "archived": false,
       "fork": false
@@ -13770,7 +13780,7 @@
       "description": null,
       "language": "Rust",
       "topics": [],
-      "stars": 2927,
+      "stars": 2928,
       "url": "https://github.com/Polymarket/polymarket-cli",
       "archived": false,
       "fork": false
@@ -13839,7 +13849,7 @@
         "mcp",
         "registry"
       ],
-      "stars": 35145,
+      "stars": 35166,
       "url": "https://github.com/davila7/claude-code-templates",
       "archived": false,
       "fork": false
@@ -13865,7 +13875,7 @@
         "rust",
         "tauri"
       ],
-      "stars": 22504,
+      "stars": 22501,
       "url": "https://github.com/winfunc/opcode",
       "archived": false,
       "fork": false
@@ -13896,7 +13906,7 @@
         "terminal",
         "theme"
       ],
-      "stars": 7793,
+      "stars": 7792,
       "url": "https://github.com/ohmybash/oh-my-bash",
       "archived": false,
       "fork": false
@@ -14104,7 +14114,7 @@
       "description": "Neural Networks: Zero to Hero",
       "language": "Jupyter Notebook",
       "topics": [],
-      "stars": 26627,
+      "stars": 26646,
       "url": "https://github.com/karpathy/nn-zero-to-hero",
       "archived": false,
       "fork": false
@@ -14770,7 +14780,7 @@
         "tree-rl",
         "workflow-automation"
       ],
-      "stars": 2703,
+      "stars": 2704,
       "url": "https://github.com/shepherd-agents/shepherd",
       "archived": false,
       "fork": false
@@ -14811,7 +14821,7 @@
         "tree-sitter",
         "windsurf"
       ],
-      "stars": 50214,
+      "stars": 50249,
       "url": "https://github.com/DeusData/codebase-memory-mcp",
       "archived": false,
       "fork": false
@@ -14870,7 +14880,7 @@
         "rag",
         "state-management"
       ],
-      "stars": 70762,
+      "stars": 70811,
       "url": "https://github.com/mem0ai/mem0",
       "archived": false,
       "fork": false
