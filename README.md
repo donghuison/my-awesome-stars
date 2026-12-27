@@ -2,9 +2,9 @@
 
 > A curated list of my GitHub starred repositories organized by categories
 
-![Total Stars](https://img.shields.io/badge/Total%20Stars-1058-brightgreen)
+![Total Stars](https://img.shields.io/badge/Total%20Stars-1066-brightgreen)
 ![Categories](https://img.shields.io/badge/Categories-17-blue)
-![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--26-orange)
+![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-orange)
 
 ## 📖 About
 
@@ -15,9 +15,9 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 | Category | Count |
 |----------|-------|
-| 🔬 Scientific Computing & Numerical Analysis | 173 |
-| 🔢 Fortran Projects | 168 |
-| 🐍 Python Projects | 148 |
+| 🔬 Scientific Computing & Numerical Analysis | 176 |
+| 🔢 Fortran Projects | 170 |
+| 🐍 Python Projects | 151 |
 | 📜 JavaScript/TypeScript Projects | 76 |
 | 📦 Uncategorized | 71 |
 | ⚙️ Programming Languages & Compilers | 70 |
@@ -29,14 +29,14 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 ## 📑 Table of Contents
 
 ### 🎯 Main Categories
-- [🔬 Scientific Computing & Numerical Analysis](#scientific-computing-and-numerical-analysis) (173 repos)
+- [🔬 Scientific Computing & Numerical Analysis](#scientific-computing-and-numerical-analysis) (176 repos)
 - [🤖 Machine Learning & AI](#machine-learning-and-ai) (65 repos)
 - [📚 Documentation & Learning Resources](#documentation-and-learning-resources) (60 repos)
 - [🌐 Web Development](#web-development) (29 repos)
 
 ### 💻 Language-Based
-- [🔢 Fortran Projects](#fortran-projects) (168 repos)
-- [🐍 Python Projects](#python-projects) (148 repos)
+- [🔢 Fortran Projects](#fortran-projects) (170 repos)
+- [🐍 Python Projects](#python-projects) (151 repos)
 - [📓 Jupyter Notebooks](#jupyter-notebooks) (53 repos)
 - [⚡ C++ Projects](#c++-projects) (40 repos)
 - [🔮 Julia Projects](#julia-projects) (13 repos)
@@ -55,7 +55,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 ## 🔬 Scientific Computing & Numerical Analysis
 
-*173 repositories*
+*176 repositories*
 
 - [maziarraissi/PINNs](https://github.com/maziarraissi/PINNs) ⭐ 6,294 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations
 - [numerical-mooc/numerical-mooc](https://github.com/numerical-mooc/numerical-mooc) ⭐ 970 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - A course in numerical methods with Python for engineers and scientists: currently 5 learning modules, with student assignments.
@@ -64,11 +64,11 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [surajp92/CFD_Julia](https://github.com/surajp92/CFD_Julia) ⭐ 542 ![Julia](https://img.shields.io/badge/Julia-purple) - This repository contains fundamental codes related to CFD that can be included in any graduate level CFD coursework. 
 - [modern-fortran/neural-fortran](https://github.com/modern-fortran/neural-fortran) ⭐ 482 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A parallel framework for deep learning
 - [Fortran-FOSS-Programmers/ford](https://github.com/Fortran-FOSS-Programmers/ford) ⭐ 462 ![Python](https://img.shields.io/badge/Python-blue) - Automatically generates FORtran Documentation from comments within the code.
-- [MFlowCode/MFC](https://github.com/MFlowCode/MFC) ⭐ 459 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs
+- [MFlowCode/MFC](https://github.com/MFlowCode/MFC) ⭐ 460 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs
 - [fortran-lang/fprettify](https://github.com/fortran-lang/fprettify) ⭐ 439 ![Python](https://img.shields.io/badge/Python-blue) - auto-formatter for modern fortran source code
 - [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) ⭐ 391 ![Shell](https://img.shields.io/badge/Shell-gray) - Composable computational-science methodology skills for AI research agents — pre-registration over TDD. A science-domain reimplementation of Superp...
 - [spectralDNS/spectralDNS](https://github.com/spectralDNS/spectralDNS) ⭐ 359 ![Python](https://img.shields.io/badge/Python-blue) - Spectral Navier Stokes (and similar) solvers in Python
-- [fortran-lang/fortls](https://github.com/fortran-lang/fortls) ⭐ 353 ![Python](https://img.shields.io/badge/Python-blue) - fortls - Fortran Language Server
+- [fortran-lang/fortls](https://github.com/fortran-lang/fortls) ⭐ 352 ![Python](https://img.shields.io/badge/Python-blue) - fortls - Fortran Language Server
 - [AMReX-Astro/Castro](https://github.com/AMReX-Astro/Castro) ⭐ 351 ![C++](https://img.shields.io/badge/C++-orange) - Castro (Compressible Astrophysics): An adaptive mesh, astrophysical compressible (radiation-, magneto-)  hydrodynamics simulation code for massivel...
 - [mdolab/adflow](https://github.com/mdolab/adflow) ⭐ 347 ![Fortran](https://img.shields.io/badge/Fortran-purple) - ADflow is a finite volume RANS solver tailored for gradient-based aerodynamic design optimization.
 - [levimcclenny/SA-PINNs](https://github.com/levimcclenny/SA-PINNs) ⭐ 305 ![Python](https://img.shields.io/badge/Python-blue) - Implementation of the paper "Self-Adaptive Physics-Informed Neural Networks using a Soft Attention Mechanism" [AAAI-MLPS 2021]
@@ -83,14 +83,15 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [Open-Astrophysics-Bookshelf/numerical_exercises](https://github.com/Open-Astrophysics-Bookshelf/numerical_exercises) ⭐ 216 ![TeX](https://img.shields.io/badge/TeX-green) - An introduction to numerical methods for astrophysical hydrodynamics
 - [okada39/pinn_wave](https://github.com/okada39/pinn_wave) ⭐ 214 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Neural Network (PINN) for the wave equation.
 - [Cambridge-ICCS/FTorch](https://github.com/Cambridge-ICCS/FTorch) ⭐ 213 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A library for directly calling PyTorch ML models from Fortran.
+- [j3-fortran/fortran_proposals](https://github.com/j3-fortran/fortran_proposals) ⭐ 195 ![TeX](https://img.shields.io/badge/TeX-green) - Proposals for the Fortran Standard Committee
 - [modern-fortran/tsunami](https://github.com/modern-fortran/tsunami) ⭐ 167 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A parallel shallow water equations solver
 - [okada39/pinn_cavity](https://github.com/okada39/pinn_cavity) ⭐ 165 ![Python](https://img.shields.io/badge/Python-blue) - Physics informed neural network (PINN) for cavity flow governed by Navier-Stokes equation.
 - [pmocz/finitevolume-python](https://github.com/pmocz/finitevolume-python) ⭐ 150 ![Python](https://img.shields.io/badge/Python-blue) - Finite Volume simulation of the Kelvin-Helmholtz Instability
-- [IAS-Astrophysics/athenak](https://github.com/IAS-Astrophysics/athenak) ⭐ 147 ![C++](https://img.shields.io/badge/C++-orange) - Performance-portable version of the Athena++ astrophysical AMR-MHD code using Kokkos.
 
 <details>
-<summary>View 143 more...</summary>
+<summary>View 146 more...</summary>
 
+- [IAS-Astrophysics/athenak](https://github.com/IAS-Astrophysics/athenak) ⭐ 147 ![C++](https://img.shields.io/badge/C++-orange) - Performance-portable version of the Athena++ astrophysical AMR-MHD code using Kokkos.
 - [pmocz/awesome-astrophysical-simulation-codes](https://github.com/pmocz/awesome-astrophysical-simulation-codes) ⭐ 129 - A curated list of awesome astrophysical simulation codes
 - [gkeyllorg/gkeyll](https://github.com/gkeyllorg/gkeyll) ⭐ 123 ![C](https://img.shields.io/badge/C-gray) - The Gkeyll Computational Plasma Physics Package
 - [opensbli/opensbli](https://github.com/opensbli/opensbli) ⭐ 116 ![Python](https://img.shields.io/badge/Python-blue) - A framework for the automated derivation and parallel execution of finite difference solvers on a range of computer architectures.
@@ -191,12 +192,14 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [adamjermyn/AstroMicroPhysics](https://github.com/adamjermyn/AstroMicroPhysics) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - An attempt to provide modern interfaces for existing tables and codes of astronomical microphysics.
 - [github-nakasho/mhdflow_1d](https://github.com/github-nakasho/mhdflow_1d) ![Python](https://img.shields.io/badge/Python-blue) - MHD simulation code with Python Interface
 - [ur-alr/MHD_solver](https://github.com/ur-alr/MHD_solver) ![Fortran](https://img.shields.io/badge/Fortran-purple)
+- [szaghi/HDFor](https://github.com/szaghi/HDFor) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Hierarchical Data Format in Fortran: HDF5 files in pure modern Fortran, without the HDF5 library (in development)
 - [PlasmaHua/PyMHD](https://github.com/PlasmaHua/PyMHD) ![Python](https://img.shields.io/badge/Python-blue) - A Python package for post-processing MHD turbulence simulations.
 - [nikolavitas/idl](https://github.com/nikolavitas/idl) ![IDL](https://img.shields.io/badge/IDL-gray) - My IDL libraries covering various topics related to spectroscopy, radiative transfer, theory of stellar atmospheres and numerical methods in general. 
 - [lucaspauker/hmi-time-series-analysis](https://github.com/lucaspauker/hmi-time-series-analysis) ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - Repo for my physics summer research studying the relationship between time series evolution of magnetic variables on the sun and solar flaring.
 - [cfcanaoj/CfCA_HydroSchool_FVM](https://github.com/cfcanaoj/CfCA_HydroSchool_FVM) ![Fortran](https://img.shields.io/badge/Fortran-purple) - CfCA流体学校 FY2025 向け：有限体積法(FVM)の1D/多次元テスト問題集（Fortran中心）＋可視化/資料。Sod, Brio–Wu, KH, RT, 乱流など。
 - [ranocha/Trixi.jl](https://github.com/ranocha/Trixi.jl) ![Julia](https://img.shields.io/badge/Julia-purple) - A flexible tree-based numerical simulation framework for PDEs written in Julia
 - [ikursakov/Riemann_solvers](https://github.com/ikursakov/Riemann_solvers) ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - Семинары по курсу Вычислительная аэродинамика в задачах обтекания ЛА
+- [jacobwilliams/fvode](https://github.com/jacobwilliams/fvode) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Modern Fortran port of CVODE
 - [cfcanaoj/MHDTurbulence](https://github.com/cfcanaoj/MHDTurbulence) ![C++](https://img.shields.io/badge/C++-orange) - High-performance 3D MHD solver for large-scale turbulence simulations.
 - [jannisteunissen/fosito](https://github.com/jannisteunissen/fosito) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - fortran simulation tools
 - [Jhuighuy/OrchidSolver](https://github.com/Jhuighuy/OrchidSolver) ![Fortran](https://img.shields.io/badge/Fortran-purple) - MHD Solver in Spherical/Polar coordinates
@@ -242,13 +245,13 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 ## 🔢 Fortran Projects
 
-*168 repositories*
+*170 repositories*
 
-- [Reference-LAPACK/lapack](https://github.com/Reference-LAPACK/lapack) ⭐ 1,933 ![Fortran](https://img.shields.io/badge/Fortran-purple) - LAPACK development repository
+- [Reference-LAPACK/lapack](https://github.com/Reference-LAPACK/lapack) ⭐ 1,934 ![Fortran](https://img.shields.io/badge/Fortran-purple) - LAPACK development repository
 - [wrf-model/WRF](https://github.com/wrf-model/WRF) ⭐ 1,838 ![Fortran](https://img.shields.io/badge/Fortran-purple) - The official repository for the Weather Research and Forecasting (WRF) model
 - [Nek5000/Nek5000](https://github.com/Nek5000/Nek5000) ⭐ 498 ![Fortran](https://img.shields.io/badge/Fortran-purple) - our classic
 - [modern-fortran/neural-fortran](https://github.com/modern-fortran/neural-fortran) ⭐ 482 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A parallel framework for deep learning
-- [MFlowCode/MFC](https://github.com/MFlowCode/MFC) ⭐ 459 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs
+- [MFlowCode/MFC](https://github.com/MFlowCode/MFC) ⭐ 460 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Exascale multiphase flow solver — 2025 Gordon Bell Prize Finalist | 200T grid points on 43K+ GPUs
 - [E3SM-Project/E3SM](https://github.com/E3SM-Project/E3SM) ⭐ 455 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Energy Exascale Earth System Model source code.  NOTE:  use "maint" branches for your work.  Head of master is not validated.
 - [ucns3d-team/UCNS3D](https://github.com/ucns3d-team/UCNS3D) ⭐ 370 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Unstructured Compressible Navier Stokes 3D code (UCNS3D) 
 - [mdolab/adflow](https://github.com/mdolab/adflow) ⭐ 347 ![Fortran](https://img.shields.io/badge/Fortran-purple) - ADflow is a finite volume RANS solver tailored for gradient-based aerodynamic design optimization.
@@ -276,7 +279,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [jacobwilliams/finterp](https://github.com/jacobwilliams/finterp) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Multidimensional (1D-6D) Linear and Nearest-Neighbor Interpolation with Modern Fortran
 
 <details>
-<summary>View 138 more...</summary>
+<summary>View 140 more...</summary>
 
 - [PrincetonUniversity/M3DC1](https://github.com/PrincetonUniversity/M3DC1) ![Fortran](https://img.shields.io/badge/Fortran-purple) - M3D-C1 is a code for simulating magnetized plasmas using an extended-MHD model.
 - [fortran-lang/fplotlib](https://github.com/fortran-lang/fplotlib) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Fortran plotting library
@@ -304,10 +307,10 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [Cxb1993/CPC2017_WENO](https://github.com/Cxb1993/CPC2017_WENO) ![Fortran](https://img.shields.io/badge/Fortran-purple) - WENO格式（Weighted Essentially Non-Oscillatory schemes) 是基于ENO格式（Essentially Non-Oscillatory schemes）发展而来的一种求解双曲守恒律组的高精度高分辨率广义Godunov格式，适合于求解高密度比流体界面不...
 - [phlegethon-stellar-hydro/phlegethon](https://github.com/phlegethon-stellar-hydro/phlegethon) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Phelgethon stellar MHD code
 - [Warwick-Plasma/Lare3d](https://github.com/Warwick-Plasma/Lare3d) ![Fortran](https://img.shields.io/badge/Fortran-purple)
+- [szaghi/SETH](https://github.com/szaghi/SETH) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Smoothness-weighted ENO, TENO and Hybrids: high-order non-oscillatory reconstruction and interpolation for HPC
 - [stevenmwise/MultigridCourse](https://github.com/stevenmwise/MultigridCourse) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Repo for our book Multigrid Methods: Axiomatic Theory for Linear and Weakly Nonlinear Problems
 - [juncas/2DENSE](https://github.com/juncas/2DENSE) ![Fortran](https://img.shields.io/badge/Fortran-purple) - 2 Dimensional Euler/Naviers-Stokes Equations solver
 - [garrelt/C2-Ray3Dm](https://github.com/garrelt/C2-Ray3Dm) ![Fortran](https://img.shields.io/badge/Fortran-purple) - The 3D version of C2-Ray for multiple sources, hydrogen only
-- [szaghi/SETH](https://github.com/szaghi/SETH) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Smoothness-weighted ENO, TENO and Hybrids: high-order non-oscillatory reconstruction and interpolation for HPC
 - [amrvac/AGILE](https://github.com/amrvac/AGILE) ![Fortran](https://img.shields.io/badge/Fortran-purple) - MPI-AMRVAC: A Parallel Adaptive Mesh Refinement Framework
 - [zingale/hydro1d](https://github.com/zingale/hydro1d) ![Fortran](https://img.shields.io/badge/Fortran-purple) - A simple 1-d hydrodynamics code written in Fortran 95
 - [piernik-dev/piernik](https://github.com/piernik-dev/piernik) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Piernik MHD Code
@@ -354,6 +357,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [rsimitev/DynamoInRotatingSpheres](https://github.com/rsimitev/DynamoInRotatingSpheres) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Thermo-compositional convection and dynamos in rotating spherical shells
 - [ur-alr/MHD_solver](https://github.com/ur-alr/MHD_solver) ![Fortran](https://img.shields.io/badge/Fortran-purple)
 - [omersan/5.05.Multigrid1D](https://github.com/omersan/5.05.Multigrid1D) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - V-cycle Multigrid method for 1D Poisson Equation
+- [szaghi/HDFor](https://github.com/szaghi/HDFor) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Hierarchical Data Format in Fortran: HDF5 files in pure modern Fortran, without the HDF5 library (in development)
 - [FallenCastle/MHD_GDDC_GPU](https://github.com/FallenCastle/MHD_GDDC_GPU) ![Fortran](https://img.shields.io/badge/Fortran-purple)
 - [drreynolds/rmhd3d_share](https://github.com/drreynolds/rmhd3d_share) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Shared version of 3D Cartesian geometry, finite volume, implicit viscoresistive MHD research code.
 - [chenkuangxu/CHORUS-MHD](https://github.com/chenkuangxu/CHORUS-MHD) ![Fortran](https://img.shields.io/badge/Fortran-purple)
@@ -362,6 +366,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [HPSC-SURYA/aditest](https://github.com/HPSC-SURYA/aditest) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - Testing various serial/parallel ADI implementations
 - [HPSC-SURYA/surya](https://github.com/HPSC-SURYA/surya) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - This is the main code
 - [esquivas/walicxe2d](https://github.com/esquivas/walicxe2d) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Original 2D version of the adaptive mesh hydrodynamical code WALICXE
+- [jacobwilliams/fvode](https://github.com/jacobwilliams/fvode) ![Fortran](https://img.shields.io/badge/Fortran-purple) - Modern Fortran port of CVODE
 - [jannisteunissen/fosito](https://github.com/jannisteunissen/fosito) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - fortran simulation tools
 - [Jhuighuy/OrchidSolver](https://github.com/Jhuighuy/OrchidSolver) ![Fortran](https://img.shields.io/badge/Fortran-purple) - MHD Solver in Spherical/Polar coordinates
 - [aasensio/gocciola](https://github.com/aasensio/gocciola) ![FORTRAN](https://img.shields.io/badge/FORTRAN-purple) - NLTE radiative transfer in plane-parallel and spherical geometry
@@ -424,81 +429,83 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 ## 🐍 Python Projects
 
-*148 repositories*
+*151 repositories*
 
-- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 218,403 ![Python](https://img.shields.io/badge/Python-blue) - A feature-rich command-line audio/video downloader
-- [microsoft/markitdown](https://github.com/microsoft/markitdown) ⭐ 204,457 ![Python](https://img.shields.io/badge/Python-blue) - Python tool for converting files and office documents to Markdown.
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 165,002 ![Python](https://img.shields.io/badge/Python-blue) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Code...
-- [github/spec-kit](https://github.com/github/spec-kit) ⭐ 156,983 ![Python](https://img.shields.io/badge/Python-blue) - 💫 Toolkit to help you get started with SDD or any other process!
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 149,382 ![Python](https://img.shields.io/badge/Python-blue) - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-- [openai/whisper](https://github.com/openai/whisper) ⭐ 115,615 ![Python](https://img.shields.io/badge/Python-blue) - Robust Speech Recognition via Large-Scale Weak Supervision
-- [666ghj/MiroFish](https://github.com/666ghj/MiroFish) ⭐ 88,797 ![Python](https://img.shields.io/badge/Python-blue) - A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 87,649 ![Python](https://img.shields.io/badge/Python-blue) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) ⭐ 86,912 ![Python](https://img.shields.io/badge/Python-blue) - AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on de...
-- [blader/humanizer](https://github.com/blader/humanizer) ⭐ 84,465 ![Python](https://img.shields.io/badge/Python-blue) - Agent skill that removes signs of AI-generated writing from text
-- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82,597 ![Python](https://img.shields.io/badge/Python-blue) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, sam...
-- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ⭐ 77,120 ![Python](https://img.shields.io/badge/Python-blue) - The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, pr...
-- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 70,993 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
-- [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) ⭐ 61,829 ![Python](https://img.shields.io/badge/Python-blue) - Academic Research Skills for Claude Code: research → write → review → revise → finalize
-- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 61,745 ![Python](https://img.shields.io/badge/Python-blue) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ...
-- [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) ⭐ 58,277 ![Python](https://img.shields.io/badge/Python-blue) - 符合nature论文学术表达和科研绘图的Skill
-- [soxoj/maigret](https://github.com/soxoj/maigret) ⭐ 42,239 ![Python](https://img.shields.io/badge/Python-blue) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
-- [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) ⭐ 39,664 ![Python](https://img.shields.io/badge/Python-blue) - DSPy: The framework for programming—not prompting—language models
-- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) ⭐ 35,234 ![Python](https://img.shields.io/badge/Python-blue) - Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
-- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33,297 ![Python](https://img.shields.io/badge/Python-blue) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with bench...
-- [oraios/serena](https://github.com/oraios/serena) ⭐ 32,531 ![Python](https://img.shields.io/badge/Python-blue) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
-- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ⭐ 31,340 ![Python](https://img.shields.io/badge/Python-blue) - An autonomous agent that conducts deep research on any data using any LLM providers
-- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) ⭐ 31,214 ![Python](https://img.shields.io/badge/Python-blue) - A privacy-first app that strips AI watermarks from content you own.
-- [huggingface/smolagents](https://github.com/huggingface/smolagents) ⭐ 30,987 ![Python](https://img.shields.io/badge/Python-blue) - 🤗 smolagents: a barebones library for agents that think in code.
-- [openai/skills](https://github.com/openai/skills) ⭐ 30,793 ![Python](https://img.shields.io/badge/Python-blue) - Skills Catalog for Codex
-- [openai/gpt-oss](https://github.com/openai/gpt-oss) ⭐ 20,651 ![Python](https://img.shields.io/badge/Python-blue) - gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
-- [QwenLM/Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder) ⭐ 16,898 ![Python](https://img.shields.io/badge/Python-blue) - Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.
-- [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) ⭐ 16,124 ![Python](https://img.shields.io/badge/Python-blue) - Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows
-- [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) ⭐ 14,404 ![Python](https://img.shields.io/badge/Python-blue) - Removes 20+ patterns of AI slop from any piece of writing.
-- [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) ⭐ 12,830 ![Python](https://img.shields.io/badge/Python-blue) - Pocket Flow: Codebase to Tutorial
+- [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp) ⭐ 218,665 ![Python](https://img.shields.io/badge/Python-blue) - A feature-rich command-line audio/video downloader
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) ⭐ 204,660 ![Python](https://img.shields.io/badge/Python-blue) - Python tool for converting files and office documents to Markdown.
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 165,304 ![Python](https://img.shields.io/badge/Python-blue) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Code...
+- [github/spec-kit](https://github.com/github/spec-kit) ⭐ 157,113 ![Python](https://img.shields.io/badge/Python-blue) - 💫 Toolkit to help you get started with SDD or any other process!
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 149,524 ![Python](https://img.shields.io/badge/Python-blue) - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+- [openai/whisper](https://github.com/openai/whisper) ⭐ 115,808 ![Python](https://img.shields.io/badge/Python-blue) - Robust Speech Recognition via Large-Scale Weak Supervision
+- [666ghj/MiroFish](https://github.com/666ghj/MiroFish) ⭐ 88,859 ![Python](https://img.shields.io/badge/Python-blue) - A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 87,889 ![Python](https://img.shields.io/badge/Python-blue) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) ⭐ 87,060 ![Python](https://img.shields.io/badge/Python-blue) - AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on de...
+- [blader/humanizer](https://github.com/blader/humanizer) ⭐ 84,716 ![Python](https://img.shields.io/badge/Python-blue) - Agent skill that removes signs of AI-generated writing from text
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82,638 ![Python](https://img.shields.io/badge/Python-blue) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, sam...
+- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ⭐ 77,175 ![Python](https://img.shields.io/badge/Python-blue) - The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, pr...
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 71,023 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) ⭐ 61,906 ![Python](https://img.shields.io/badge/Python-blue) - Academic Research Skills for Claude Code: research → write → review → revise → finalize
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 61,836 ![Python](https://img.shields.io/badge/Python-blue) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ...
+- [Yuan1z0825/nature-skills](https://github.com/Yuan1z0825/nature-skills) ⭐ 58,346 ![Python](https://img.shields.io/badge/Python-blue) - 符合nature论文学术表达和科研绘图的Skill
+- [soxoj/maigret](https://github.com/soxoj/maigret) ⭐ 42,255 ![Python](https://img.shields.io/badge/Python-blue) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) ⭐ 39,682 ![Python](https://img.shields.io/badge/Python-blue) - DSPy: The framework for programming—not prompting—language models
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) ⭐ 35,253 ![Python](https://img.shields.io/badge/Python-blue) - Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
+- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33,303 ![Python](https://img.shields.io/badge/Python-blue) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with bench...
+- [oraios/serena](https://github.com/oraios/serena) ⭐ 32,553 ![Python](https://img.shields.io/badge/Python-blue) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
+- [assafelovic/gpt-researcher](https://github.com/assafelovic/gpt-researcher) ⭐ 31,361 ![Python](https://img.shields.io/badge/Python-blue) - An autonomous agent that conducts deep research on any data using any LLM providers
+- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) ⭐ 31,289 ![Python](https://img.shields.io/badge/Python-blue) - A privacy-first app that strips AI watermarks from content you own.
+- [huggingface/smolagents](https://github.com/huggingface/smolagents) ⭐ 30,996 ![Python](https://img.shields.io/badge/Python-blue) - 🤗 smolagents: a barebones library for agents that think in code.
+- [openai/skills](https://github.com/openai/skills) ⭐ 30,830 ![Python](https://img.shields.io/badge/Python-blue) - Skills Catalog for Codex
+- [openai/gpt-oss](https://github.com/openai/gpt-oss) ⭐ 20,652 ![Python](https://img.shields.io/badge/Python-blue) - gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
+- [QwenLM/Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder) ⭐ 16,901 ![Python](https://img.shields.io/badge/Python-blue) - Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.
+- [Imbad0202/academic-research-skills-codex](https://github.com/Imbad0202/academic-research-skills-codex) ⭐ 16,150 ![Python](https://img.shields.io/badge/Python-blue) - Codex-native Academic Research Skills suite for human-in-the-loop academic research workflows
+- [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) ⭐ 14,418 ![Python](https://img.shields.io/badge/Python-blue) - Removes 20+ patterns of AI slop from any piece of writing.
+- [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) ⭐ 12,833 ![Python](https://img.shields.io/badge/Python-blue) - Pocket Flow: Codebase to Tutorial
 
 <details>
-<summary>View 118 more...</summary>
+<summary>View 121 more...</summary>
 
-- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ⭐ 11,885 ![Python](https://img.shields.io/badge/Python-blue) - Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
-- [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) ⭐ 8,107 ![Python](https://img.shields.io/badge/Python-blue) - Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize
-- [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) ⭐ 7,877 ![Python](https://img.shields.io/badge/Python-blue) - let your agent control your phone
-- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) ⭐ 7,660 ![Python](https://img.shields.io/badge/Python-blue) - The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
-- [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) ⭐ 7,191 ![Python](https://img.shields.io/badge/Python-blue) - AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translat...
-- [google/agents-cli](https://github.com/google/agents-cli) ⭐ 6,644 ![Python](https://img.shields.io/badge/Python-blue) - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
-- [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) ⭐ 6,576 ![Python](https://img.shields.io/badge/Python-blue) - Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summari...
+- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ⭐ 11,928 ![Python](https://img.shields.io/badge/Python-blue) - Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+- [anthropics/defending-code-reference-harness](https://github.com/anthropics/defending-code-reference-harness) ⭐ 8,112 ![Python](https://img.shields.io/badge/Python-blue) - Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize
+- [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) ⭐ 7,899 ![Python](https://img.shields.io/badge/Python-blue) - let your agent control your phone
+- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) ⭐ 7,664 ![Python](https://img.shields.io/badge/Python-blue) - The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
+- [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) ⭐ 7,195 ![Python](https://img.shields.io/badge/Python-blue) - AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translat...
+- [google/agents-cli](https://github.com/google/agents-cli) ⭐ 6,650 ![Python](https://img.shields.io/badge/Python-blue) - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
+- [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) ⭐ 6,610 ![Python](https://img.shields.io/badge/Python-blue) - Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summari...
 - [maziarraissi/PINNs](https://github.com/maziarraissi/PINNs) ⭐ 6,294 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations
-- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) ⭐ 5,464 ![Python](https://img.shields.io/badge/Python-blue) - The agent skills I use every day. Works with Claude Code and Codex.
-- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,151 ![Python](https://img.shields.io/badge/Python-blue) - De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Ant...
+- [t3dotgg/tstack](https://github.com/t3dotgg/tstack) ⭐ 5,498 ![Python](https://img.shields.io/badge/Python-blue) - The agent skills I use every day. Works with Claude Code and Codex.
+- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,154 ![Python](https://img.shields.io/badge/Python-blue) - De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Ant...
 - [Paper2Poster/Paper2Poster](https://github.com/Paper2Poster/Paper2Poster) ⭐ 4,124 ![Python](https://img.shields.io/badge/Python-blue) - [NeurIPS 2025] Open-source Multi-agent Poster Generation from Papers
-- [neuraloperator/neuraloperator](https://github.com/neuraloperator/neuraloperator) ⭐ 4,037 ![Python](https://img.shields.io/badge/Python-blue) - Learning in infinite dimension with neural operators.
-- [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) ⭐ 3,896 ![Python](https://img.shields.io/badge/Python-blue) - GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome,...
-- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) ⭐ 2,709 ![Python](https://img.shields.io/badge/Python-blue) - A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run...
-- [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) ⭐ 2,676 ![Python](https://img.shields.io/badge/Python-blue) - A general purpose scientific writer
-- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) ⭐ 2,642 ![Python](https://img.shields.io/badge/Python-blue) - Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
-- [alexgreensh/attention-span](https://github.com/alexgreensh/attention-span) ⭐ 1,674 ![Python](https://img.shields.io/badge/Python-blue) - Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens.
+- [neuraloperator/neuraloperator](https://github.com/neuraloperator/neuraloperator) ⭐ 4,044 ![Python](https://img.shields.io/badge/Python-blue) - Learning in infinite dimension with neural operators.
+- [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) ⭐ 3,901 ![Python](https://img.shields.io/badge/Python-blue) - GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome,...
+- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) ⭐ 2,712 ![Python](https://img.shields.io/badge/Python-blue) - A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run...
+- [K-Dense-AI/claude-scientific-writer](https://github.com/K-Dense-AI/claude-scientific-writer) ⭐ 2,680 ![Python](https://img.shields.io/badge/Python-blue) - A general purpose scientific writer
+- [jennyzzt/dgm](https://github.com/jennyzzt/dgm) ⭐ 2,645 ![Python](https://img.shields.io/badge/Python-blue) - Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
+- [alexgreensh/attention-span](https://github.com/alexgreensh/attention-span) ⭐ 1,677 ![Python](https://img.shields.io/badge/Python-blue) - Make your agents talk human. ADHD-friendly output styles for Claude Code, Codex, and others. So you can pay attention, not tokens.
 - [labarba/sciwrite](https://github.com/labarba/sciwrite) ⭐ 1,267 ![Python](https://img.shields.io/badge/Python-blue) - Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin Sainani's "Writing in the Sciences" methodology.
-- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,226 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
-- [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) ⭐ 910 ![Python](https://img.shields.io/badge/Python-blue) - The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery
+- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,227 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
+- [SakanaAI/AI-Scientist-v3](https://github.com/SakanaAI/AI-Scientist-v3) ⭐ 911 ![Python](https://img.shields.io/badge/Python-blue) - The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery
 - [DedalusProject/dedalus](https://github.com/DedalusProject/dedalus) ⭐ 722 ![Python](https://img.shields.io/badge/Python-blue) - A flexible framework for solving PDEs with modern spectral methods.
-- [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) ⭐ 627 ![Python](https://img.shields.io/badge/Python-blue) - AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-s...
+- [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) ⭐ 628 ![Python](https://img.shields.io/badge/Python-blue) - AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-s...
 - [federicodeponte/opendraft](https://github.com/federicodeponte/opendraft) ⭐ 567 ![Python](https://img.shields.io/badge/Python-blue) - The open-source agent system that writes research papers with verified citations. Every citation checked against Crossref, OpenAlex and Semantic Sc...
 - [Fortran-FOSS-Programmers/ford](https://github.com/Fortran-FOSS-Programmers/ford) ⭐ 462 ![Python](https://img.shields.io/badge/Python-blue) - Automatically generates FORtran Documentation from comments within the code.
 - [fortran-lang/fprettify](https://github.com/fortran-lang/fprettify) ⭐ 439 ![Python](https://img.shields.io/badge/Python-blue) - auto-formatter for modern fortran source code
 - [JensHeitmann/humanizer-stack](https://github.com/JensHeitmann/humanizer-stack) ⭐ 427 ![Python](https://img.shields.io/badge/Python-blue) - Two-pass pipeline for removing AI writing tells from outward-facing text: a surface pass plus a structural pass grounded in the StoryScope study. P...
 - [spectralDNS/spectralDNS](https://github.com/spectralDNS/spectralDNS) ⭐ 359 ![Python](https://img.shields.io/badge/Python-blue) - Spectral Navier Stokes (and similar) solvers in Python
-- [fortran-lang/fortls](https://github.com/fortran-lang/fortls) ⭐ 353 ![Python](https://img.shields.io/badge/Python-blue) - fortls - Fortran Language Server
+- [fortran-lang/fortls](https://github.com/fortran-lang/fortls) ⭐ 352 ![Python](https://img.shields.io/badge/Python-blue) - fortls - Fortran Language Server
 - [matsuikentaro1/humanizer_academic](https://github.com/matsuikentaro1/humanizer_academic) ⭐ 337 ![Python](https://img.shields.io/badge/Python-blue) - A Claude Code skill that removes signs of AI-generated writing from academic medical papers, making them sound more natural and professionally writ...
 - [levimcclenny/SA-PINNs](https://github.com/levimcclenny/SA-PINNs) ⭐ 305 ![Python](https://img.shields.io/badge/Python-blue) - Implementation of the paper "Self-Adaptive Physics-Informed Neural Networks using a Soft Attention Mechanism" [AAAI-MLPS 2021]
 - [K-Dense-AI/mimeo](https://github.com/K-Dense-AI/mimeo) ⭐ 300 ![Python](https://img.shields.io/badge/Python-blue) - Mimeograph an expert into a SKILL.md or AGENTS.md for your agent.
+- [QinghongLin/paperdoctor](https://github.com/QinghongLin/paperdoctor) ⭐ 260 ![Python](https://img.shields.io/badge/Python-blue) - PaperDoctor: Evidence-Grounded and Actionable Feedback for Scientific Papers in Progress
 - [hacktivist123/agent-session-resume](https://github.com/hacktivist123/agent-session-resume) ⭐ 245 ![Python](https://img.shields.io/badge/Python-blue) - Cross-agent session resume skill for Claude Code, Codex, Antigravity, and OpenCode.
 - [aradi/fypp](https://github.com/aradi/fypp) ⭐ 221 ![Python](https://img.shields.io/badge/Python-blue) - Python powered Fortran preprocessor
 - [okada39/pinn_wave](https://github.com/okada39/pinn_wave) ⭐ 214 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Neural Network (PINN) for the wave equation.
 - [okada39/pinn_cavity](https://github.com/okada39/pinn_cavity) ⭐ 165 ![Python](https://img.shields.io/badge/Python-blue) - Physics informed neural network (PINN) for cavity flow governed by Navier-Stokes equation.
-- [AlexZio00/sovereign-skills](https://github.com/AlexZio00/sovereign-skills) ⭐ 163 ![Python](https://img.shields.io/badge/Python-blue) - 22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality...
+- [AlexZio00/sovereign-skills](https://github.com/AlexZio00/sovereign-skills) ⭐ 164 ![Python](https://img.shields.io/badge/Python-blue) - 22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality...
 - [pmocz/finitevolume-python](https://github.com/pmocz/finitevolume-python) ⭐ 150 ![Python](https://img.shields.io/badge/Python-blue) - Finite Volume simulation of the Kelvin-Helmholtz Instability
 - [opensbli/opensbli](https://github.com/opensbli/opensbli) ⭐ 116 ![Python](https://img.shields.io/badge/Python-blue) - A framework for the automated derivation and parallel execution of finite difference solvers on a range of computer architectures.
 - [JohannesBuchner/languagecheck](https://github.com/JohannesBuchner/languagecheck) ⭐ 112 ![Python](https://img.shields.io/badge/Python-blue) - Improve the language of your paper before submission
+- [snap-stanford/snap-skills](https://github.com/snap-stanford/snap-skills) ⭐ 110 ![Python](https://img.shields.io/badge/Python-blue)
 - [cfinch/Shocksolution_Examples](https://github.com/cfinch/Shocksolution_Examples) ![Python](https://img.shields.io/badge/Python-blue) - Example code from shocksolution.com
 - [llnl/paraview_mcp](https://github.com/llnl/paraview_mcp) ![Python](https://img.shields.io/badge/Python-blue) - ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. T...
 - [pmocz/cfd-comparison-python](https://github.com/pmocz/cfd-comparison-python) ![Python](https://img.shields.io/badge/Python-blue) - Comparison of various numerical methods for computational fluid dynamics
@@ -560,6 +567,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [tlrh314/AurigaGCS](https://github.com/tlrh314/AurigaGCS) ![Python](https://img.shields.io/badge/Python-blue) - Code for paper: The globular cluster system of the Auriga simulations.
 - [wacmkxiaoyi/Shockfinder](https://github.com/wacmkxiaoyi/Shockfinder) ![Python](https://img.shields.io/badge/Python-blue) - ShockFinder is an interactive scientic simulation data analysis software based on python and supports multi-process, multi-mode, I/O access and dra...
 - [alt2019/1d-wave-equation-PML-BC](https://github.com/alt2019/1d-wave-equation-PML-BC) ![Python](https://img.shields.io/badge/Python-blue) - PML for 1d wave equation
+- [arm2arm/openmhd-rs-](https://github.com/arm2arm/openmhd-rs-) ![Python](https://img.shields.io/badge/Python-blue) - AREPO in rust from 2026 V. Springel's paper
 - [is-isee/S2MFD](https://github.com/is-isee/S2MFD) ![Python](https://img.shields.io/badge/Python-blue) - Solar/Stellar Mean Field Dynamo Code
 - [jiwoncpark/aracle](https://github.com/jiwoncpark/aracle) ![Python](https://img.shields.io/badge/Python-blue) - Predictive model of solar magnetic flux emergence using deep learning
 - [JohannesBuchner/presentations](https://github.com/JohannesBuchner/presentations) ![Python](https://img.shields.io/badge/Python-blue) - Research presentations on Astronomy and Astrostatistics 
@@ -588,72 +596,72 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *76 repositories*
 
-- [morluto/rea](https://github.com/morluto/rea) ⭐ 510,925 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord...
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 219,776 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [stablyai/orca](https://github.com/stablyai/orca) ⭐ 213,673 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 133,630 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,721 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126,775 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Production-grade engineering skills for AI coding agents.
-- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ⭐ 124,159 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relev...
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ⭐ 112,420 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - The best way to control Claude Code, Codex and more from any computer or phone
-- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐ 99,859 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
-- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) ⭐ 97,683 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works ...
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐ 96,477 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallbac...
-- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ⭐ 96,388 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🙌 OpenHands: AI-Driven Development
-- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ⭐ 93,183 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Model Context Protocol Reference Servers
-- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) ⭐ 81,184 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Her...
-- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) ⭐ 71,645 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
-- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) ⭐ 70,192 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D gl...
-- [upstash/context7](https://github.com/upstash/context7) ⭐ 66,967 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Context7 Platform -- Up-to-date docs for AI agents
-- [upscayl/upscayl](https://github.com/upscayl/upscayl) ⭐ 54,926 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
-- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ⭐ 46,965 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out...
+- [morluto/rea](https://github.com/morluto/rea) ⭐ 511,836 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord...
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 220,136 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [stablyai/orca](https://github.com/stablyai/orca) ⭐ 215,464 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 133,938 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,859 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126,902 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Production-grade engineering skills for AI coding agents.
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) ⭐ 124,254 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relev...
+- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) ⭐ 113,455 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - The best way to control Claude Code, Codex and more from any computer or phone
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐ 99,946 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) ⭐ 97,815 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works ...
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐ 96,773 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallbac...
+- [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) ⭐ 96,448 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🙌 OpenHands: AI-Driven Development
+- [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) ⭐ 93,210 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Model Context Protocol Reference Servers
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) ⭐ 81,235 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Her...
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) ⭐ 71,656 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+- [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) ⭐ 70,266 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D gl...
+- [upstash/context7](https://github.com/upstash/context7) ⭐ 66,993 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Context7 Platform -- Up-to-date docs for AI agents
+- [upscayl/upscayl](https://github.com/upscayl/upscayl) ⭐ 54,996 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
+- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ⭐ 46,980 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out...
 - [Yeachan-Heo/oh-my-codex](https://github.com/Yeachan-Heo/oh-my-codex) ⭐ 33,989 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OmX - Oh My codeX: Your codex is not alone. Add hooks, agent teams, HUDs, and so much more.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 29,830 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Clau...
-- [cursor/plugins](https://github.com/cursor/plugins) ⭐ 27,796 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Cursor plugin specification and official plugins
-- [winfunc/opcode](https://github.com/winfunc/opcode) ⭐ 22,500 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and m...
-- [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,244 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Prompt, run, edit, and deploy full-stack web applications using any LLM you want!
-- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,469 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
-- [andrewyng/context-hub](https://github.com/andrewyng/context-hub) ⭐ 14,007 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
-- [codexu/note-gen](https://github.com/codexu/note-gen) ⭐ 13,169 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
-- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) ⭐ 11,961 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by...
-- [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐ 10,271 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
-- [backnotprop/pstack](https://github.com/backnotprop/pstack) ⭐ 9,312 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 29,934 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Clau...
+- [cursor/plugins](https://github.com/cursor/plugins) ⭐ 27,968 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Cursor plugin specification and official plugins
+- [winfunc/opcode](https://github.com/winfunc/opcode) ⭐ 22,499 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and m...
+- [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,245 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Prompt, run, edit, and deploy full-stack web applications using any LLM you want!
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,472 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
+- [andrewyng/context-hub](https://github.com/andrewyng/context-hub) ⭐ 14,004 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
+- [codexu/note-gen](https://github.com/codexu/note-gen) ⭐ 13,170 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.
+- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) ⭐ 11,965 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by...
+- [google-gemini/demolab](https://github.com/google-gemini/demolab) ⭐ 10,840 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Skills, prompts, and scripts used to build and reproduce Gemini model demos
+- [backnotprop/pstack](https://github.com/backnotprop/pstack) ⭐ 9,422 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Use pstack with claude, codex, pi, antigravity - Skills and principles for rigorous AI-assisted engineering
 
 <details>
 <summary>View 46 more...</summary>
 
-- [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) ⭐ 8,760 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로
-- [humanlayer/skills](https://github.com/humanlayer/skills) ⭐ 6,179 ![TypeScript](https://img.shields.io/badge/TypeScript-blue)
-- [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) ⭐ 5,988 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
-- [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) ⭐ 5,629 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding model p...
-- [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) ⭐ 5,472 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A template plugin for obsidian
-- [steipete/oracle](https://github.com/steipete/oracle) ⭐ 4,085 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Ask the oracle when you're stuck. Invoke GPT-5 Pro with a custom context and files.
+- [NomaDamas/k-skill](https://github.com/NomaDamas/k-skill) ⭐ 8,765 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로
+- [humanlayer/skills](https://github.com/humanlayer/skills) ⭐ 6,181 ![TypeScript](https://img.shields.io/badge/TypeScript-blue)
+- [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) ⭐ 5,994 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
+- [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) ⭐ 5,633 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding model p...
+- [SilentVoid13/Templater](https://github.com/SilentVoid13/Templater) ⭐ 5,474 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A template plugin for obsidian
+- [steipete/oracle](https://github.com/steipete/oracle) ⭐ 4,087 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Ask the oracle when you're stuck. Invoke GPT-5 Pro with a custom context and files.
 - [code-yeongyu/lazycodex](https://github.com/code-yeongyu/lazycodex) ⭐ 4,029 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - The one and only agent harness for complex codebases. Project memory, planning, execution, and verified completion inside Codex.
-- [yilewang/llm-for-zotero](https://github.com/yilewang/llm-for-zotero) ⭐ 3,817 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - An open-source research agent system for your Zotero library.
-- [xandemon/developer-icons](https://github.com/xandemon/developer-icons) ⭐ 2,697 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.
+- [yilewang/llm-for-zotero](https://github.com/yilewang/llm-for-zotero) ⭐ 3,821 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - An open-source research agent system for your Zotero library.
+- [xandemon/developer-icons](https://github.com/xandemon/developer-icons) ⭐ 2,696 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A collection of well-optimized SVG tech logos for developers and designers—customizable, scalable, and free.
 - [Ashutosh00710/github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) ⭐ 2,371 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A dynamically generated activity graph to show your GitHub activities of last 31 days.
-- [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) ⭐ 2,336 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - VS Code in the terminal
-- [scambier/obsidian-omnisearch](https://github.com/scambier/obsidian-omnisearch) ⭐ 2,223 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A search engine that "just works" for Obsidian.
+- [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) ⭐ 2,335 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - VS Code in the terminal
+- [scambier/obsidian-omnisearch](https://github.com/scambier/obsidian-omnisearch) ⭐ 2,224 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A search engine that "just works" for Obsidian.
 - [supermemoryai/supermemory-mcp](https://github.com/supermemoryai/supermemory-mcp) ⭐ 1,740 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Your memories are in ChatGPT... But nowhere else. Universal Memory MCP makes your memories available to every single LLM. No logins or paywall. One...
 - [PKM-er/obsidian-editing-toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) ⭐ 1,618 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - An obsidian toolbar plugin, modified from the Cmenu plugin
-- [petergyang/human-review](https://github.com/petergyang/human-review) ⭐ 1,516 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI ...
+- [petergyang/human-review](https://github.com/petergyang/human-review) ⭐ 1,517 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI ...
 - [regenrek/deepwiki-mcp](https://github.com/regenrek/deepwiki-mcp) ⭐ 1,398 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 📖 MCP server for fetch deepwiki.com and get latest knowledge in Cursor and other Code Editors
 - [vslinko/obsidian-outliner](https://github.com/vslinko/obsidian-outliner) ⭐ 1,388 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Work with your lists like in Workflowy or RoamResearch
 - [liamcain/obsidian-periodic-notes](https://github.com/liamcain/obsidian-periodic-notes) ⭐ 1,373 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Create/manage your daily, weekly, and monthly notes in Obsidian
-- [DannyMac180/skills](https://github.com/DannyMac180/skills) ⭐ 1,219 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent skills created by me: Dan McAteer
-- [tadashi-aikawa/obsidian-various-complements-plugin](https://github.com/tadashi-aikawa/obsidian-various-complements-plugin) ⭐ 942 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - This plugin for Obsidian enables you complete words like the auto-completion of IDE.
+- [DannyMac180/skills](https://github.com/DannyMac180/skills) ⭐ 1,221 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent skills created by me: Dan McAteer
+- [tadashi-aikawa/obsidian-various-complements-plugin](https://github.com/tadashi-aikawa/obsidian-various-complements-plugin) ⭐ 944 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - This plugin for Obsidian enables you complete words like the auto-completion of IDE.
 - [pjeby/tag-wrangler](https://github.com/pjeby/tag-wrangler) ⭐ 940 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Rename, merge, toggle, and search tags from the Obsidian tag pane
 - [kepano/obsidian-minimal-settings](https://github.com/kepano/obsidian-minimal-settings) ⭐ 847 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Settings plugin to control colors and fonts in Minimal Theme
 - [chetachiezikeuzor/Highlightr-Plugin](https://github.com/chetachiezikeuzor/Highlightr-Plugin) ⭐ 816 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A minimal and aesthetically pleasing highlighting menu that makes color-coded highlighting much easier 🎨.
 - [Iamshankhadeep/ccseva](https://github.com/Iamshankhadeep/ccseva) ⭐ 808 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A beautiful macOS menu bar app for tracking your Claude Code usage in real-time.
 - [alangrainger/share-note](https://github.com/alangrainger/share-note) ⭐ 744 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Instantly share an Obsidian note with the full theme exactly like you see in your vault. Data is shared encrypted by default, and only you and the ...
 - [mdelobelle/obsidian_supercharged_links](https://github.com/mdelobelle/obsidian_supercharged_links) ⭐ 710 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - obsidian plugin to add attributes and context menu options to internal links
-- [lynchjames/note-refactor-obsidian](https://github.com/lynchjames/note-refactor-obsidian) ⭐ 653 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Allows for text selections to be copied (refactored) into new notes and notes to be split into other notes.
+- [lynchjames/note-refactor-obsidian](https://github.com/lynchjames/note-refactor-obsidian) ⭐ 654 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Allows for text selections to be copied (refactored) into new notes and notes to be split into other notes.
 - [PiyushSuthar/github-readme-quotes](https://github.com/PiyushSuthar/github-readme-quotes) ⭐ 637 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🔥 Add Programming Quotes To Your GitHub Readme
 - [ozntel/file-tree-alternative](https://github.com/ozntel/file-tree-alternative) ⭐ 616 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - This Obsidian Plugin allows users to have a different file explorer experience.
 - [TfTHacker/obsidian42-strange-new-worlds](https://github.com/TfTHacker/obsidian42-strange-new-worlds) ⭐ 587 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Revealing the strange new world of connected thoughts in your vault.
 - [matsuoka-601/WebGPU-Ocean](https://github.com/matsuoka-601/WebGPU-Ocean) ⭐ 582 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A real-time 3D fluid simulation implemented in WebGPU
-- [SkepticMystic/graph-analysis](https://github.com/SkepticMystic/graph-analysis) ⭐ 536 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Analyse the structure of your Obsidian graph using various analysis techniques
+- [SkepticMystic/graph-analysis](https://github.com/SkepticMystic/graph-analysis) ⭐ 535 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Analyse the structure of your Obsidian graph using various analysis techniques
 - [regenrek/codefetch](https://github.com/regenrek/codefetch) ⭐ 451 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Turn code into Markdown for LLMs with one simple terminal command
 - [aimpact-inc/repo-harness](https://github.com/aimpact-inc/repo-harness) ⭐ 437 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Bridge between cloud-first agent development and your local machine: drive Claude, Codex, Antigravity and Pi from GitHub issues, run them in sandbo...
 - [devswha/patina](https://github.com/devswha/patina) ⭐ 398 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - AI-writing humanizer for KO/EN/ZH/JA
@@ -678,44 +686,44 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *71 repositories*
 
-- [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 357,587 ![Shell](https://img.shields.io/badge/Shell-gray) - Skills for Real Engineers. Straight from my .agents directory.
-- [obra/superpowers](https://github.com/obra/superpowers) ⭐ 343,762 ![Shell](https://img.shields.io/badge/Shell-gray) - An agentic skills framework & software development methodology that works.
-- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) ⭐ 243,211 - A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) ⭐ 236,389 ![Rust](https://img.shields.io/badge/Rust-gray) - The open source coding agent.
-- [ossu/computer-science](https://github.com/ossu/computer-science) ⭐ 214,013 ![HTML](https://img.shields.io/badge/HTML-gray) - 🎓 Path to a free self-taught education in Computer Science!
-- [storytold/photocraft](https://github.com/storytold/photocraft) ⭐ 85,987 ![Rust](https://img.shields.io/badge/Rust-gray) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
-- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) ⭐ 84,062 ![HTML](https://img.shields.io/badge/HTML-gray) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG....
-- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) ⭐ 72,781 ![CSS](https://img.shields.io/badge/CSS-gray) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ⭐ 59,935 ![Shell](https://img.shields.io/badge/Shell-gray) - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
-- [herdrdev/herdr](https://github.com/herdrdev/herdr) ⭐ 56,494 ![Rust](https://img.shields.io/badge/Rust-gray) - the runtime your coding agents live on
-- [tmux/tmux](https://github.com/tmux/tmux) ⭐ 51,000 ![C](https://img.shields.io/badge/C-gray) - tmux source code
-- [omacom/omarchy](https://github.com/omacom/omarchy) ⭐ 49,060 ![Shell](https://img.shields.io/badge/Shell-gray) - Beautiful, Modern & Opinionated Linux
-- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) ⭐ 34,992 ![Rust](https://img.shields.io/badge/Rust-gray) - Algorithm powering the For You feed on X
-- [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) ⭐ 28,080 ![Lua](https://img.shields.io/badge/Lua-gray) - Neovim config for the lazy
-- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) ⭐ 24,470 ![Rust](https://img.shields.io/badge/Rust-gray) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
-- [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) ⭐ 24,340 - Community plugins list, theme list, and releases of Obsidian.
-- [andrewyng/openworker](https://github.com/andrewyng/openworker) ⭐ 24,217 ![Rust](https://img.shields.io/badge/Rust-gray)
-- [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) ⭐ 22,363 ![Ruby](https://img.shields.io/badge/Ruby-gray) - 🍻 Default casks (upstream binary packages) for the package manager for everywhere
-- [storytold/filmcraft](https://github.com/storytold/filmcraft) ⭐ 20,326 ![Rust](https://img.shields.io/badge/Rust-gray) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust
-- [storytold/lightcraft](https://github.com/storytold/lightcraft) ⭐ 17,252 ![Rust](https://img.shields.io/badge/Rust-gray) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust
-- [alshedivat/al-folio](https://github.com/alshedivat/al-folio) ⭐ 16,444 ![HTML](https://img.shields.io/badge/HTML-gray) - A beautiful, simple, clean, and responsive Jekyll theme for academics
-- [direnv/direnv](https://github.com/direnv/direnv) ⭐ 15,692 ![Go](https://img.shields.io/badge/Go-gray) - unclutter your .profile
-- [zedeus/nitter](https://github.com/zedeus/nitter) ⭐ 14,435 ![Nim](https://img.shields.io/badge/Nim-gray) - Alternative Twitter front-end
-- [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) ⭐ 10,359 ![HTML](https://img.shields.io/badge/HTML-gray) - A minimal, responsive, and feature-rich Jekyll theme for technical writing.
-- [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) ⭐ 8,055 - Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Co...
+- [mattpocock/skills](https://github.com/mattpocock/skills) ⭐ 358,127 ![Shell](https://img.shields.io/badge/Shell-gray) - Skills for Real Engineers. Straight from my .agents directory.
+- [obra/superpowers](https://github.com/obra/superpowers) ⭐ 344,174 ![Shell](https://img.shields.io/badge/Shell-gray) - An agentic skills framework & software development methodology that works.
+- [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) ⭐ 243,333 - A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) ⭐ 236,647 ![Rust](https://img.shields.io/badge/Rust-gray) - The open source coding agent.
+- [ossu/computer-science](https://github.com/ossu/computer-science) ⭐ 214,048 ![HTML](https://img.shields.io/badge/HTML-gray) - 🎓 Path to a free self-taught education in Computer Science!
+- [storytold/photocraft](https://github.com/storytold/photocraft) ⭐ 86,180 ![Rust](https://img.shields.io/badge/Rust-gray) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
+- [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) ⭐ 84,226 ![HTML](https://img.shields.io/badge/HTML-gray) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG....
+- [Nutlope/hallmark](https://github.com/Nutlope/hallmark) ⭐ 72,967 ![CSS](https://img.shields.io/badge/CSS-gray) - Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) ⭐ 60,016 ![Shell](https://img.shields.io/badge/Shell-gray) - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
+- [herdrdev/herdr](https://github.com/herdrdev/herdr) ⭐ 56,567 ![Rust](https://img.shields.io/badge/Rust-gray) - the runtime your coding agents live on
+- [tmux/tmux](https://github.com/tmux/tmux) ⭐ 51,028 ![C](https://img.shields.io/badge/C-gray) - tmux source code
+- [omacom/omarchy](https://github.com/omacom/omarchy) ⭐ 49,092 ![Shell](https://img.shields.io/badge/Shell-gray) - Beautiful, Modern & Opinionated Linux
+- [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) ⭐ 35,002 ![Rust](https://img.shields.io/badge/Rust-gray) - Algorithm powering the For You feed on X
+- [LazyVim/LazyVim](https://github.com/LazyVim/LazyVim) ⭐ 28,087 ![Lua](https://img.shields.io/badge/Lua-gray) - Neovim config for the lazy
+- [storytold/pdfcraft](https://github.com/storytold/pdfcraft) ⭐ 24,570 ![Rust](https://img.shields.io/badge/Rust-gray) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
+- [obsidianmd/obsidian-releases](https://github.com/obsidianmd/obsidian-releases) ⭐ 24,363 - Community plugins list, theme list, and releases of Obsidian.
+- [andrewyng/openworker](https://github.com/andrewyng/openworker) ⭐ 24,229 ![Rust](https://img.shields.io/badge/Rust-gray)
+- [Homebrew/homebrew-cask](https://github.com/Homebrew/homebrew-cask) ⭐ 22,365 ![Ruby](https://img.shields.io/badge/Ruby-gray) - 🍻 Default casks (upstream binary packages) for the package manager for everywhere
+- [storytold/filmcraft](https://github.com/storytold/filmcraft) ⭐ 20,378 ![Rust](https://img.shields.io/badge/Rust-gray) - FilmCraft: An open-source, nonlinear video editor written from scratch in pure Rust
+- [storytold/lightcraft](https://github.com/storytold/lightcraft) ⭐ 17,298 ![Rust](https://img.shields.io/badge/Rust-gray) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust
+- [alshedivat/al-folio](https://github.com/alshedivat/al-folio) ⭐ 16,447 ![HTML](https://img.shields.io/badge/HTML-gray) - A beautiful, simple, clean, and responsive Jekyll theme for academics
+- [direnv/direnv](https://github.com/direnv/direnv) ⭐ 15,705 ![Go](https://img.shields.io/badge/Go-gray) - unclutter your .profile
+- [zedeus/nitter](https://github.com/zedeus/nitter) ⭐ 14,436 ![Nim](https://img.shields.io/badge/Nim-gray) - Alternative Twitter front-end
+- [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy) ⭐ 10,358 ![HTML](https://img.shields.io/badge/HTML-gray) - A minimal, responsive, and feature-rich Jekyll theme for technical writing.
+- [AIScientists-Dev/academic-humanizer](https://github.com/AIScientists-Dev/academic-humanizer) ⭐ 8,085 - Strip AI-writing tells from papers and grant proposals (NSF/NIH), while keeping scholarly voice and tying claims to evidence. A skill for Claude Co...
 - [DannyMac180/sol-advisor](https://github.com/DannyMac180/sol-advisor) ⭐ 2,597 ![Shell](https://img.shields.io/badge/Shell-gray) - Codex-native architect orchestration with Luna and Terra implementation lanes and mandatory fresh Sol review.
-- [legalize-kr/legalize-kr](https://github.com/legalize-kr/legalize-kr) ⭐ 1,598 - 대한민국 법령을 Git 저장소로 관리합니다. 각 법령은 Markdown 파일이고, 각 개정은 실제 공포일자를 가진 Git commit입니다.
+- [legalize-kr/legalize-kr](https://github.com/legalize-kr/legalize-kr) ⭐ 1,711 - 대한민국 법령을 Git 저장소로 관리합니다. 각 법령은 Markdown 파일이고, 각 개정은 실제 공포일자를 가진 Git commit입니다.
 - [HDFGroup/hdf5](https://github.com/HDFGroup/hdf5) ⭐ 1,023 ![C](https://img.shields.io/badge/C-gray) - Official HDF5® Library Repository
-- [ChrisTitusTech/mybash](https://github.com/ChrisTitusTech/mybash) ⭐ 697 ![Shell](https://img.shields.io/badge/Shell-gray) - My Bash profile - Highly customized Starship Theme - Just imagine Powerlevel10k and Nord Theme had a baby.
 - [chrisryugj/Docufinder](https://github.com/chrisryugj/Docufinder) ⭐ 696 ![Rust](https://img.shields.io/badge/Rust-gray) - Anything — 파일 이름이 아니라 본문으로 찾는 문서 검색기. HWP·PDF·Office 전문 검색을 오프라인으로. Windows·macOS | Offline content search across Korean documents (HWP, PDF, Offic...
+- [ChrisTitusTech/mybash](https://github.com/ChrisTitusTech/mybash) ⭐ 695 ![Shell](https://img.shields.io/badge/Shell-gray) - My Bash profile - Highly customized Starship Theme - Just imagine Powerlevel10k and Nord Theme had a baby.
 
 <details>
 <summary>View 41 more...</summary>
 
-- [zlab-princeton-internal/ai-paper-checking](https://github.com/zlab-princeton-internal/ai-paper-checking) ⭐ 341
+- [zlab-princeton-internal/ai-paper-checking](https://github.com/zlab-princeton-internal/ai-paper-checking) ⭐ 344
 - [pmichaillat/latex-presentation](https://github.com/pmichaillat/latex-presentation) ⭐ 303 ![TeX](https://img.shields.io/badge/TeX-green) - Minimalist LaTeX template for academic presentations
 - [kaisugi/marp-theme-academic](https://github.com/kaisugi/marp-theme-academic) ⭐ 284 ![CSS](https://img.shields.io/badge/CSS-gray) - Academic Presentation Slides with Marp
-- [LeNPaul/portfolio-jekyll-theme](https://github.com/LeNPaul/portfolio-jekyll-theme) ⭐ 249 ![SCSS](https://img.shields.io/badge/SCSS-gray) - A minimalist Jekyll theme for building a personal portfolio site powered by Jekyll and GitHub Pages
+- [LeNPaul/portfolio-jekyll-theme](https://github.com/LeNPaul/portfolio-jekyll-theme) ⭐ 248 ![SCSS](https://img.shields.io/badge/SCSS-gray) - A minimalist Jekyll theme for building a personal portfolio site powered by Jekyll and GitHub Pages
 - [nushio3/learn-haskell](https://github.com/nushio3/learn-haskell) ⭐ 167 ![Haskell](https://img.shields.io/badge/Haskell-gray)
 - [NCAR/GPU_workshop](https://github.com/NCAR/GPU_workshop) ![HTML](https://img.shields.io/badge/HTML-gray)
 - [gbaydin/oxford-poster](https://github.com/gbaydin/oxford-poster) ![TeX](https://img.shields.io/badge/TeX-green) - LaTeX beamer poster template themed for the University of Oxford
@@ -729,7 +737,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [michael-nix/MATLAB-Perfectly-Matched-Layer](https://github.com/michael-nix/MATLAB-Perfectly-Matched-Layer) ![MATLAB](https://img.shields.io/badge/MATLAB-red) - Absorbing boundary conditions, not for solving Maxwell's Equations, but for a standard wave equation, e.g. for use with potentials.
 - [juliakorea/talks](https://github.com/juliakorea/talks) - 게시판
 - [gylien/scale-letkf](https://github.com/gylien/scale-letkf) ![Shell](https://img.shields.io/badge/Shell-gray) - The Local Ensemble Transform Kalman Filter (LETKF) data assimilation package for the SCALE-RM weather model
-- [edheltzel/flightdeck-for-jekyll](https://github.com/edheltzel/flightdeck-for-jekyll) ![HTML](https://img.shields.io/badge/HTML-gray) - 🚀 An opinionated starter project for Eleventy using Gulp as an asset pipeline
+- [edheltzel/hangar-for-jekyll](https://github.com/edheltzel/hangar-for-jekyll) ![HTML](https://img.shields.io/badge/HTML-gray) - 🚀 An opinionated starter project for Eleventy using Gulp as an asset pipeline
 - [antyeates1983/sft_data](https://github.com/antyeates1983/sft_data) ![Matlab](https://img.shields.io/badge/Matlab-gray) - SFT_DATA: 2d data-driven flux transport code in MATLAB.
 - [VincentVanlaer/mesa-school-labs](https://github.com/VincentVanlaer/mesa-school-labs) ![AMPL](https://img.shields.io/badge/AMPL-gray)
 - [geodynamics/mag](https://github.com/geodynamics/mag) ![IDL](https://img.shields.io/badge/IDL-gray) - MAG is a serial version of a rotating spherical convection/magnetoconvection/dynamo code, developed by Gary Glatzmaier and modified by Uli Christen...
@@ -763,30 +771,30 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *70 repositories*
 
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 165,002 ![Python](https://img.shields.io/badge/Python-blue) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Code...
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 133,630 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 87,649 ![Python](https://img.shields.io/badge/Python-blue) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) ⭐ 86,912 ![Python](https://img.shields.io/badge/Python-blue) - AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on de...
-- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) ⭐ 71,645 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
-- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 70,993 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
-- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) ⭐ 65,473 ![Zig](https://img.shields.io/badge/Zig-gray) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
-- [JetBrains/kotlin](https://github.com/JetBrains/kotlin) ⭐ 53,702 ![Kotlin](https://img.shields.io/badge/Kotlin-gray) - The Kotlin Programming Language. 
-- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,380 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
-- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) ⭐ 43,336 ![Rust](https://img.shields.io/badge/Rust-gray) - The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
-- [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) ⭐ 39,664 ![Python](https://img.shields.io/badge/Python-blue) - DSPy: The framework for programming—not prompting—language models
-- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) ⭐ 30,801 ![Java](https://img.shields.io/badge/Java-gray) - PDF Parser for AI-ready data. Open-source.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 29,830 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Clau...
-- [d2lang/d2](https://github.com/d2lang/d2) ⭐ 26,309 ![Go](https://img.shields.io/badge/Go-gray) - D2 is a modern diagram scripting language that turns text to diagrams.
-- [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) ⭐ 25,741 ![C](https://img.shields.io/badge/C-gray) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
-- [openai/gpt-oss](https://github.com/openai/gpt-oss) ⭐ 20,651 ![Python](https://img.shields.io/badge/Python-blue) - gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
-- [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) ⭐ 20,486 ![Rust](https://img.shields.io/badge/Rust-gray) - Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing...
-- [QwenLM/Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder) ⭐ 16,898 ![Python](https://img.shields.io/badge/Python-blue) - Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.
-- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) ⭐ 2,709 ![Python](https://img.shields.io/badge/Python-blue) - A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run...
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 165,304 ![Python](https://img.shields.io/badge/Python-blue) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Code...
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 133,938 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 87,889 ![Python](https://img.shields.io/badge/Python-blue) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) ⭐ 87,060 ![Python](https://img.shields.io/badge/Python-blue) - AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on de...
+- [code-yeongyu/oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) ⭐ 71,656 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OmO: Just type "mass ulw" keyword with your prompt. Now you are the master of graph engineering.
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 71,023 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) ⭐ 65,492 ![Zig](https://img.shields.io/badge/Zig-gray) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
+- [JetBrains/kotlin](https://github.com/JetBrains/kotlin) ⭐ 53,706 ![Kotlin](https://img.shields.io/badge/Kotlin-gray) - The Kotlin Programming Language. 
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,396 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
+- [tinyhumansai/openhuman](https://github.com/tinyhumansai/openhuman) ⭐ 43,343 ![Rust](https://img.shields.io/badge/Rust-gray) - The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.
+- [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) ⭐ 39,682 ![Python](https://img.shields.io/badge/Python-blue) - DSPy: The framework for programming—not prompting—language models
+- [opendataloader-project/opendataloader-pdf](https://github.com/opendataloader-project/opendataloader-pdf) ⭐ 30,804 ![Java](https://img.shields.io/badge/Java-gray) - PDF Parser for AI-ready data. Open-source.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 29,934 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Clau...
+- [d2lang/d2](https://github.com/d2lang/d2) ⭐ 26,314 ![Go](https://img.shields.io/badge/Go-gray) - D2 is a modern diagram scripting language that turns text to diagrams.
+- [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) ⭐ 25,742 ![C](https://img.shields.io/badge/C-gray) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
+- [openai/gpt-oss](https://github.com/openai/gpt-oss) ⭐ 20,652 ![Python](https://img.shields.io/badge/Python-blue) - gpt-oss-120b and gpt-oss-20b are two open-weight language models by OpenAI
+- [firecrawl/pdf-inspector](https://github.com/firecrawl/pdf-inspector) ⭐ 20,489 ![Rust](https://img.shields.io/badge/Rust-gray) - Fast Rust library for PDF inspection, classification, and text extraction. Intelligently detects scanned vs text-based PDFs to enable smart routing...
+- [QwenLM/Qwen3-Coder](https://github.com/QwenLM/Qwen3-Coder) ⭐ 16,901 ![Python](https://img.shields.io/badge/Python-blue) - Qwen3-Coder is the code version of Qwen3, the large language model series developed by Qwen team.
+- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) ⭐ 2,712 ![Python](https://img.shields.io/badge/Python-blue) - A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run...
 - [Ashutosh00710/github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph) ⭐ 2,371 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A dynamically generated activity graph to show your GitHub activities of last 31 days.
 - [wrf-model/WRF](https://github.com/wrf-model/WRF) ⭐ 1,838 ![Fortran](https://img.shields.io/badge/Fortran-purple) - The official repository for the Weather Research and Forecasting (WRF) model
-- [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,480 ![Julia](https://img.shields.io/badge/Julia-purple) - 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs
+- [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,481 ![Julia](https://img.shields.io/badge/Julia-purple) - 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs
 - [E3SM-Project/E3SM](https://github.com/E3SM-Project/E3SM) ⭐ 455 ![Fortran](https://img.shields.io/badge/Fortran-purple) - Energy Exascale Earth System Model source code.  NOTE:  use "maint" branches for your work.  Head of master is not validated.
-- [fortran-lang/fortls](https://github.com/fortran-lang/fortls) ⭐ 353 ![Python](https://img.shields.io/badge/Python-blue) - fortls - Fortran Language Server
+- [fortran-lang/fortls](https://github.com/fortran-lang/fortls) ⭐ 352 ![Python](https://img.shields.io/badge/Python-blue) - fortls - Fortran Language Server
 - [AMReX-Astro/Castro](https://github.com/AMReX-Astro/Castro) ⭐ 351 ![C++](https://img.shields.io/badge/C++-orange) - Castro (Compressible Astrophysics): An adaptive mesh, astrophysical compressible (radiation-, magneto-)  hydrodynamics simulation code for massivel...
 - [gnudatalanguage/gdl](https://github.com/gnudatalanguage/gdl) ⭐ 317 ![C++](https://img.shields.io/badge/C++-orange) - GDL - GNU Data Language
 - [CaNS-World/CaNS](https://github.com/CaNS-World/CaNS) ⭐ 286 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A code for fast, massively-parallel direct numerical simulations (DNS) of canonical flows
@@ -847,51 +855,51 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *65 repositories*
 
-- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 219,776 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 149,382 ![Python](https://img.shields.io/badge/Python-blue) - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+- [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) ⭐ 220,136 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 149,524 ![Python](https://img.shields.io/badge/Python-blue) - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ⭐ 145,285 - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexit...
-- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 133,630 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,721 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126,775 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Production-grade engineering skills for AI coding agents.
-- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 87,649 ![Python](https://img.shields.io/badge/Python-blue) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) ⭐ 86,912 ![Python](https://img.shields.io/badge/Python-blue) - AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on de...
-- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ⭐ 77,120 ![Python](https://img.shields.io/badge/Python-blue) - The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, pr...
-- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 70,993 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
-- [upstash/context7](https://github.com/upstash/context7) ⭐ 66,967 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Context7 Platform -- Up-to-date docs for AI agents
-- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 61,745 ![Python](https://img.shields.io/badge/Python-blue) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ...
-- [upscayl/upscayl](https://github.com/upscayl/upscayl) ⭐ 54,926 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
-- [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) ⭐ 54,531 - LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐
-- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,380 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
-- [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) ⭐ 34,335 ![C#](https://img.shields.io/badge/C#-gray) - OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open...
-- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33,297 ![Python](https://img.shields.io/badge/Python-blue) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with bench...
-- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) ⭐ 31,214 ![Python](https://img.shields.io/badge/Python-blue) - A privacy-first app that strips AI watermarks from content you own.
-- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 29,830 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Clau...
-- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) ⭐ 29,327 ![Swift](https://img.shields.io/badge/Swift-gray) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and progr...
-- [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) ⭐ 26,730 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - Neural Networks: Zero to Hero
-- [steipete/CodexBar](https://github.com/steipete/CodexBar) ⭐ 23,907 ![Swift](https://img.shields.io/badge/Swift-gray) - Show usage stats for OpenAI Codex and Claude Code, without having to login.
-- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) ⭐ 19,842 - A skill file for removing AI tells from prose
-- [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) ⭐ 14,404 ![Python](https://img.shields.io/badge/Python-blue) - Removes 20+ patterns of AI slop from any piece of writing.
-- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) ⭐ 11,961 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by...
-- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ⭐ 11,885 ![Python](https://img.shields.io/badge/Python-blue) - Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
-- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) ⭐ 7,660 ![Python](https://img.shields.io/badge/Python-blue) - The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
-- [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) ⭐ 7,191 ![Python](https://img.shields.io/badge/Python-blue) - AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translat...
-- [google/agents-cli](https://github.com/google/agents-cli) ⭐ 6,644 ![Python](https://img.shields.io/badge/Python-blue) - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
-- [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) ⭐ 6,576 ![Python](https://img.shields.io/badge/Python-blue) - Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summari...
+- [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) ⭐ 133,938 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
+- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,859 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) ⭐ 126,902 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Production-grade engineering skills for AI coding agents.
+- [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 87,889 ![Python](https://img.shields.io/badge/Python-blue) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+- [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master) ⭐ 87,060 ![Python](https://img.shields.io/badge/Python-blue) - AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on de...
+- [ai-job-search-dev/ai-job-search](https://github.com/ai-job-search-dev/ai-job-search) ⭐ 77,175 ![Python](https://img.shields.io/badge/Python-blue) - The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, pr...
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 71,023 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- [upstash/context7](https://github.com/upstash/context7) ⭐ 66,993 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Context7 Platform -- Up-to-date docs for AI agents
+- [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) ⭐ 61,836 ![Python](https://img.shields.io/badge/Python-blue) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated ...
+- [upscayl/upscayl](https://github.com/upscayl/upscayl) ⭐ 54,996 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - 🆙 Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows.
+- [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) ⭐ 54,545 - LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,396 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
+- [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) ⭐ 34,349 ![C#](https://img.shields.io/badge/C#-gray) - OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open...
+- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33,303 ![Python](https://img.shields.io/badge/Python-blue) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with bench...
+- [guillaumemeyer/watermarks-remover](https://github.com/guillaumemeyer/watermarks-remover) ⭐ 31,289 ![Python](https://img.shields.io/badge/Python-blue) - A privacy-first app that strips AI watermarks from content you own.
+- [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) ⭐ 29,934 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Clau...
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) ⭐ 29,332 ![Swift](https://img.shields.io/badge/Swift-gray) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and progr...
+- [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) ⭐ 26,768 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - Neural Networks: Zero to Hero
+- [steipete/CodexBar](https://github.com/steipete/CodexBar) ⭐ 23,923 ![Swift](https://img.shields.io/badge/Swift-gray) - Show usage stats for OpenAI Codex and Claude Code, without having to login.
+- [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) ⭐ 19,853 - A skill file for removing AI tells from prose
+- [petergyang/no-ai-slop](https://github.com/petergyang/no-ai-slop) ⭐ 14,418 ![Python](https://img.shields.io/badge/Python-blue) - Removes 20+ patterns of AI slop from any piece of writing.
+- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) ⭐ 11,965 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by...
+- [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) ⭐ 11,928 ![Python](https://img.shields.io/badge/Python-blue) - Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
+- [SakanaAI/AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2) ⭐ 7,664 ![Python](https://img.shields.io/badge/Python-blue) - The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search
+- [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) ⭐ 7,195 ![Python](https://img.shields.io/badge/Python-blue) - AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translat...
+- [google/agents-cli](https://github.com/google/agents-cli) ⭐ 6,650 ![Python](https://img.shields.io/badge/Python-blue) - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
+- [54yyyu/zotero-mcp](https://github.com/54yyyu/zotero-mcp) ⭐ 6,610 ![Python](https://img.shields.io/badge/Python-blue) - Zotero MCP: Connects your Zotero research library with Claude and other AI assistants via the Model Context Protocol to discuss papers, get summari...
 
 <details>
 <summary>View 35 more...</summary>
 
 - [maziarraissi/PINNs](https://github.com/maziarraissi/PINNs) ⭐ 6,294 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations
-- [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) ⭐ 6,096 ![Rust](https://img.shields.io/badge/Rust-gray) - 🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracked.
-- [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) ⭐ 5,696 ![Stata](https://img.shields.io/badge/Stata-gray) - 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 1...
-- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,151 ![Python](https://img.shields.io/badge/Python-blue) - De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Ant...
-- [neuraloperator/neuraloperator](https://github.com/neuraloperator/neuraloperator) ⭐ 4,037 ![Python](https://img.shields.io/badge/Python-blue) - Learning in infinite dimension with neural operators.
-- [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain) ⭐ 1,949 ![HTML](https://img.shields.io/badge/HTML-gray) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 
-- [petergyang/human-review](https://github.com/petergyang/human-review) ⭐ 1,516 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI ...
-- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,226 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
-- [DannyMac180/skills](https://github.com/DannyMac180/skills) ⭐ 1,219 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent skills created by me: Dan McAteer
-- [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills) ⭐ 928 - A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a r...
-- [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) ⭐ 627 ![Python](https://img.shields.io/badge/Python-blue) - AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-s...
+- [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) ⭐ 6,099 ![Rust](https://img.shields.io/badge/Rust-gray) - 🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracked.
+- [brycewang-stanford/Auto-Empirical-Research-Skills](https://github.com/brycewang-stanford/Auto-Empirical-Research-Skills) ⭐ 5,700 ![Stata](https://img.shields.io/badge/Stata-gray) - 🔬 Agent skills for reproducible empirical research in 8 social sciences: 1,100+ skills in 78 audited collections, plus a map of 23,000+ skills in 1...
+- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,154 ![Python](https://img.shields.io/badge/Python-blue) - De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Ant...
+- [neuraloperator/neuraloperator](https://github.com/neuraloperator/neuraloperator) ⭐ 4,044 ![Python](https://img.shields.io/badge/Python-blue) - Learning in infinite dimension with neural operators.
+- [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain) ⭐ 1,953 ![HTML](https://img.shields.io/badge/HTML-gray) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 
+- [petergyang/human-review](https://github.com/petergyang/human-review) ⭐ 1,517 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI ...
+- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,227 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
+- [DannyMac180/skills](https://github.com/DannyMac180/skills) ⭐ 1,221 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent skills created by me: Dan McAteer
+- [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills) ⭐ 929 - A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a r...
+- [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) ⭐ 628 ![Python](https://img.shields.io/badge/Python-blue) - AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-s...
 - [modern-fortran/neural-fortran](https://github.com/modern-fortran/neural-fortran) ⭐ 482 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A parallel framework for deep learning
 - [JensHeitmann/humanizer-stack](https://github.com/JensHeitmann/humanizer-stack) ⭐ 427 ![Python](https://img.shields.io/badge/Python-blue) - Two-pass pipeline for removing AI writing tells from outward-facing text: a surface pass plus a structural pass grounded in the StoryScope study. P...
 - [K-Dense-AI/science-superpowers](https://github.com/K-Dense-AI/science-superpowers) ⭐ 391 ![Shell](https://img.shields.io/badge/Shell-gray) - Composable computational-science methodology skills for AI research agents — pre-registration over TDD. A science-domain reimplementation of Superp...
@@ -901,7 +909,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 - [okada39/pinn_wave](https://github.com/okada39/pinn_wave) ⭐ 214 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Neural Network (PINN) for the wave equation.
 - [Cambridge-ICCS/FTorch](https://github.com/Cambridge-ICCS/FTorch) ⭐ 213 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A library for directly calling PyTorch ML models from Fortran.
 - [okada39/pinn_cavity](https://github.com/okada39/pinn_cavity) ⭐ 165 ![Python](https://img.shields.io/badge/Python-blue) - Physics informed neural network (PINN) for cavity flow governed by Navier-Stokes equation.
-- [AlexZio00/sovereign-skills](https://github.com/AlexZio00/sovereign-skills) ⭐ 163 ![Python](https://img.shields.io/badge/Python-blue) - 22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality...
+- [AlexZio00/sovereign-skills](https://github.com/AlexZio00/sovereign-skills) ⭐ 164 ![Python](https://img.shields.io/badge/Python-blue) - 22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality...
 - [brandonwise/humanizer](https://github.com/brandonwise/humanizer) ⭐ 135 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - OpenClaw skill that detects and removes signs of AI-generated writing, making text sound natural and human. Based on Wikipedia's Signs of AI Writing.
 - [albertofettucini/Council](https://github.com/albertofettucini/Council) ⭐ 118 ![Swift](https://img.shields.io/badge/Swift-gray) - Ask several AI models one question — they answer in parallel, critique each other blind, and you decide. Native macOS, bring-your-own-keys.
 - [dralkh/seerai](https://github.com/dralkh/seerai) ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Zotero AI plugin Research assistant for Zotero 10. Chat with your library, run federated scholarly search, RAG, OCR, systematic reviews, and manage...
@@ -926,55 +934,55 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *62 repositories*
 
-- [morluto/rea](https://github.com/morluto/rea) ⭐ 510,925 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord...
-- [microsoft/markitdown](https://github.com/microsoft/markitdown) ⭐ 204,457 ![Python](https://img.shields.io/badge/Python-blue) - Python tool for converting files and office documents to Markdown.
-- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 165,002 ![Python](https://img.shields.io/badge/Python-blue) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Code...
-- [github/spec-kit](https://github.com/github/spec-kit) ⭐ 156,983 ![Python](https://img.shields.io/badge/Python-blue) - 💫 Toolkit to help you get started with SDD or any other process!
+- [morluto/rea](https://github.com/morluto/rea) ⭐ 511,836 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord...
+- [microsoft/markitdown](https://github.com/microsoft/markitdown) ⭐ 204,660 ![Python](https://img.shields.io/badge/Python-blue) - Python tool for converting files and office documents to Markdown.
+- [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) ⭐ 165,304 ![Python](https://img.shields.io/badge/Python-blue) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Code...
+- [github/spec-kit](https://github.com/github/spec-kit) ⭐ 157,113 ![Python](https://img.shields.io/badge/Python-blue) - 💫 Toolkit to help you get started with SDD or any other process!
 - [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) ⭐ 145,285 - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexit...
-- [openai/codex](https://github.com/openai/codex) ⭐ 140,074 ![Rust](https://img.shields.io/badge/Rust-gray) - Coding agent that runs in your terminal
-- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,721 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐ 99,859 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
-- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) ⭐ 97,683 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works ...
-- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐ 96,477 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallbac...
-- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) ⭐ 91,175 ![Rust](https://img.shields.io/badge/Rust-gray) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
-- [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,703 ![Go](https://img.shields.io/badge/Go-gray) - simple terminal UI for git commands
-- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82,597 ![Python](https://img.shields.io/badge/Python-blue) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, sam...
-- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) ⭐ 81,184 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Her...
-- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) ⭐ 65,473 ![Zig](https://img.shields.io/badge/Zig-gray) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
-- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,380 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
-- [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) ⭐ 38,584 - Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemin...
-- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) ⭐ 35,889 ![Rust](https://img.shields.io/badge/Rust-gray) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust)...
-- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) ⭐ 35,234 ![Python](https://img.shields.io/badge/Python-blue) - Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
-- [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) ⭐ 34,335 ![C#](https://img.shields.io/badge/C#-gray) - OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open...
-- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33,297 ![Python](https://img.shields.io/badge/Python-blue) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with bench...
-- [oraios/serena](https://github.com/oraios/serena) ⭐ 32,531 ![Python](https://img.shields.io/badge/Python-blue) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
-- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) ⭐ 29,327 ![Swift](https://img.shields.io/badge/Swift-gray) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and progr...
-- [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) ⭐ 25,741 ![C](https://img.shields.io/badge/C-gray) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
-- [yorukot/superfile](https://github.com/yorukot/superfile) ⭐ 24,287 ![Go](https://img.shields.io/badge/Go-gray) - Pretty fancy and modern terminal file manager
-- [winfunc/opcode](https://github.com/winfunc/opcode) ⭐ 22,500 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and m...
-- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,469 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
-- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) ⭐ 11,961 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by...
-- [AppHouseKitchen/AlDente-Battery_Care_and_Monitoring](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) ⭐ 9,271 ![Swift](https://img.shields.io/badge/Swift-gray) - Menu bar Tool to set Charge Limits and Prolong Battery Lifespan
-- [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) ⭐ 8,343 ![Swift](https://img.shields.io/badge/Swift-gray) - Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Bu...
+- [openai/codex](https://github.com/openai/codex) ⭐ 140,167 ![Rust](https://img.shields.io/badge/Rust-gray) - Coding agent that runs in your terminal
+- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,859 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) ⭐ 99,946 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - #1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
+- [KnowifyLab/Understand-Anything](https://github.com/KnowifyLab/Understand-Anything) ⭐ 97,815 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works ...
+- [cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute) ⭐ 96,773 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - ~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallbac...
+- [rtk-ai/rtk](https://github.com/rtk-ai/rtk) ⭐ 91,287 ![Rust](https://img.shields.io/badge/Rust-gray) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+- [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) ⭐ 84,725 ![Go](https://img.shields.io/badge/Go-gray) - simple terminal UI for git commands
+- [headroomlabs-ai/headroom](https://github.com/headroomlabs-ai/headroom) ⭐ 82,638 ![Python](https://img.shields.io/badge/Python-blue) - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, sam...
+- [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) ⭐ 81,235 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Her...
+- [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) ⭐ 65,492 ![Zig](https://img.shields.io/badge/Zig-gray) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,396 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
+- [VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills) ⭐ 38,618 - Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemin...
+- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) ⭐ 35,907 ![Rust](https://img.shields.io/badge/Rust-gray) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust)...
+- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) ⭐ 35,253 ![Python](https://img.shields.io/badge/Python-blue) - Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods
+- [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) ⭐ 34,349 ![C#](https://img.shields.io/badge/C#-gray) - OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open...
+- [tirth8205/code-review-graph](https://github.com/tirth8205/code-review-graph) ⭐ 33,303 ![Python](https://img.shields.io/badge/Python-blue) - Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with bench...
+- [oraios/serena](https://github.com/oraios/serena) ⭐ 32,553 ![Python](https://img.shields.io/badge/Python-blue) - A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) ⭐ 29,332 ![Swift](https://img.shields.io/badge/Swift-gray) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and progr...
+- [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) ⭐ 25,742 ![C](https://img.shields.io/badge/C-gray) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
+- [yorukot/superfile](https://github.com/yorukot/superfile) ⭐ 24,291 ![Go](https://img.shields.io/badge/Go-gray) - Pretty fancy and modern terminal file manager
+- [winfunc/opcode](https://github.com/winfunc/opcode) ⭐ 22,499 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A powerful GUI app and Toolkit for Claude Code - Create custom agents, manage interactive Claude Code sessions, run secure background agents, and m...
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,472 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
+- [cobusgreyling/loop-engineering](https://github.com/cobusgreyling/loop-engineering) ⭐ 11,965 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by...
+- [AppHouseKitchen/AlDente-Battery_Care_and_Monitoring](https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring) ⭐ 9,270 ![Swift](https://img.shields.io/badge/Swift-gray) - Menu bar Tool to set Charge Limits and Prolong Battery Lifespan
+- [osaurus-ai/osaurus](https://github.com/osaurus-ai/osaurus) ⭐ 8,344 ![Swift](https://img.shields.io/badge/Swift-gray) - Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Bu...
 
 <details>
 <summary>View 32 more...</summary>
 
-- [ohmybash/oh-my-bash](https://github.com/ohmybash/oh-my-bash) ⭐ 7,794 ![Shell](https://img.shields.io/badge/Shell-gray) - A delightful community-driven framework for managing your bash configuration, and an auto-update tool so that makes it easy to keep up with the lat...
-- [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) ⭐ 7,191 ![Python](https://img.shields.io/badge/Python-blue) - AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translat...
-- [google/agents-cli](https://github.com/google/agents-cli) ⭐ 6,644 ![Python](https://img.shields.io/badge/Python-blue) - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
-- [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) ⭐ 6,096 ![Rust](https://img.shields.io/badge/Rust-gray) - 🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracked.
-- [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) ⭐ 5,988 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
+- [ohmybash/oh-my-bash](https://github.com/ohmybash/oh-my-bash) ⭐ 7,793 ![Shell](https://img.shields.io/badge/Shell-gray) - A delightful community-driven framework for managing your bash configuration, and an auto-update tool so that makes it easy to keep up with the lat...
+- [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) ⭐ 7,195 ![Python](https://img.shields.io/badge/Python-blue) - AI가 쓴 한글을 사람 글처럼 윤문하는 에이전트 스킬 (Claude Code · Codex CLI · Gemini CLI · GitHub Copilot CLI) — Korean AI-text humanizer: detects and rewrites translat...
+- [google/agents-cli](https://github.com/google/agents-cli) ⭐ 6,650 ![Python](https://img.shields.io/badge/Python-blue) - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
+- [junhoyeo/tokscale](https://github.com/junhoyeo/tokscale) ⭐ 6,099 ![Rust](https://img.shields.io/badge/Rust-gray) - 🛰️ Track token usage across AI coding agents from your terminal. 🏅 Global leaderboard with trillions of tokens tracked.
+- [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) ⭐ 5,994 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
 - [iterate-ch/cyberduck](https://github.com/iterate-ch/cyberduck) ⭐ 4,973 ![Java](https://img.shields.io/badge/Java-gray) - Cyberduck is a libre FTP, SFTP, WebDAV, Amazon S3, Backblaze B2, Microsoft Azure & OneDrive and OpenStack Swift file transfer client for Mac and Wi...
-- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,151 ![Python](https://img.shields.io/badge/Python-blue) - De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Ant...
-- [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) ⭐ 3,896 ![Python](https://img.shields.io/badge/Python-blue) - GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome,...
-- [Polymarket/polymarket-cli](https://github.com/Polymarket/polymarket-cli) ⭐ 2,934 ![Rust](https://img.shields.io/badge/Rust-gray)
-- [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) ⭐ 2,336 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - VS Code in the terminal
+- [Nanako0129/sepia](https://github.com/Nanako0129/sepia) ⭐ 4,154 ![Python](https://img.shields.io/badge/Python-blue) - De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Ant...
+- [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills) ⭐ 3,901 ![Python](https://img.shields.io/badge/Python-blue) - GDM Science Skills to speed up agentic scientific workflows with better grounding and higher token efficiency. Integrate insights from AlphaGenome,...
+- [Polymarket/polymarket-cli](https://github.com/Polymarket/polymarket-cli) ⭐ 2,935 ![Rust](https://img.shields.io/badge/Rust-gray)
+- [zenbu-labs/terminal-code](https://github.com/zenbu-labs/terminal-code) ⭐ 2,335 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - VS Code in the terminal
 - [PKM-er/obsidian-editing-toolbar](https://github.com/PKM-er/obsidian-editing-toolbar) ⭐ 1,618 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - An obsidian toolbar plugin, modified from the Cmenu plugin
-- [petergyang/human-review](https://github.com/petergyang/human-review) ⭐ 1,516 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI ...
-- [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,480 ![Julia](https://img.shields.io/badge/Julia-purple) - 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs
-- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,226 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
-- [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) ⭐ 627 ![Python](https://img.shields.io/badge/Python-blue) - AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-s...
+- [petergyang/human-review](https://github.com/petergyang/human-review) ⭐ 1,517 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - A visual tool to edit HTML and Markdown files, leave comments like a Google Doc, and send feedback to your AI agent. Works inside your favorite AI ...
+- [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,481 ![Julia](https://img.shields.io/badge/Julia-purple) - 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs
+- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,227 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
+- [bahayonghang/academic-writing-skills](https://github.com/bahayonghang/academic-writing-skills) ⭐ 628 ![Python](https://img.shields.io/badge/Python-blue) - AI-powered post-writing toolkit for academic papers — format validation, grammar/style polishing, de-AI editing, reference checking, and reviewer-s...
 - [regenrek/codefetch](https://github.com/regenrek/codefetch) ⭐ 451 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Turn code into Markdown for LLMs with one simple terminal command
 - [oseledets/TT-Toolbox](https://github.com/oseledets/TT-Toolbox) ⭐ 223 ![MATLAB](https://img.shields.io/badge/MATLAB-red) - The git repository for the TT-Toolbox
 - [magic-sph/magic](https://github.com/magic-sph/magic) ⭐ 102 ![Fortran](https://img.shields.io/badge/Fortran-purple) - MagIC is a high-performance code that solves the magneto-hydrodynamics equations in rotating spherical shells
@@ -1002,23 +1010,23 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *60 repositories*
 
-- [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) ⭐ 212,449 ![Markdown](https://img.shields.io/badge/Markdown-gray) - Free domain registration and practical DNS learning resources for everyone.
-- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 149,382 ![Python](https://img.shields.io/badge/Python-blue) - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
-- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 99,594 - A collection of MCP servers.
-- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,469 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
-- [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) ⭐ 12,830 ![Python](https://img.shields.io/badge/Python-blue) - Pocket Flow: Codebase to Tutorial
-- [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) ⭐ 6,705 - A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
+- [DigitalPlatDev/FreeDomain](https://github.com/DigitalPlatDev/FreeDomain) ⭐ 212,538 ![Markdown](https://img.shields.io/badge/Markdown-gray) - Free domain registration and practical DNS learning resources for everyone.
+- [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) ⭐ 149,524 ![Python](https://img.shields.io/badge/Python-blue) - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
+- [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) ⭐ 99,622 - A collection of MCP servers.
+- [langchain-ai/openwiki](https://github.com/langchain-ai/openwiki) ⭐ 18,472 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
+- [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) ⭐ 12,833 ![Python](https://img.shields.io/badge/Python-blue) - Pocket Flow: Codebase to Tutorial
+- [VoltAgent/awesome-codex-subagents](https://github.com/VoltAgent/awesome-codex-subagents) ⭐ 6,706 - A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
 - [maziarraissi/PINNs](https://github.com/maziarraissi/PINNs) ⭐ 6,294 ![Python](https://img.shields.io/badge/Python-blue) - Physics Informed Deep Learning: Data-driven Solutions and Discovery of Nonlinear Partial Differential Equations
-- [neuraloperator/neuraloperator](https://github.com/neuraloperator/neuraloperator) ⭐ 4,037 ![Python](https://img.shields.io/badge/Python-blue) - Learning in infinite dimension with neural operators.
-- [zlab-princeton-internal/writing-guide](https://github.com/zlab-princeton-internal/writing-guide) ⭐ 3,621 - Paper writing guide for Zhuang Liu Lab @ Princeton University
-- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) ⭐ 2,628 - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
+- [neuraloperator/neuraloperator](https://github.com/neuraloperator/neuraloperator) ⭐ 4,044 ![Python](https://img.shields.io/badge/Python-blue) - Learning in infinite dimension with neural operators.
+- [zlab-princeton-internal/writing-guide](https://github.com/zlab-princeton-internal/writing-guide) ⭐ 3,651 - Paper writing guide for Zhuang Liu Lab @ Princeton University
+- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) ⭐ 2,629 - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
 - [Tufte-LaTeX/tufte-latex](https://github.com/Tufte-LaTeX/tufte-latex) ⭐ 1,908 ![TeX](https://img.shields.io/badge/TeX-green) - A Tufte-inspired LaTeX class for producing handouts, papers, and books
-- [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) ⭐ 1,746
+- [zlab-princeton-internal/figure-guide](https://github.com/zlab-princeton-internal/figure-guide) ⭐ 1,761
 - [saif0200/notchprompt](https://github.com/saif0200/notchprompt) ⭐ 1,404 ![Swift](https://img.shields.io/badge/Swift-gray) - distraction-free teleprompter hidden in the macbook notch
 - [iannuttall/claude-sessions](https://github.com/iannuttall/claude-sessions) ⭐ 1,201 - Custom slash commands for Claude Code that provide comprehensive development session tracking and documentation
 - [favourhong/Awesome-Marp](https://github.com/favourhong/Awesome-Marp) ⭐ 1,069 ![HTML](https://img.shields.io/badge/HTML-gray) - An open-source presentation theme ecosystem for Marp/Markdown users.
 - [numerical-mooc/numerical-mooc](https://github.com/numerical-mooc/numerical-mooc) ⭐ 970 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - A course in numerical methods with Python for engineers and scientists: currently 5 learning modules, with student assignments.
-- [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills) ⭐ 928 - A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a r...
+- [Kulaxyz/self-learning-skills](https://github.com/Kulaxyz/self-learning-skills) ⭐ 929 - A self-improving skill for AI coding agents (Claude Code, Cursor, AGENTS.md): recognize a hard-won golden path in a session and harvest it into a r...
 - [surajp92/CFD_Julia](https://github.com/surajp92/CFD_Julia) ⭐ 542 ![Julia](https://img.shields.io/badge/Julia-purple) - This repository contains fundamental codes related to CFD that can be included in any graduate level CFD coursework. 
 - [modern-fortran/neural-fortran](https://github.com/modern-fortran/neural-fortran) ⭐ 482 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A parallel framework for deep learning
 - [Fortran-FOSS-Programmers/ford](https://github.com/Fortran-FOSS-Programmers/ford) ⭐ 462 ![Python](https://img.shields.io/badge/Python-blue) - Automatically generates FORtran Documentation from comments within the code.
@@ -1076,7 +1084,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *53 repositories*
 
-- [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) ⭐ 26,730 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - Neural Networks: Zero to Hero
+- [karpathy/nn-zero-to-hero](https://github.com/karpathy/nn-zero-to-hero) ⭐ 26,768 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - Neural Networks: Zero to Hero
 - [numerical-mooc/numerical-mooc](https://github.com/numerical-mooc/numerical-mooc) ⭐ 970 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - A course in numerical methods with Python for engineers and scientists: currently 5 learning modules, with student assignments.
 - [python-hydro/pyro2](https://github.com/python-hydro/pyro2) ⭐ 336 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray) - A framework for hydrodynamics explorations and prototyping
 - [gforsyth/numba_tutorial_scipy2017](https://github.com/gforsyth/numba_tutorial_scipy2017) ⭐ 146 ![Jupyter%20Notebook](https://img.shields.io/badge/Jupyter%20Notebook-gray)
@@ -1197,19 +1205,19 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *29 repositories*
 
-- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,721 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ⭐ 46,965 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out...
-- [soxoj/maigret](https://github.com/soxoj/maigret) ⭐ 42,239 ![Python](https://img.shields.io/badge/Python-blue) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
-- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) ⭐ 35,889 ![Rust](https://img.shields.io/badge/Rust-gray) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust)...
-- [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,244 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Prompt, run, edit, and deploy full-stack web applications using any LLM you want!
+- [earendil-works/pi](https://github.com/earendil-works/pi) ⭐ 129,859 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
+- [reactive-resume/reactive-resume](https://github.com/reactive-resume/reactive-resume) ⭐ 46,980 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out...
+- [soxoj/maigret](https://github.com/soxoj/maigret) ⭐ 42,255 ![Python](https://img.shields.io/badge/Python-blue) - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+- [lbjlaq/Antigravity-Manager](https://github.com/lbjlaq/Antigravity-Manager) ⭐ 35,907 ![Rust](https://img.shields.io/badge/Rust-gray) - Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust)...
+- [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) ⭐ 20,245 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Prompt, run, edit, and deploy full-stack web applications using any LLM you want!
 - [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io) ⭐ 17,905 ![SCSS](https://img.shields.io/badge/SCSS-gray) - Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.
-- [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) ⭐ 5,988 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
-- [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) ⭐ 5,629 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding model p...
+- [obsidianmd/obsidian-clipper](https://github.com/obsidianmd/obsidian-clipper) ⭐ 5,994 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
+- [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) ⭐ 5,633 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow) - Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding model p...
 - [iterate-ch/cyberduck](https://github.com/iterate-ch/cyberduck) ⭐ 4,973 ![Java](https://img.shields.io/badge/Java-gray) - Cyberduck is a libre FTP, SFTP, WebDAV, Amazon S3, Backblaze B2, Microsoft Azure & OneDrive and OpenStack Swift file transfer client for Mac and Wi...
 - [Emanuele-web04/remodex](https://github.com/Emanuele-web04/remodex) ⭐ 3,356 ![Swift](https://img.shields.io/badge/Swift-gray) - Remote Control for Codex.
-- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) ⭐ 2,628 - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
-- [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain) ⭐ 1,949 ![HTML](https://img.shields.io/badge/HTML-gray) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 
-- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,226 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
+- [webfuse-com/awesome-autoresearch](https://github.com/webfuse-com/awesome-autoresearch) ⭐ 2,629 - A curated list of autonomous improvement loops, research agents, and autoresearch-style systems inspired by Karpathy's autoresearch.
+- [webbrain-one/webbrain](https://github.com/webbrain-one/webbrain) ⭐ 1,953 ![HTML](https://img.shields.io/badge/HTML-gray) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 
+- [atlassian/atlassian-mcp-server](https://github.com/atlassian/atlassian-mcp-server) ⭐ 1,227 ![Python](https://img.shields.io/badge/Python-blue) - Official remote MCP server for Atlassian. Securely connect Jira, Confluence, Jira Service Management, Bitbucket, and Compass to Claude, ChatGPT, Cu...
 - [matsuoka-601/WebGPU-Ocean](https://github.com/matsuoka-601/WebGPU-Ocean) ⭐ 582 ![TypeScript](https://img.shields.io/badge/TypeScript-blue) - A real-time 3D fluid simulation implemented in WebGPU
 - [llnl/Umpire](https://github.com/llnl/Umpire) ⭐ 428 ![C++](https://img.shields.io/badge/C++-orange) - An application-focused API for memory management on NUMA & GPU architectures
 - [HugoBlox/theme-research-group](https://github.com/HugoBlox/theme-research-group) ⭐ 405 ![TeX](https://img.shields.io/badge/TeX-green) - 👥 轻松创建研究组或组织网站 Easily create a stunning Research Group, Team, or Business Website with no-code
@@ -1261,7 +1269,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 *13 repositories*
 
 - [MakieOrg/Makie.jl](https://github.com/MakieOrg/Makie.jl) ⭐ 2,849 ![Julia](https://img.shields.io/badge/Julia-purple) - Interactive data visualizations and plotting in Julia
-- [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,480 ![Julia](https://img.shields.io/badge/Julia-purple) - 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs
+- [CliMA/Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,481 ![Julia](https://img.shields.io/badge/Julia-purple) - 🌊  Julia software for fast, friendly, flexible, ocean-flavored fluid dynamics on CPUs and GPUs
 - [trixi-framework/Trixi.jl](https://github.com/trixi-framework/Trixi.jl) ⭐ 745 ![Julia](https://img.shields.io/badge/Julia-purple) - Trixi.jl: Adaptive high-order numerical simulations of conservation laws in Julia
 - [surajp92/CFD_Julia](https://github.com/surajp92/CFD_Julia) ⭐ 542 ![Julia](https://img.shields.io/badge/Julia-purple) - This repository contains fundamental codes related to CFD that can be included in any graduate level CFD coursework. 
 - [omersan/CFD_Julia_MAE5093](https://github.com/omersan/CFD_Julia_MAE5093) ![Julia](https://img.shields.io/badge/Julia-purple)
@@ -1282,9 +1290,9 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *6 repositories*
 
-- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 70,993 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
-- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,380 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
-- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) ⭐ 2,709 ![Python](https://img.shields.io/badge/Python-blue) - A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run...
+- [mem0ai/mem0](https://github.com/mem0ai/mem0) ⭐ 71,023 ![Python](https://img.shields.io/badge/Python-blue) - The Memory Layer for AI Agents - Drop-in memory infrastructure for AI agents and apps. Context that persists. Built for production.
+- [DeusData/codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) ⭐ 50,396 ![C](https://img.shields.io/badge/C-gray) - Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent ...
+- [shepherd-agents/shepherd](https://github.com/shepherd-agents/shepherd) ⭐ 2,712 ![Python](https://img.shields.io/badge/Python-blue) - A runtime substrate that turns an agent's execution into a reversible, Git-like trace, so meta-agents can observe, fork, replay, and revert any run...
 - [llnl/axom](https://github.com/llnl/axom) ⭐ 198 ![C++](https://img.shields.io/badge/C++-orange) - CS infrastructure components for HPC applications
 - [parthenon-hpc-lab/parthenon](https://github.com/parthenon-hpc-lab/parthenon) ⭐ 178 ![C++](https://img.shields.io/badge/C++-orange) - Parthenon AMR infrastructure 
 - [MetOffice/lfric_core](https://github.com/MetOffice/lfric_core) ![Fortran](https://img.shields.io/badge/Fortran-purple) - LFRic Infrastructure
@@ -1312,7 +1320,7 @@ It's automatically updated daily to keep track of new stars and maintain organiz
 
 *2 repositories*
 
-- [AlexZio00/sovereign-skills](https://github.com/AlexZio00/sovereign-skills) ⭐ 163 ![Python](https://img.shields.io/badge/Python-blue) - 22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality...
+- [AlexZio00/sovereign-skills](https://github.com/AlexZio00/sovereign-skills) ⭐ 164 ![Python](https://img.shields.io/badge/Python-blue) - 22 production-grade skills for AI coding agents — setup, scope, discipline, code review, security, session management, governance, ops, and quality...
 - [codee-com/open-catalog](https://github.com/codee-com/open-catalog) ⭐ 106 ![Fortran](https://img.shields.io/badge/Fortran-purple) - A collaborative effort to consolidate expert knowledge on code guidelines for the correctness, modernization, security, portability, and optimizati...
 
 [⬆ Back to Top](#-my-awesome-stars)
@@ -1333,4 +1341,4 @@ This repository is available under the MIT License.
 
 ---
 
-*Last updated: 2026-12-26 04:08:12*
+*Last updated: 2026-12-27 03:50:01*
